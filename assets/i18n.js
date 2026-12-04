@@ -168,7 +168,7 @@ window.I18N.es = {
 (function(){
   var I18N = window.I18N;
   function detect(){
-    try { var mp = location.pathname.match(/^\/(en|ja|zh|es)(?:\/|$)/); if (mp && I18N[mp[1]]) return mp[1]; } catch(e){}
+    try { var mp = location.pathname.match(/^\/textopia\/(en|ja|zh|es)(?:\/|$)/); if (mp && I18N[mp[1]]) return mp[1]; } catch(e){}
     try {
       var saved = localStorage.getItem('tx-lang');
       if (saved && I18N[saved]) return saved;
@@ -181,7 +181,7 @@ window.I18N.es = {
   function pageKey(){
     var p = location.pathname.replace(/\/+$/,'');
     var f = p.substring(p.lastIndexOf('/')+1) || 'index.html';
-    return f.replace(/\.html$/,'') || 'index';
+    f=f.replace(/\.html$/,''); return (!f||/^(textopia|en|ja|zh|es)$/.test(f)) ? 'index' : f;
   }
   window.txPage = pageKey();
 
@@ -256,9 +256,9 @@ window.I18N.es = {
       b.addEventListener('click', function(){
         try{ localStorage.setItem('tx-lang', code); }catch(e){}
         var PRE={en:1,ja:1,zh:1,es:1}; // 프리렌더된 언어 디렉토리
-        var p=location.pathname.replace(/^\/(en|ja|zh|es)(?=\/|$)/,''); if(p==='')p='/';
-        if(PRE[code]) location.href='/'+code+(p==='/'?'/':p);
-        else location.href=(p==='/'?'/':p);
+        var p=location.pathname.replace(/^\/textopia(\/(en|ja|zh|es))?(?=\/|$)/,''); if(p==='')p='/';
+        if(PRE[code]) location.href='/textopia/'+code+(p==='/'?'/':p);
+        else location.href='/textopia'+(p==='/'?'/':p);
       });
       menu.appendChild(b);
     });

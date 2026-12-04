@@ -29,5 +29,227 @@
         }
       ]
     }
+  ],
+  "redirects": [
+    {
+      "source": "/:lang(en|ja|zh|es)",
+      "destination": "/textopia/:lang",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|zh|es)/:path*",
+      "destination": "/textopia/:lang/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/book",
+      "destination": "/textopia/book",
+      "permanent": true
+    },
+    {
+      "source": "/book.html",
+      "destination": "/textopia/book",
+      "permanent": true
+    },
+    {
+      "source": "/brand",
+      "destination": "/textopia/brand",
+      "permanent": true
+    },
+    {
+      "source": "/brand.html",
+      "destination": "/textopia/brand",
+      "permanent": true
+    },
+    {
+      "source": "/checkout",
+      "destination": "/textopia/checkout",
+      "permanent": true
+    },
+    {
+      "source": "/checkout.html",
+      "destination": "/textopia/checkout",
+      "permanent": true
+    },
+    {
+      "source": "/contact",
+      "destination": "/textopia/contact",
+      "permanent": true
+    },
+    {
+      "source": "/contact.html",
+      "destination": "/textopia/contact",
+      "permanent": true
+    },
+    {
+      "source": "/faq",
+      "destination": "/textopia/faq",
+      "permanent": true
+    },
+    {
+      "source": "/faq.html",
+      "destination": "/textopia/faq",
+      "permanent": true
+    },
+    {
+      "source": "/imagebook",
+      "destination": "/textopia/imagebook",
+      "permanent": true
+    },
+    {
+      "source": "/imagebook.html",
+      "destination": "/textopia/imagebook",
+      "permanent": true
+    },
+    {
+      "source": "/login",
+      "destination": "/textopia/login",
+      "permanent": true
+    },
+    {
+      "source": "/login.html",
+      "destination": "/textopia/login",
+      "permanent": true
+    },
+    {
+      "source": "/manifesto",
+      "destination": "/textopia/manifesto",
+      "permanent": true
+    },
+    {
+      "source": "/manifesto.html",
+      "destination": "/textopia/manifesto",
+      "permanent": true
+    },
+    {
+      "source": "/press",
+      "destination": "/textopia/press",
+      "permanent": true
+    },
+    {
+      "source": "/press.html",
+      "destination": "/textopia/press",
+      "permanent": true
+    },
+    {
+      "source": "/privacy",
+      "destination": "/textopia/privacy",
+      "permanent": true
+    },
+    {
+      "source": "/privacy.html",
+      "destination": "/textopia/privacy",
+      "permanent": true
+    },
+    {
+      "source": "/quiz",
+      "destination": "/textopia/quiz",
+      "permanent": true
+    },
+    {
+      "source": "/quiz.html",
+      "destination": "/textopia/quiz",
+      "permanent": true
+    },
+    {
+      "source": "/read",
+      "destination": "/textopia/read",
+      "permanent": true
+    },
+    {
+      "source": "/read.html",
+      "destination": "/textopia/read",
+      "permanent": true
+    },
+    {
+      "source": "/reading",
+      "destination": "/textopia/reading",
+      "permanent": true
+    },
+    {
+      "source": "/reading.html",
+      "destination": "/textopia/reading",
+      "permanent": true
+    },
+    {
+      "source": "/room",
+      "destination": "/textopia/room",
+      "permanent": true
+    },
+    {
+      "source": "/room.html",
+      "destination": "/textopia/room",
+      "permanent": true
+    },
+    {
+      "source": "/store",
+      "destination": "/textopia/store",
+      "permanent": true
+    },
+    {
+      "source": "/store.html",
+      "destination": "/textopia/store",
+      "permanent": true
+    },
+    {
+      "source": "/studio",
+      "destination": "/textopia/studio",
+      "permanent": true
+    },
+    {
+      "source": "/studio.html",
+      "destination": "/textopia/studio",
+      "permanent": true
+    },
+    {
+      "source": "/success",
+      "destination": "/textopia/success",
+      "permanent": true
+    },
+    {
+      "source": "/success.html",
+      "destination": "/textopia/success",
+      "permanent": true
+    },
+    {
+      "source": "/terms",
+      "destination": "/textopia/terms",
+      "permanent": true
+    },
+    {
+      "source": "/terms.html",
+      "destination": "/textopia/terms",
+      "permanent": true
+    },
+    {
+      "source": "/wall",
+      "destination": "/textopia/wall",
+      "permanent": true
+    },
+    {
+      "source": "/wall.html",
+      "destination": "/textopia/wall",
+      "permanent": true
+    },
+    {
+      "source": "/welcome",
+      "destination": "/textopia/welcome",
+      "permanent": true
+    },
+    {
+      "source": "/welcome.html",
+      "destination": "/textopia/welcome",
+      "permanent": true
+    },
+    {
+      "source": "/world",
+      "destination": "/textopia/world",
+      "permanent": true
+    },
+    {
+      "source": "/world.html",
+      "destination": "/textopia/world",
+      "permanent": true
+    }
   ]
 }

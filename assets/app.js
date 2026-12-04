@@ -9,12 +9,12 @@ window.txHref = function(file){
   var m = (''+file).match(/^([a-z0-9\-]+)\.html(#[^"']*)?$/i);
   if(!m) return file;
   var pg=m[1], hash=m[2]||'';
-  var cur=(location.pathname.match(/^\/(en|ja|zh|es)(?:\/|$)/)||[])[1];
+  var cur=(location.pathname.match(/^\/textopia\/(en|ja|zh|es)(?:\/|$)/)||[])[1];
   if(!cur) return file; // 루트(한국어): 상대경로 그대로
   var TR=['index','world','book','imagebook','quiz','store']; // 프리렌더된 번역 페이지
-  if(pg==='index') return '/'+cur+'/'+hash;
-  if(TR.indexOf(pg)>=0) return '/'+cur+'/'+pg+hash;
-  return '/'+pg+hash; // 미번역 페이지 → 루트로
+  if(pg==='index') return '/textopia/'+cur+'/'+hash;
+  if(TR.indexOf(pg)>=0) return '/textopia/'+cur+'/'+pg+hash;
+  return '/textopia/'+pg+hash; // 미번역 페이지 → /textopia 루트(한국어)로
 };
 (function(){
   // ----- 테마 -----
@@ -44,7 +44,7 @@ window.txHref = function(file){
       if (!nav.querySelector('a[href="reading.html"]')){
         var _rd=document.createElement('a'); _rd.href=window.txHref('reading.html');
         _rd.innerHTML='<span class="ico">🧶</span><span style="white-space:nowrap">'+((window.txT&&window.txT('common.nav.reading'))||'옷의 기억')+'</span>';
-        if(location.pathname.replace(/^\//,'').indexOf('reading')===0) _rd.className='active';
+        if(/\/reading(\.html)?$/.test(location.pathname)) _rd.className='active';
         var _cta2=nav.querySelector('.cta');
         if(_cta2&&_cta2.nextSibling){ nav.insertBefore(_rd,_cta2.nextSibling); } else { nav.appendChild(_rd); }
       }
