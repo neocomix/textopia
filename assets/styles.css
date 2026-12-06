@@ -290,3 +290,7 @@ body{word-break:keep-all}
   animation:txBreathe 6s ease-in-out infinite}
 @keyframes txKen{0%{transform:scale(1.03)}100%{transform:scale(1.09) translate(-1%,-1.2%)}}
 @keyframes txBreathe{0%,100%{opacity:.5}50%{opacity:1}}
+
+/* AURCEAN symbol next to publisher name in footers */
+.ft-bottom::before,footer span[data-i18n="common.footer.bottom"]::before{content:"";display:inline-block;width:14px;height:14px;margin-right:6px;vertical-align:-3px;background:url(/assets/brand/AURCEAN_symbol_charcoal.svg) center/contain no-repeat}
+[data-theme='dark'] .ft-bottom::before,[data-theme='dark'] footer span[data-i18n="common.footer.bottom"]::before{background-image:url(/assets/brand/AURCEAN_symbol_white.svg)}
