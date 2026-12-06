@@ -250,6 +250,16 @@
       "source": "/world.html",
       "destination": "/textopia/world",
       "permanent": true
+    },
+    {
+      "source": "/refund",
+      "destination": "/textopia/refund",
+      "permanent": true
+    },
+    {
+      "source": "/refund.html",
+      "destination": "/textopia/refund",
+      "permanent": true
     }
   ]
 }
