@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>결제 확인 — 텍스토피아</title>
+<meta name="description" content="텍스토피아 전자책 결제 확인과 내려받기 페이지예요.">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<link rel="canonical" href="https://textopia.world/thanks">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="텍스토피아">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:url" content="https://textopia.world/thanks">
+<meta property="og:title" content="결제 확인 — 텍스토피아">
+<meta property="og:description" content="텍스토피아 전자책 결제 확인과 내려받기 페이지예요.">
+<meta property="og:image" content="https://textopia.world/assets/og-image.jpg?v=1">
+<meta property="og:image:secure_url" content="https://textopia.world/assets/og-image.jpg?v=1">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="결제 확인 — 텍스토피아">
+<meta name="twitter:description" content="텍스토피아 전자책 결제 확인과 내려받기 페이지예요.">
+<meta name="twitter:image" content="https://textopia.world/assets/og-image.jpg?v=1">
+<link rel="stylesheet" href="assets/styles.css?v=6">
+<script src="assets/i18n.js?v=10"></script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='13' fill='none' stroke='%23C96F8F' stroke-width='3'/%3E%3Ccircle cx='12' cy='12' r='2' fill='%23C96F8F'/%3E%3Ccircle cx='20' cy='12' r='2' fill='%23C96F8F'/%3E%3Ccircle cx='12' cy='20' r='2' fill='%23C96F8F'/%3E%3Ccircle cx='20' cy='20' r='2' fill='%23C96F8F'/%3E%3C/svg%3E">
+</head>
+<body>
+<header class="gnb">
+  <a class="logo" href="index.html"><span data-i18n="common.drawer.brand">텍스토피아</span><span class="dot"></span></a>
+  <div class="gnb-right"><button class="theme-toggle" aria-label="테마 전환">☾</button></div>
+</header>
+
+<main class="narrow" style="text-align:center">
+  <div class="steps">
+    <div class="st"><span class="knot-dot" style="background:var(--stitch)"></span><span>주문</span></div><div class="dash"></div>
+    <div class="st"><span class="knot-dot" style="background:var(--stitch)"></span><span>결제</span></div><div class="dash"></div>
+    <div class="st on"><span class="knot-dot"></span><span>완료</span></div>
+  </div>
+
+  <h1 id="h" style="font-size:24px;margin-bottom:6px">결제를 확인하고 있어요</h1>
+  <p class="sub" id="msg" aria-live="polite">잠시만 기다려 주세요.</p>
+
+  <div class="card" id="orderCard" style="text-align:left;margin-bottom:22px" hidden>
+    <h3 id="orderName"></h3>
+    <div class="price-line"><span>주문번호</span><span id="orderId" style="font-family:monospace;font-size:13px"></span></div>
+    <div class="price-line total"><span>결제 금액</span><span id="orderAmount"></span></div>
+    <p style="margin-top:10px" id="receiptWrap" hidden><a class="stitch-link" id="receipt" target="_blank" rel="noopener">영수증 보기</a></p>
+  </div>
+
+  <div id="dlBox" hidden style="margin-bottom:22px">
+    <a class="btn" id="dlBtn" style="width:100%" rel="noopener"><span class="btn-hole"></span><span>EPUB 내려받기</span></a>
+    <p style="margin-top:10px"><button type="button" class="btn btn--ghost" id="copyBtn">내려받기 링크 복사</button></p>
+    <p class="sub" style="font-size:13px;text-align:left">내려받기 링크는 30일 동안 최대 5번까지 쓸 수 있어요. 링크를 복사해 메모나 메일에 저장해 두세요. 이 브라우저에서는 이 페이지에 다시 들어오면 링크가 보여요.<br>EPUB 파일은 리디, Apple Books, Play 북스 같은 EPUB 뷰어에서 열 수 있어요.</p>
+  </div>
+
+  <div id="savedBox" hidden style="text-align:left;margin-bottom:22px">
+    <h3 style="font-size:17px;margin-bottom:8px">이 브라우저에서 구매한 전자책</h3>
+    <div id="savedList"></div>
+  </div>
+
+  <p class="sub" style="font-size:13px">문제가 있으면 주문번호와 함께 <a class="stitch-link" href="mailto:hello@textopia.world">hello@textopia.world</a>로 알려 주세요.</p>
+  <div style="margin-top:14px"><a class="stitch-link" href="store.html">스토어로 돌아가기</a> · <a class="stitch-link" href="index.html">홈으로</a></div>
+</main>
+
+<footer>
+  <div class="ft-grid">
+    <div class="ft-brand"><b data-i18n="common.drawer.brand">텍스토피아</b><br><span data-i18n="common.footer.brandDesc">옷이 살아 숨 쉬는 세계. 버려진 것들의 두 번째 이야기.</span></div>
+    <div><b data-i18n="common.footer.exploreH">둘러보기</b><br><a class="stitch-link" href="world.html" data-i18n="common.footer.world">세계관</a><br><a class="stitch-link" href="imagebook.html" data-i18n="common.nav.imagebook">이미지북</a><br><a class="stitch-link" href="read.html" data-i18n="common.footer.read">무료 1화</a><br><a class="stitch-link" href="quiz.html" data-i18n="common.footer.quiz">파트너 옷 찾기</a><br><a class="stitch-link" href="store.html" data-i18n="common.footer.store">스토어</a><br><a class="stitch-link" href="contact.html" data-i18n="common.nav.contact">문의</a></div>
+    <div><b data-i18n="common.footer.policyH">약관·정책</b><br><a class="stitch-link" href="terms.html" data-i18n="common.footer.terms">이용약관</a><br><a class="stitch-link" href="privacy.html" data-i18n="common.footer.privacy">개인정보처리방침</a><br><a class="stitch-link" href="refund.html" data-i18n="common.footer.refund">환불정책</a><br><a class="stitch-link" href="faq.html" data-i18n="common.footer.faq">자주 묻는 질문</a></div>
+    <div class="ft-biz" data-i18n-html="common.footer.biz">텍스토피아는 오르션(AURCEAN)이 운영합니다 · 상호 오르션(AURCEAN) · 대표 권택준 · 사업자등록번호 609-35-66228 · 통신판매업 신고 제2026-화성동탄-0462호<br>경기도 화성시 동탄구 동탄감배산로 143 유림노르웨이숲 202동 1901호 · 전화 0502-1918-0704 · 문의 hello@textopia.world</div>
+  </div>
+  <div class="ft-bottom" data-i18n="common.footer.bottom">ⓒ 2026 AURCEAN. 오늘 당신의 옷은, 행복한가요?</div>
+</footer>
+
+<script src="assets/app.js?v=8"></script>
+<script>window.txPayManual = true; window.txPayLang = 'ko';</script>
+<script src="assets/pay.js?v=1"></script>
+<script>
+(function(){
+  var P = window.txPay, KEY = 'tx-purchases', DAY = 864e5;
+  var $ = function(id){ return document.getElementById(id); };
+  var q = new URLSearchParams(location.search);
+  var orderId = q.get('orderId'), token = q.get('token'), st = q.get('status');
+
+  function say(h, m){ $('h').textContent = h; $('msg').textContent = m || ''; }
+  function load(){ try { return JSON.parse(localStorage.getItem(KEY) || '[]').filter(function(x){ return x && x.url && Date.now() - x.at < 30 * DAY; }); } catch (e) { return []; } }
+  function save(o){ try { var a = load().filter(function(x){ return x.id !== o.id; }); a.unshift(o); localStorage.setItem(KEY, JSON.stringify(a.slice(0, 20))); } catch (e) {} }
+  function showSaved(exceptId){
+    var a = load().filter(function(x){ return x.id !== exceptId; });
+    if (!a.length) return;
+    var box = $('savedList'); box.textContent = '';
+    a.forEach(function(x){
+      var row = document.createElement('div'); row.className = 'price-line';
+      var name = document.createElement('span'); name.textContent = x.name + ' · ' + new Date(x.at).toLocaleDateString('ko-KR');
+      var link = document.createElement('a'); link.className = 'stitch-link'; link.href = x.url; link.textContent = '내려받기';
+      row.appendChild(name); row.appendChild(link); box.appendChild(row);
+    });
+    $('savedBox').hidden = false;
+  }
+  function showOrder(s){
+    $('orderName').textContent = s.orderName || '';
+    $('orderId').textContent = s.orderId;
+    $('orderAmount').textContent = P.won(s.amount);
+    if (s.receiptUrl && /^https:\/\//.test(s.receiptUrl)) { $('receipt').href = s.receiptUrl; $('receiptWrap').hidden = false; }
+    $('orderCard').hidden = false;
+  }
+  function showDownload(url){
+    $('dlBtn').href = url; $('dlBox').hidden = false;
+    $('copyBtn').onclick = function(){
+      var b = this;
+      (navigator.clipboard ? navigator.clipboard.writeText(url) : Promise.reject()).then(function(){ b.textContent = '복사했어요'; }, function(){ window.prompt('아래 링크를 복사해 두세요.', url); });
+    };
+  }
+
+  if (!orderId || !token) {
+    if (st === 'canceled') say('결제를 취소했어요', '결제가 이루어지지 않았어요. 다시 구매하려면 스토어로 돌아가 주세요.');
+    else if (st === 'failed') say('결제가 완료되지 않았어요', (q.get('message') || '결제 중 문제가 생겼어요.') + ' 다시 시도해 주세요.');
+    else if (load().length) say('구매한 전자책', '이 브라우저에서 결제한 전자책을 다시 내려받을 수 있어요.');
+    else say('확인할 결제가 없어요', '결제를 마치면 이 페이지에서 바로 내려받을 수 있어요.');
+    showSaved();
+    return;
+  }
+
+  fetch(P.PAY + '/v1/orders/' + encodeURIComponent(orderId) + '/status?token=' + encodeURIComponent(token), { cache: 'no-store' })
+    .then(function(r){ return r.json(); })
+    .then(function(s){
+      if (s.ok && s.site === P.SITE && s.status === 'paid') {
+        say('매듭이 지어졌어요', '결제가 확인됐어요. 아래에서 전자책을 내려받으세요.');
+        showOrder(s);
+        if (s.downloadUrl && s.downloadUrl.indexOf(P.PAY + '/v1/downloads/') === 0) {
+          showDownload(s.downloadUrl);
+          save({ id: s.orderId, name: s.orderName || '텍스토피아 전자책', url: s.downloadUrl, at: Date.now() });
+        } else {
+          $('msg').textContent = '결제는 확인됐는데 파일을 아직 준비하고 있어요. 주문번호를 적어 hello@textopia.world로 알려 주시면 바로 보내 드릴게요.';
+        }
+        try { window.txEvent && txEvent('purchase_done', { sku: s.sku }); } catch (e) {}
+        try { history.replaceState(null, '', location.pathname); } catch (e) {}
+      } else if (s.ok && s.status === 'created') {
+        say('입금을 기다리고 있어요', '가상계좌로 입금하시면 결제가 완료돼요. 입금 뒤 안내를 받지 못했다면 주문번호(' + s.orderId + ')를 적어 문의해 주세요.');
+      } else if (s.ok && (s.status === 'canceled' || s.status === 'partial_canceled')) {
+        say('취소된 주문이에요', '이 주문은 환불 처리되어 내려받을 수 없어요.');
+      } else if (s.ok) {
+        say('결제가 완료되지 않았어요', '결제가 확인되지 않은 주문이에요. 다시 시도해 주세요.');
+      } else if (s.code === 'TOKEN_EXPIRED') {
+        say('확인 시간이 지났어요', '결제 확인 링크는 30분 동안만 쓸 수 있어요. 주문번호(' + orderId + ')를 적어 문의해 주시면 확인해 드릴게요.');
+      } else {
+        say('결제를 확인하지 못했어요', '주문번호(' + orderId + ')를 적어 문의해 주세요.');
+      }
+      showSaved(s.orderId);
+    })
+    .catch(function(){
+      say('결제를 확인하지 못했어요', '네트워크 문제일 수 있어요. 잠시 뒤 이 페이지를 새로고침해 주세요.');
+      showSaved(orderId);
+    });
+})();
+</script>
+</body>
+</html>

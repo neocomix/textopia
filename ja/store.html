@@ -57,7 +57,7 @@
 <main class="section" style="padding-top:110px">
   <h1 style="font-size:clamp(24px,4.5vw,32px);margin-bottom:6px" data-i18n="store.h1">テクストピア 電子書籍ストア</h1>
   <p style="color:var(--ink-soft);font-size:14px;margin-bottom:10px" data-i18n="store.sub">DRMフリーEPUB。購入後すぐにダウンロード、どのビューアでも。</p>
-  <div class="demo-note" data-i18n-html="store.demoNote">🧵 DRMフリーEPUB · 決済完了画面からすぐにダウンロード（30日間・最大5回）。ダウンロード前なら7日以内に全額返金 · <a class="stitch-link" href="/refund">返金ポリシー</a></div>
+  <div class="demo-note" data-i18n-html="store.demoNote">🧵 DRMフリーEPUB · 決済完了画面からすぐにダウンロード（メール送信なし、決済後30日間・最大5回）。ダウンロード前なら7日以内に全額返金 · <a class="stitch-link" href="/refund">返金ポリシー</a></div>
 
   <div class="store-grid">
     <div class="card hero-card">
@@ -66,9 +66,9 @@
         <span class="vol">COMPLETE SET</span><span class="bt" data-i18n-html="store.set.cover">全3巻<br>セット</span>
       </div>
       <h3 data-i18n="store.set.title">Textopia 全3巻セット</h3>
-      <p data-i18n="store.set.desc">完結までひといきに。単巻より25%オフ + 作者あとがきスペシャル付き。</p>
-      <div class="price-line total" style="margin-top:8px"><span data-i18n="store.set.priceLabel">セット価格</span><span>9,900 KRW <s style="color:var(--ink-soft);font-weight:400;font-size:13px">13,500 KRW</s></span></div>
-      <a class="btn" style="width:100%" href="checkout.html?item=set" onclick="txEvent('cta_buy',{item:'set'})"><span class="btn-hole"></span><span data-i18n="store.set.buy">セットを購入する</span></a>
+      <p>完結までひといきに。作者あとがきスペシャル付き。</p>
+      <div class="price-line total" style="margin-top:8px"><span>会員価格</span><span><span data-sku="textopia-set">9,900 KRW</span></span></div>
+      <a class="btn" style="width:100%" href="/checkout.html?item=set" data-buy-sku="textopia-set" onclick="txEvent('cta_buy',{item:'set'})"><span class="btn-hole"></span><span data-i18n="store.set.buy">セットを購入する</span></a>
     </div>
     <div class="card">
       <div class="cover cover-2" style="aspect-ratio:2/3;border-radius:8px;margin-bottom:14px;display:flex;flex-direction:column;justify-content:space-between;padding:18px;color:#F7F1E3;font-family:var(--font-display)">
@@ -76,8 +76,8 @@
       </div>
       <h3 data-i18n="store.vol1.name">第1巻（単巻）</h3>
       <p data-i18n="store.vol1.desc">物語のはじまり。見知らぬ世界と、はじめてのひと針。</p>
-      <div class="price-line total" style="margin-top:8px"><span data-i18n="store.singleLabel">単巻価格</span><span>4,500 KRW</span></div>
-      <a class="btn btn--ghost" style="width:100%" href="checkout.html?item=vol1"><span data-i18n="store.vol1.buy">第1巻を購入する</span></a>
+      <div class="price-line total" style="margin-top:8px"><span>会員価格</span><span data-sku="textopia-vol-1">4,500 KRW</span></div>
+      <a class="btn btn--ghost" style="width:100%" href="/checkout.html?item=vol1" data-buy-sku="textopia-vol-1"><span data-i18n="store.vol1.buy">第1巻を購入する</span></a>
     </div>
     <div class="card">
       <div class="cover cover-3" style="aspect-ratio:2/3;border-radius:8px;margin-bottom:14px;display:flex;flex-direction:column;justify-content:space-between;padding:18px;color:#F7F1E3;font-family:var(--font-display)">
@@ -85,14 +85,15 @@
       </div>
       <h3 data-i18n="store.vol23.name">第2・3巻（単巻）</h3>
       <p data-i18n="store.vol23.desc">各4,500 KRW。まずは第1巻からどうぞ。</p>
-      <div class="price-line total" style="margin-top:8px"><span data-i18n="store.singleLabel">単巻価格</span><span data-i18n="store.vol23.priceEach">各4,500 KRW</span></div>
-      <a class="btn btn--ghost" style="width:100%" href="checkout.html?item=vol2"><span data-i18n="store.vol23.buy">購入する</span></a>
+      <div class="price-line total" style="margin-top:8px"><span>会員価格</span><span data-i18n="store.vol23.priceEach">各4,500 KRW</span></div>
+      <div style="display:flex;gap:8px"><a class="btn btn--ghost" style="flex:1" href="/checkout.html?item=vol2" data-buy-sku="textopia-vol-2"><span>第2巻を購入する</span></a><a class="btn btn--ghost" style="flex:1" href="/checkout.html?item=vol3" data-buy-sku="textopia-vol-3"><span>第3巻を購入する</span></a></div>
     </div>
   </div>
 
+  <p class="pay-withdrawal" style="font-size:13px;color:var(--ink-soft);margin:14px 0 0">電子書籍はデジタルコンテンツのため、ダウンロード後は申込みの撤回（返金）が制限されます。決済日から7日以内かつダウンロード前であれば全額返金いたします。</p>
   <h2 style="font-size:20px;margin:44px 0 12px" data-i18n="store.guide.h2">購入案内</h2>
-  <details class="acc"><summary data-i18n="store.guide.include">含まれるもの</summary><div data-i18n="store.guide.includeBody">EPUBファイル（購入者ウォーターマーク入り）、作者あとがき、無料アップデート（誤字修正版）。セット購入時にはスペシャル特典を。</div></details>
-  <details class="acc"><summary data-i18n="store.guide.download">ダウンロード方法</summary><div data-i18n="store.guide.downloadBody">決済完了後、メールでダウンロードリンクをお送りします。リンクは24時間以内に3回までご利用いただけます。期限が切れた場合は、再発行をお申し込みいただけます。</div></details>
+  <details class="acc"><summary data-i18n="store.guide.include">含まれるもの</summary><div data-i18n="store.guide.includeBody">EPUBファイル、作者あとがき、無料アップデート（誤字修正版）。セット購入時にはスペシャル特典を。</div></details>
+  <details class="acc"><summary data-i18n="store.guide.download">ダウンロード方法</summary><div data-i18n="store.guide.downloadBody">決済が完了すると、決済完了画面にダウンロードリンクが表示されます。メールは送信されません。リンクは決済後30日間、最大5回までご利用いただけますので保存しておいてください。紛失・期限切れの場合は、注文番号を添えてお問い合わせください。</div></details>
   <details class="acc"><summary data-i18n="store.guide.refund">返金規定</summary><div data-i18n="store.guide.refundBody">デジタル商品の特性上、ダウンロード前は全額返金、ダウンロード後の返金は難しくなります。無料の第1話でじっくり味わってから、お決めくださいね。</div></details>
 </main>
 
@@ -114,6 +115,7 @@
 </nav>
 
 <script src="/assets/app.js?v=8"></script>
+<script src="/assets/pay.js?v=1"></script>
 
 
 </body></html>

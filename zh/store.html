@@ -57,7 +57,7 @@
 <main class="section" style="padding-top:110px">
   <h1 style="font-size:clamp(24px,4.5vw,32px);margin-bottom:6px" data-i18n="store.h1">TEXTOPIA 电子书商店</h1>
   <p style="color:var(--ink-soft);font-size:14px;margin-bottom:10px" data-i18n="store.sub">无 DRM 的 EPUB。购买后即刻下载，可在任意阅读器中阅读。</p>
-  <div class="demo-note" data-i18n-html="store.demoNote">🧵 无DRM EPUB · 付款完成页面即可下载（30天内最多5次）。未下载前7日内可全额退款 · <a class="stitch-link" href="/refund">退款政策</a></div>
+  <div class="demo-note" data-i18n-html="store.demoNote">🧵 无DRM EPUB · 在付款完成页面直接下载（不发送邮件，付款后30天内最多5次）。未下载前7日内可全额退款 · <a class="stitch-link" href="/refund">退款政策</a></div>
 
   <div class="store-grid">
     <div class="card hero-card">
@@ -66,9 +66,9 @@
         <span class="vol">COMPLETE SET</span><span class="bt" data-i18n-html="store.set.cover">完整<br>三卷套装</span>
       </div>
       <h3 data-i18n="store.set.title">Textopia 完整三卷套装</h3>
-      <p data-i18n="store.set.desc">整个故事，从头到尾。相比单卷立省 25%，还附赠一篇特别的作者手记。</p>
-      <div class="price-line total" style="margin-top:8px"><span data-i18n="store.set.priceLabel">套装价</span><span>9,900 KRW <s style="color:var(--ink-soft);font-weight:400;font-size:13px">13,500 KRW</s></span></div>
-      <a class="btn" style="width:100%" href="checkout.html?item=set" onclick="txEvent('cta_buy',{item:'set'})"><span class="btn-hole"></span><span data-i18n="store.set.buy">购买套装</span></a>
+      <p>整个故事，从头到尾。还附赠一篇特别的作者手记。</p>
+      <div class="price-line total" style="margin-top:8px"><span>会员价</span><span><span data-sku="textopia-set">9,900 KRW</span></span></div>
+      <a class="btn" style="width:100%" href="/checkout.html?item=set" data-buy-sku="textopia-set" onclick="txEvent('cta_buy',{item:'set'})"><span class="btn-hole"></span><span data-i18n="store.set.buy">购买套装</span></a>
     </div>
     <div class="card">
       <div class="cover cover-2" style="aspect-ratio:2/3;border-radius:8px;margin-bottom:14px;display:flex;flex-direction:column;justify-content:space-between;padding:18px;color:#F7F1E3;font-family:var(--font-display)">
@@ -76,8 +76,8 @@
       </div>
       <h3 data-i18n="store.vol1.name">第一卷（单卷）</h3>
       <p data-i18n="store.vol1.desc">一切的起点——陌生的世界与第一针缝线。</p>
-      <div class="price-line total" style="margin-top:8px"><span data-i18n="store.singleLabel">单卷价</span><span>4,500 KRW</span></div>
-      <a class="btn btn--ghost" style="width:100%" href="checkout.html?item=vol1"><span data-i18n="store.vol1.buy">购买第一卷</span></a>
+      <div class="price-line total" style="margin-top:8px"><span>会员价</span><span data-sku="textopia-vol-1">4,500 KRW</span></div>
+      <a class="btn btn--ghost" style="width:100%" href="/checkout.html?item=vol1" data-buy-sku="textopia-vol-1"><span data-i18n="store.vol1.buy">购买第一卷</span></a>
     </div>
     <div class="card">
       <div class="cover cover-3" style="aspect-ratio:2/3;border-radius:8px;margin-bottom:14px;display:flex;flex-direction:column;justify-content:space-between;padding:18px;color:#F7F1E3;font-family:var(--font-display)">
@@ -85,14 +85,15 @@
       </div>
       <h3 data-i18n="store.vol23.name">第二、三卷（单卷）</h3>
       <p data-i18n="store.vol23.desc">每卷 4,500 KRW。建议先从第一卷读起。</p>
-      <div class="price-line total" style="margin-top:8px"><span data-i18n="store.singleLabel">单卷价</span><span data-i18n="store.vol23.priceEach">每卷 4,500 KRW</span></div>
-      <a class="btn btn--ghost" style="width:100%" href="checkout.html?item=vol2"><span data-i18n="store.vol23.buy">购买</span></a>
+      <div class="price-line total" style="margin-top:8px"><span>会员价</span><span data-i18n="store.vol23.priceEach">每卷 4,500 KRW</span></div>
+      <div style="display:flex;gap:8px"><a class="btn btn--ghost" style="flex:1" href="/checkout.html?item=vol2" data-buy-sku="textopia-vol-2"><span>购买第二卷</span></a><a class="btn btn--ghost" style="flex:1" href="/checkout.html?item=vol3" data-buy-sku="textopia-vol-3"><span>购买第三卷</span></a></div>
     </div>
   </div>
 
+  <p class="pay-withdrawal" style="font-size:13px;color:var(--ink-soft);margin:14px 0 0">电子书属于数字内容，下载后撤回订单（退款）将受到限制。付款之日起7日内且尚未下载的，可全额退款。</p>
   <h2 style="font-size:20px;margin:44px 0 12px" data-i18n="store.guide.h2">购买须知</h2>
-  <details class="acc"><summary data-i18n="store.guide.include">包含内容</summary><div data-i18n="store.guide.includeBody">EPUB 文件（含购买者水印）、作者手记，以及免费更新（勘误修订版）。购买套装另附特别附录。</div></details>
-  <details class="acc"><summary data-i18n="store.guide.download">如何下载</summary><div data-i18n="store.guide.downloadBody">付款完成后，下载链接会发送至你的邮箱。链接可在 24 小时内使用 3 次。若已过期，可申请重新发放。</div></details>
+  <details class="acc"><summary data-i18n="store.guide.include">包含内容</summary><div data-i18n="store.guide.includeBody">EPUB 文件、作者手记，以及免费更新（勘误修订版）。购买套装另附特别附录。</div></details>
+  <details class="acc"><summary data-i18n="store.guide.download">如何下载</summary><div data-i18n="store.guide.downloadBody">付款完成后，付款完成页面会显示下载链接，不会发送邮件。链接在付款后 30 天内最多可下载 5 次，请妥善保存。如链接丢失或过期，请附上订单号联系我们。</div></details>
   <details class="acc"><summary data-i18n="store.guide.refund">退款规则</summary><div data-i18n="store.guide.refundBody">由于这是数字商品，下载前可全额退款；下载之后则无法退款。建议先读一读免费的第一话，确认之后再做决定。</div></details>
 </main>
 
@@ -114,6 +115,7 @@
 </nav>
 
 <script src="/assets/app.js?v=8"></script>
+<script src="/assets/pay.js?v=1"></script>
 
 
 </body></html>

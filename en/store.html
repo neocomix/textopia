@@ -57,7 +57,7 @@
 <main class="section" style="padding-top:110px">
   <h1 style="font-size:clamp(24px,4.5vw,32px);margin-bottom:6px" data-i18n="store.h1">Textopia eBook Store</h1>
   <p style="color:var(--ink-soft);font-size:14px;margin-bottom:10px" data-i18n="store.sub">DRM-free EPUB. Download instantly, read in any viewer.</p>
-  <div class="demo-note" data-i18n-html="store.demoNote">🧵 DRM-free EPUB · Download right from the payment-complete screen (up to 5 times within 30 days). Full refund within 7 days if not yet downloaded · <a class="stitch-link" href="/refund">Refund Policy</a></div>
+  <div class="demo-note" data-i18n-html="store.demoNote">🧵 DRM-free EPUB · Download right from the payment-complete screen (no email is sent; up to 5 downloads within 30 days of payment). Full refund within 7 days if not yet downloaded · <a class="stitch-link" href="/refund">Refund Policy</a></div>
 
   <div class="store-grid">
     <div class="card hero-card">
@@ -66,9 +66,9 @@
         <span class="vol">COMPLETE SET</span><span class="bt" data-i18n-html="store.set.cover">Complete<br>3-Book Set</span>
       </div>
       <h3 data-i18n="store.set.title">Textopia Complete 3-Book Set</h3>
-      <p data-i18n="store.set.desc">The whole story, start to finish. 25% off vs. single volumes, plus a special author's note.</p>
-      <div class="price-line total" style="margin-top:8px"><span data-i18n="store.set.priceLabel">Set price</span><span>9,900 KRW <s style="color:var(--ink-soft);font-weight:400;font-size:13px">13,500 KRW</s></span></div>
-      <a class="btn" style="width:100%" href="checkout.html?item=set" onclick="txEvent('cta_buy',{item:'set'})"><span class="btn-hole"></span><span data-i18n="store.set.buy">Buy the Set</span></a>
+      <p>The whole story, start to finish, plus a special author's note.</p>
+      <div class="price-line total" style="margin-top:8px"><span>Member price</span><span><span data-sku="textopia-set">9,900 KRW</span></span></div>
+      <a class="btn" style="width:100%" href="/checkout.html?item=set" data-buy-sku="textopia-set" onclick="txEvent('cta_buy',{item:'set'})"><span class="btn-hole"></span><span data-i18n="store.set.buy">Buy the Set</span></a>
     </div>
     <div class="card">
       <div class="cover cover-2" style="aspect-ratio:2/3;border-radius:8px;margin-bottom:14px;display:flex;flex-direction:column;justify-content:space-between;padding:18px;color:#F7F1E3;font-family:var(--font-display)">
@@ -76,8 +76,8 @@
       </div>
       <h3 data-i18n="store.vol1.name">Book 1 (single volume)</h3>
       <p data-i18n="store.vol1.desc">Where it all begins — a strange world and the first stitch.</p>
-      <div class="price-line total" style="margin-top:8px"><span data-i18n="store.singleLabel">Single price</span><span>4,500 KRW</span></div>
-      <a class="btn btn--ghost" style="width:100%" href="checkout.html?item=vol1"><span data-i18n="store.vol1.buy">Buy Book 1</span></a>
+      <div class="price-line total" style="margin-top:8px"><span>Member price</span><span data-sku="textopia-vol-1">4,500 KRW</span></div>
+      <a class="btn btn--ghost" style="width:100%" href="/checkout.html?item=vol1" data-buy-sku="textopia-vol-1"><span data-i18n="store.vol1.buy">Buy Book 1</span></a>
     </div>
     <div class="card">
       <div class="cover cover-3" style="aspect-ratio:2/3;border-radius:8px;margin-bottom:14px;display:flex;flex-direction:column;justify-content:space-between;padding:18px;color:#F7F1E3;font-family:var(--font-display)">
@@ -85,14 +85,15 @@
       </div>
       <h3 data-i18n="store.vol23.name">Books 2 &amp; 3 (single volumes)</h3>
       <p data-i18n="store.vol23.desc">₩4,500 each. Start with Book 1 first.</p>
-      <div class="price-line total" style="margin-top:8px"><span data-i18n="store.singleLabel">Single price</span><span data-i18n="store.vol23.priceEach">₩4,500 each</span></div>
-      <a class="btn btn--ghost" style="width:100%" href="checkout.html?item=vol2"><span data-i18n="store.vol23.buy">Buy</span></a>
+      <div class="price-line total" style="margin-top:8px"><span>Member price</span><span data-i18n="store.vol23.priceEach">₩4,500 each</span></div>
+      <div style="display:flex;gap:8px"><a class="btn btn--ghost" style="flex:1" href="/checkout.html?item=vol2" data-buy-sku="textopia-vol-2"><span>Buy Book 2</span></a><a class="btn btn--ghost" style="flex:1" href="/checkout.html?item=vol3" data-buy-sku="textopia-vol-3"><span>Buy Book 3</span></a></div>
     </div>
   </div>
 
+  <p class="pay-withdrawal" style="font-size:13px;color:var(--ink-soft);margin:14px 0 0">Ebooks are digital content: once downloaded, the right of withdrawal (refund) is limited. Within 7 days of payment and before download, we refund in full.</p>
   <h2 style="font-size:20px;margin:44px 0 12px" data-i18n="store.guide.h2">Purchase Info</h2>
-  <details class="acc"><summary data-i18n="store.guide.include">What's included</summary><div data-i18n="store.guide.includeBody">EPUB file (with buyer watermark), author's note, and free updates (typo-corrected editions). A special bonus with the set.</div></details>
-  <details class="acc"><summary data-i18n="store.guide.download">How to download</summary><div data-i18n="store.guide.downloadBody">After payment, a download link is sent to your email. The link can be used up to 3 times within 24 hours. If it expires, you can request a new one.</div></details>
+  <details class="acc"><summary data-i18n="store.guide.include">What's included</summary><div data-i18n="store.guide.includeBody">EPUB file, author's note, and free updates (typo-corrected editions). A special bonus with the set.</div></details>
+  <details class="acc"><summary data-i18n="store.guide.download">How to download</summary><div data-i18n="store.guide.downloadBody">When payment is complete, the download link appears on the payment-complete screen. No email is sent. The link works for up to 5 downloads within 30 days of payment, so save it. If you lose it or it expires, contact us with your order number.</div></details>
   <details class="acc"><summary data-i18n="store.guide.refund">Refund policy</summary><div data-i18n="store.guide.refundBody">Because this is a digital product, full refunds are available before download; after download, refunds aren't possible. Try the free Chapter 1 to be sure before you decide.</div></details>
 </main>
 
@@ -114,6 +115,7 @@
 </nav>
 
 <script src="/assets/app.js?v=8"></script>
+<script src="/assets/pay.js?v=1"></script>
 
 
 </body></html>
