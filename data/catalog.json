@@ -1,0 +1,15 @@
+{
+ "works": [
+  {"slug":"500-years-ago","author":"antheia"},
+  {"slug":"500-years-later","author":"antheia"},
+  {"slug":"divorce-after-war","author":"antheia"},
+  {"slug":"god-is-not-a-man","author":"skotos"},
+  {"slug":"wifes-record","author":"skotos","unit":"chapter"},
+  {"slug":"man-who-became-god","author":"skotos"},
+  {"slug":"seal","author":"agon"},
+  {"slug":"reckless-heir","author":"agon"},
+  {"slug":"rain","author":"antheia","unit":"chapter"},
+  {"slug":"three-breakups","author":"antheia"}
+ ],
+ "bookOrder": ["why-impeached","trade-war-depression","cry-in-the-pool","chatgpt-talked-to-me","ai-50","brihadaranyaka-upanishad","2027-detonator","21st-century-meditations","bad-day-philosophy-prescription","yumong-jibyo","earth-absurd-almanac-2026","after-smartphone-ai-glasses","good-for-the-body-1","good-for-the-body-2","nobody-answered-1","nobody-answered-2","read-and-ignored-groupchat","physicist-jobless-uncle","broad-shallow-knowledge-for-men-1","broad-shallow-knowledge-for-men-2"]
+}
