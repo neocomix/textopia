@@ -4,14 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>주문·결제 — 텍스토피아</title>
-<meta name="description" content="텍스토피아 전 3권 DRM-free EPUB 세트. 이메일만 적으면 다운로드 링크를 보내드려요. (데모 결제)">
+<meta name="description" content="텍스토피아 전자책(DRM-free EPUB) 주문서. 오르션 결제 페이지에서 결제하고 바로 내려받으세요.">
+<meta name="robots" content="noindex">
 <link rel="canonical" href="https://textopia.world/checkout">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="텍스토피아">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:url" content="https://textopia.world/checkout">
 <meta property="og:title" content="주문·결제 — 텍스토피아">
-<meta property="og:description" content="텍스토피아 전 3권 DRM-free EPUB 세트. 이메일만 적으면 다운로드 링크를 보내드려요. (데모 결제)">
+<meta property="og:description" content="텍스토피아 전자책(DRM-free EPUB) 주문서. 오르션 결제 페이지에서 결제하고 바로 내려받으세요.">
 <meta property="og:image" content="https://textopia.world/assets/og-image.jpg?v=1">
 <meta property="og:image:secure_url" content="https://textopia.world/assets/og-image.jpg?v=1">
 <meta property="og:image:type" content="image/jpeg">
@@ -19,7 +20,7 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="주문·결제 — 텍스토피아">
-<meta name="twitter:description" content="텍스토피아 전 3권 DRM-free EPUB 세트. 이메일만 적으면 다운로드 링크를 보내드려요. (데모 결제)">
+<meta name="twitter:description" content="텍스토피아 전자책(DRM-free EPUB) 주문서. 오르션 결제 페이지에서 결제하고 바로 내려받으세요.">
 <meta name="twitter:image" content="https://textopia.world/assets/og-image.jpg?v=1">
 <link rel="stylesheet" href="assets/styles.css?v=6">
 <script src="assets/i18n.js?v=10"></script>
@@ -33,57 +34,70 @@
 
 <main class="narrow">
   <div class="steps">
-    <div class="st on"><span class="knot-dot"></span><span data-i18n="checkout.steps.order">주문</span></div><div class="dash"></div>
-    <div class="st"><span class="knot-dot"></span><span data-i18n="checkout.steps.pay">결제</span></div><div class="dash"></div>
-    <div class="st"><span class="knot-dot"></span><span data-i18n="checkout.steps.done">완료</span></div>
+    <div class="st on"><span class="knot-dot"></span><span>주문</span></div><div class="dash"></div>
+    <div class="st"><span class="knot-dot"></span><span>결제</span></div><div class="dash"></div>
+    <div class="st"><span class="knot-dot"></span><span>완료</span></div>
   </div>
 
-  <h1 data-i18n="checkout.h1">주문서</h1>
-  <p class="sub" data-i18n="checkout.sub">EPUB 다운로드 링크를 받을 이메일만 있으면 돼요.</p>
-  <div class="demo-note" data-i18n="checkout.demoNote">🧵 데모 결제예요. 카드 정보를 받지 않으며 실제로 결제되지도 않아요.</div>
+  <h1>주문서</h1>
+  <p class="sub">결제는 오르션 결제 페이지(pay.aurcean.com)에서 진행돼요. 결제가 끝나면 이 사이트로 돌아와 바로 내려받을 수 있어요.</p>
 
   <div class="card" style="margin-bottom:22px">
-    <div class="price-line"><span id="itemName">텍스토피아 전 3권 세트 (EPUB)</span><span id="itemPrice">9,900원</span></div>
-    <div class="price-line"><span data-i18n="checkout.price.disc">할인</span><span id="itemDisc">-3,600원</span></div>
-    <div class="price-line total"><span data-i18n="checkout.price.total">결제 금액</span><span id="itemTotal">9,900원</span></div>
+    <div class="price-line"><span id="itemName">텍스토피아 전 3권 세트 (EPUB)</span></div>
+    <div class="price-line total"><span>회원가</span><span id="itemPrice" data-sku="textopia-set"></span></div>
+  </div>
+
+  <div class="card" style="margin-bottom:22px;font-size:14px;line-height:1.7">
+    <b>받는 방법</b><br>
+    결제가 끝나면 완료 화면에 <b>EPUB 내려받기</b> 버튼이 나와요. 링크는 30일 동안 쓸 수 있고, 받을 수 있는 횟수가 정해져 있어요. 링크를 꼭 저장해 두세요.<br>
+    <b>환불</b><br>
+    디지털 상품이라 내려받기 전에는 전액 환불해 드리고, 내려받은 뒤에는 파일에 문제가 있는 경우가 아니면 환불이 어려워요. 자세한 내용은 <a class="stitch-link" href="refund.html">환불정책</a>을 확인해 주세요.
   </div>
 
   <form id="payForm">
-    <div class="field">
-      <label for="email" data-i18n="checkout.field.emailLabel">이메일 (다운로드 링크 수신)</label>
-      <input id="email" type="email" placeholder="you@example.com" data-i18n-attr="placeholder:checkout.field.emailPh" required>
-      <div class="hint" id="emailHint" data-i18n="checkout.field.emailHint">이메일 형식을 확인해 주세요</div>
-    </div>
-    <label class="check"><input type="checkbox" id="agree1" required><span data-i18n="checkout.agree.item1">디지털 상품 특성상 다운로드 후 환불되지 않음을 확인했어요. (필수)</span></label>
-    <label class="check"><input type="checkbox" id="agree2"><span data-i18n="checkout.agree.item2">출간 소식 뉴스레터도 받아볼래요. (선택)</span></label>
-    <button class="btn" type="submit" style="width:100%;margin-top:10px"><span class="btn-hole"></span><span data-i18n="checkout.pay">결제하기 (데모)</span></button>
+    <label class="check"><input type="checkbox" id="agree1"><span>상품 정보와 환불 기준을 확인했고, 내려받은 뒤에는 청약철회가 제한된다는 데 동의해요. (필수)</span></label>
+    <div id="agreeHint" style="display:none;font-size:12.5px;color:var(--danger);margin-top:5px">필수 항목에 동의해 주세요</div>
+    <button class="btn" type="submit" id="payBtn" style="width:100%;margin-top:10px"><span class="btn-hole"></span><span id="payLabel">결제하러 가기</span></button>
+    <p class="sub" id="payNote" style="font-size:13px;margin-top:10px">카드·간편결제는 토스페이먼츠로 안전하게 처리돼요.</p>
   </form>
+  <div style="text-align:center;margin-top:18px"><a class="stitch-link" href="store.html">스토어로 돌아가기</a></div>
 </main>
 
 <script src="assets/app.js?v=8"></script>
+<script>window.txPayManual = true; window.txPayLang = 'ko';</script>
+<script src="assets/pay.js?v=1"></script>
 <script>
 (function(){
-  const items = window.txT('checkout.items') || {
-    set:["텍스토피아 전 3권 세트 (EPUB)","9,900원","-3,600원","9,900원"],
-    vol1:["텍스토피아 1권 — 수선되지 않는 운명 (EPUB)","4,500원","0원","4,500원"],
-    vol2:["텍스토피아 2권 — 아이언 스티치의 그림자 (EPUB)","4,500원","0원","4,500원"]
-  };
-  const q = new URLSearchParams(location.search).get('item') || 'set';
-  const it = items[q] || items.set;
-  itemName.textContent = it[0]; itemPrice.textContent = it[1];
-  itemDisc.textContent = it[2]; itemTotal.textContent = it[3];
-
-  document.getElementById('payForm').addEventListener('submit', e=>{
-    e.preventDefault();
-    const em = document.getElementById('email').value.trim();
-    const ok = /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em);
-    document.getElementById('emailHint').style.display = ok ? 'none':'block';
-    if(!ok) return;
-    txEvent('checkout_demo',{item:q, newsletter:document.getElementById('agree2').checked});
-    const btn = e.target.querySelector('.btn');
-    btn.disabled = true; btn.innerHTML = window.txT('checkout.msg.paying') || '실을 꿰는 중…';
-    setTimeout(()=> location.href = 'success.html?item='+q, 900);
+  var P = window.txPay;
+  var key = new URLSearchParams(location.search).get('item');
+  var it = P.ITEMS[key] ? P.ITEMS[key] : P.ITEMS.set;
+  if (!P.ITEMS[key]) key = 'set';
+  document.getElementById('itemName').textContent = it.name;
+  var priceEl = document.getElementById('itemPrice');
+  priceEl.setAttribute('data-sku', it.sku);
+  var btn = document.getElementById('payBtn');
+  btn.setAttribute('data-buy-sku', it.sku);
+  document.getElementById('payLabel').setAttribute('data-buy-label', '');
+  var md = document.querySelector('meta[name="description"]');
+  if (md) md.setAttribute('content', '텍스토피아 전자책(DRM-free EPUB) 주문서. 오르션 결제 페이지에서 결제하고 바로 내려받으세요.');
+  var soldout = false;
+  P.paint().then(function(res){
+    if (res.ok && !res.map[it.sku]) {
+      soldout = true; btn.disabled = true;
+      document.getElementById('payNote').textContent = '이 상품은 아직 판매 준비 중이에요. 조금만 기다려 주세요.';
+    }
   });
+  document.getElementById('payForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var ok = document.getElementById('agree1').checked;
+    document.getElementById('agreeHint').style.display = ok ? 'none' : 'block';
+    if (!ok || soldout) return;
+    try { window.txEvent && txEvent('checkout_start', {item: key}); } catch (err) {}
+    btn.disabled = true;
+    document.getElementById('payLabel').textContent = '결제 페이지로 이동하는 중…';
+    location.href = P.checkoutUrl(it.sku);
+  });
+  window.addEventListener('pageshow', function(){ if (!soldout) { btn.disabled = false; document.getElementById('payLabel').textContent = '결제하러 가기'; } });
 })();
 </script>
 </body>

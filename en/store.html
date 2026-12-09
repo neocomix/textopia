@@ -67,8 +67,8 @@
       </div>
       <h3 data-i18n="store.set.title">Textopia Complete 3-Book Set</h3>
       <p data-i18n="store.set.desc">The whole story, start to finish. 25% off vs. single volumes, plus a special author's note.</p>
-      <div class="price-line total" style="margin-top:8px"><span data-i18n="store.set.priceLabel">Set price</span><span>9,900 KRW <s style="color:var(--ink-soft);font-weight:400;font-size:13px">13,500 KRW</s></span></div>
-      <a class="btn" style="width:100%" href="checkout.html?item=set" onclick="txEvent('cta_buy',{item:'set'})"><span class="btn-hole"></span><span data-i18n="store.set.buy">Buy the Set</span></a>
+      <div class="price-line total" style="margin-top:8px"><span data-i18n="store.set.priceLabel">Set price</span><span><span data-sku="textopia-set">9,900 KRW</span> <s style="color:var(--ink-soft);font-weight:400;font-size:13px">13,500 KRW</s></span></div>
+      <a class="btn" style="width:100%" href="/checkout.html?item=set" data-buy-sku="textopia-set" onclick="txEvent('cta_buy',{item:'set'})"><span class="btn-hole"></span><span data-i18n="store.set.buy">Buy the Set</span></a>
     </div>
     <div class="card">
       <div class="cover cover-2" style="aspect-ratio:2/3;border-radius:8px;margin-bottom:14px;display:flex;flex-direction:column;justify-content:space-between;padding:18px;color:#F7F1E3;font-family:var(--font-display)">
@@ -76,8 +76,8 @@
       </div>
       <h3 data-i18n="store.vol1.name">Book 1 (single volume)</h3>
       <p data-i18n="store.vol1.desc">Where it all begins — a strange world and the first stitch.</p>
-      <div class="price-line total" style="margin-top:8px"><span data-i18n="store.singleLabel">Single price</span><span>4,500 KRW</span></div>
-      <a class="btn btn--ghost" style="width:100%" href="checkout.html?item=vol1"><span data-i18n="store.vol1.buy">Buy Book 1</span></a>
+      <div class="price-line total" style="margin-top:8px"><span data-i18n="store.singleLabel">Single price</span><span data-sku="textopia-vol-1">4,500 KRW</span></div>
+      <a class="btn btn--ghost" style="width:100%" href="/checkout.html?item=vol1" data-buy-sku="textopia-vol-1"><span data-i18n="store.vol1.buy">Buy Book 1</span></a>
     </div>
     <div class="card">
       <div class="cover cover-3" style="aspect-ratio:2/3;border-radius:8px;margin-bottom:14px;display:flex;flex-direction:column;justify-content:space-between;padding:18px;color:#F7F1E3;font-family:var(--font-display)">
@@ -86,7 +86,7 @@
       <h3 data-i18n="store.vol23.name">Books 2 &amp; 3 (single volumes)</h3>
       <p data-i18n="store.vol23.desc">₩4,500 each. Start with Book 1 first.</p>
       <div class="price-line total" style="margin-top:8px"><span data-i18n="store.singleLabel">Single price</span><span data-i18n="store.vol23.priceEach">₩4,500 each</span></div>
-      <a class="btn btn--ghost" style="width:100%" href="checkout.html?item=vol2"><span data-i18n="store.vol23.buy">Buy</span></a>
+      <div style="display:flex;gap:8px"><a class="btn btn--ghost" style="flex:1" href="/checkout.html?item=vol2" data-buy-sku="textopia-vol-2"><span>Buy Book 2</span></a><a class="btn btn--ghost" style="flex:1" href="/checkout.html?item=vol3" data-buy-sku="textopia-vol-3"><span>Buy Book 3</span></a></div>
     </div>
   </div>
 
@@ -114,6 +114,7 @@
 </nav>
 
 <script src="/assets/app.js?v=8"></script>
+<script src="/assets/pay.js?v=1"></script>
 
 
 </body></html>

@@ -67,8 +67,8 @@
       </div>
       <h3 data-i18n="store.set.title">Textopia 全3巻セット</h3>
       <p data-i18n="store.set.desc">完結までひといきに。単巻より25%オフ + 作者あとがきスペシャル付き。</p>
-      <div class="price-line total" style="margin-top:8px"><span data-i18n="store.set.priceLabel">セット価格</span><span>9,900 KRW <s style="color:var(--ink-soft);font-weight:400;font-size:13px">13,500 KRW</s></span></div>
-      <a class="btn" style="width:100%" href="checkout.html?item=set" onclick="txEvent('cta_buy',{item:'set'})"><span class="btn-hole"></span><span data-i18n="store.set.buy">セットを購入する</span></a>
+      <div class="price-line total" style="margin-top:8px"><span data-i18n="store.set.priceLabel">セット価格</span><span><span data-sku="textopia-set">9,900 KRW</span> <s style="color:var(--ink-soft);font-weight:400;font-size:13px">13,500 KRW</s></span></div>
+      <a class="btn" style="width:100%" href="/checkout.html?item=set" data-buy-sku="textopia-set" onclick="txEvent('cta_buy',{item:'set'})"><span class="btn-hole"></span><span data-i18n="store.set.buy">セットを購入する</span></a>
     </div>
     <div class="card">
       <div class="cover cover-2" style="aspect-ratio:2/3;border-radius:8px;margin-bottom:14px;display:flex;flex-direction:column;justify-content:space-between;padding:18px;color:#F7F1E3;font-family:var(--font-display)">
@@ -76,8 +76,8 @@
       </div>
       <h3 data-i18n="store.vol1.name">第1巻（単巻）</h3>
       <p data-i18n="store.vol1.desc">物語のはじまり。見知らぬ世界と、はじめてのひと針。</p>
-      <div class="price-line total" style="margin-top:8px"><span data-i18n="store.singleLabel">単巻価格</span><span>4,500 KRW</span></div>
-      <a class="btn btn--ghost" style="width:100%" href="checkout.html?item=vol1"><span data-i18n="store.vol1.buy">第1巻を購入する</span></a>
+      <div class="price-line total" style="margin-top:8px"><span data-i18n="store.singleLabel">単巻価格</span><span data-sku="textopia-vol-1">4,500 KRW</span></div>
+      <a class="btn btn--ghost" style="width:100%" href="/checkout.html?item=vol1" data-buy-sku="textopia-vol-1"><span data-i18n="store.vol1.buy">第1巻を購入する</span></a>
     </div>
     <div class="card">
       <div class="cover cover-3" style="aspect-ratio:2/3;border-radius:8px;margin-bottom:14px;display:flex;flex-direction:column;justify-content:space-between;padding:18px;color:#F7F1E3;font-family:var(--font-display)">
@@ -86,7 +86,7 @@
       <h3 data-i18n="store.vol23.name">第2・3巻（単巻）</h3>
       <p data-i18n="store.vol23.desc">各4,500 KRW。まずは第1巻からどうぞ。</p>
       <div class="price-line total" style="margin-top:8px"><span data-i18n="store.singleLabel">単巻価格</span><span data-i18n="store.vol23.priceEach">各4,500 KRW</span></div>
-      <a class="btn btn--ghost" style="width:100%" href="checkout.html?item=vol2"><span data-i18n="store.vol23.buy">購入する</span></a>
+      <div style="display:flex;gap:8px"><a class="btn btn--ghost" style="flex:1" href="/checkout.html?item=vol2" data-buy-sku="textopia-vol-2"><span>第2巻を購入する</span></a><a class="btn btn--ghost" style="flex:1" href="/checkout.html?item=vol3" data-buy-sku="textopia-vol-3"><span>第3巻を購入する</span></a></div>
     </div>
   </div>
 
@@ -114,6 +114,7 @@
 </nav>
 
 <script src="/assets/app.js?v=8"></script>
+<script src="/assets/pay.js?v=1"></script>
 
 
 </body></html>
