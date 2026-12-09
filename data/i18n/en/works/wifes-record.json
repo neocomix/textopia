@@ -1,0 +1,77 @@
+{
+ "title": "A Wife's Record",
+ "genre": "Psychological Thriller · Mystery",
+ "tagline": "The night a red coat fell, a diary begins",
+ "logline": "A person in a red coat lies fallen in a Haebangchon alley in November. Lieutenant Kang Mu-jin of the Yongsan Police Station's violent crimes team, under pressure to close this case as a simple unnatural death, sits down across from a husband holding a diary.",
+ "synopsis": [
+  "In November 2026, a body in a red coat is found in the alley beneath a rooftop studio in Haebangchon. Detective Kang Mu-jin, called to the scene, senses something off in small traces: a coat bigger than the body, two cups of chrysanthemum tea, two half-burned cigarettes. But the higher-ups hurry to close the case as an \"apparent suicide.\"",
+  "The owner of the rooftop studio appears before Mu-jin. This is Yu Seol, an artist who makes preserved flowers. Showing no surprise, Yu Seol recognizes the coat and speaks as if able to see at a glance what Mu-jin has long kept hidden. Then Yu Seol hands over the diary that has been kept all this time, \"A Wife's Record.\"",
+  "This novel alternates between Mu-jin's investigation and the story of \"that person\" in the diary. It is a story in which the same sentence reads differently each time you turn a chapter. It is recommended for readers who like the rereading structure of The Flamingo's Seat and the restrained distance of Decision to Leave."
+ ],
+ "world": {
+  "intro": "The setting is Seoul from November 2026 into the following winter. In an era when the prosecutors' office has been abolished and the police are at the center of investigations, the case spreads from Haebangchon in Yongsan through Itaewon, Hongdae, Hapjeong and Mapo.",
+  "items": [
+   {
+    "name": "The Haebangchon Rooftop",
+    "desc": "Where Yu Seol's studio stands. The case begins in a narrow alley between a steep slope and multi-family houses."
+   },
+   {
+    "name": "The Yongsan Police Station Violent Crimes Team",
+    "desc": "The team Mu-jin belongs to. An organizational air in which people know each other's circumstances but never mention them governs the pace of the investigation."
+   },
+   {
+    "name": "The Hongdae Workshop",
+    "desc": "A workshop where Yu Seol holds a one-day class every Saturday evening, and where the trail of her movements on the day of the incident is followed."
+   },
+   {
+    "name": "The Hapjeong Gathering",
+    "desc": "A small anonymous support group for people left alone after someone close to them changed. It is a fictional group, not a real organization."
+   },
+   {
+    "name": "The Chapters of Record",
+    "desc": "Investigation chapters are written in a spare third person that follows Mu-jin, and diary chapters in a first-person monologue addressed only to \"that person.\""
+   }
+  ]
+ },
+ "characters": [
+  {
+   "name": "Kang Mu-jin",
+   "role": "Protagonist",
+   "desc": "A thirty-eight-year-old lieutenant on the Yongsan Police Station's violent crimes team. Precise in observation and sparing with words, Mu-jin has told no one about a loss from long ago."
+  },
+  {
+   "name": "Yu Seol",
+   "role": "Key Figure",
+   "desc": "A thirty-six-year-old preserved flower artist with a studio on a Haebangchon rooftop. Yu Seol hates lies but is isolated and worn out, and began keeping the diary as a counseling assignment."
+  },
+  {
+   "name": "Yoon Se-hui",
+   "role": "Yu Seol's Wife",
+   "desc": "A thirty-five-year-old Pilates studio owner. She clings only to the name of marriage, carrying the feeling of having lost someone she loved without being consulted, and she is not drawn as a simple villain."
+  },
+  {
+   "name": "Min Do-hyeon",
+   "role": "Mu-jin's Former Lover",
+   "desc": "A forty-year-old pediatrician in Mapo. He wears the face of a kind, model family man, and appears before Mu-jin again after six years."
+  },
+  {
+   "name": "Park Jun-yeong",
+   "role": "Junior Detective",
+   "desc": "A thirty-one-year-old sergeant and Mu-jin's junior. He is preparing for a promotion exam, and a casual remark he tosses off at the scene comes back around later."
+  },
+  {
+   "name": "Team Leader",
+   "role": "Superior",
+   "desc": "The forty-eight-year-old head of the violent crimes team, regarded by those around him as a model husband. He hurries to cover the case as a simple unnatural death."
+  }
+ ],
+ "keywords": [
+  "#PsychologicalThriller",
+  "#Mystery",
+  "#Detective",
+  "#Diary",
+  "#Reread",
+  "#DoubleLife"
+ ],
+ "notice": "Contains a death and its investigation, transgender characters and the prejudice and discrimination surrounding them, and themes of conflict and violence in the home. No age rating could be confirmed from the manuscript, so none is listed."
+}

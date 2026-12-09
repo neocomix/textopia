@@ -1,0 +1,77 @@
+{
+  "title": "El registro de la esposa",
+  "genre": "Thriller psicológico · misterio",
+  "tagline": "La noche en que cayó el abrigo rojo, empieza un diario",
+  "logline": "En un callejón de Haebangchon, en noviembre, yace una persona con un abrigo rojo. El inspector Kang Mujin, del equipo de crímenes violentos de la comisaría de Yongsan, bajo la presión de cerrar el caso como una simple muerte sospechosa, se sienta frente a un marido que sostiene un diario.",
+  "synopsis": [
+    "En noviembre de 2026, en el callejón bajo el estudio de la azotea de Haebangchon, se encuentra el cadáver de una persona con un abrigo rojo. El detective Kang Mujin, que acude a la escena, siente que algo no cuadra en pequeños rastros: un abrigo más grande que el cuerpo, dos tazas de té de crisantemo y dos cigarrillos apagados a medio fumar. Pero los superiores se apresuran a cerrar el caso como «una muerte sospechosa con apariencia de suicidio».",
+    "Ante Mujin aparece la dueña del estudio de la azotea: Yu Seol, artista de flores preservadas. Yu Seol reconoce el abrigo sin sorprenderse y habla como si viera de un vistazo lo que Mujin lleva tanto tiempo ocultando. Y le entrega algo: el diario que ha ido escribiendo, «El registro de la esposa».",
+    "Esta novela sigue alternadamente la investigación de Mujin y la historia de «esa persona» en el diario. Es una historia en la que la misma frase se lee distinto cada vez que se pasa de capítulo. Se la recomienda a quienes disfrutan de la estructura de relectura de «Honghagui jari» (El lugar de los flamencos) y de la distancia contenida de «Decisión de partir»."
+  ],
+  "world": {
+    "intro": "El escenario es el Seúl de noviembre de 2026 hasta el invierno siguiente. Es una época en que, tras la abolición de la Fiscalía, la policía ocupa el centro de la investigación, y el caso se extiende desde Haebangchon, en Yongsan, por Itaewon, Hongdae, Hapjeong y Mapo.",
+    "items": [
+      {
+        "name": "La azotea de Haebangchon",
+        "desc": "Donde está el estudio de Yu Seol. El caso empieza en un callejón estrecho entre una cuesta empinada y casas multifamiliares."
+      },
+      {
+        "name": "El equipo de crímenes violentos de la comisaría de Yongsan",
+        "desc": "El equipo al que pertenece Mujin. El ambiente de una organización en la que todos conocen las circunstancias de los demás y nadie las menciona marca el ritmo de la investigación."
+      },
+      {
+        "name": "El taller de Hongdae",
+        "desc": "Taller donde Yu Seol da cada sábado por la tarde un taller de un día; allí se sigue el rastro de lo que hizo el día del caso."
+      },
+      {
+        "name": "El grupo de Hapjeong",
+        "desc": "Pequeño grupo de conversación anónimo en el que se reúnen quienes se quedaron solos después de que alguien cercano cambiara. No es una organización real, sino un grupo ficticio."
+      },
+      {
+        "name": "Los capítulos del registro",
+        "desc": "Los capítulos de la investigación están escritos en una tercera persona concisa que sigue a Mujin, y los del diario, en un monólogo en primera persona dirigido solo a «esa persona»."
+      }
+    ]
+  },
+  "characters": [
+    {
+      "name": "Kang Mujin",
+      "role": "Protagonista",
+      "desc": "Inspector del equipo de crímenes violentos de la comisaría de Yongsan, de 38 años. Observa con exactitud, habla poco y ha vivido sin contarle a nadie una pérdida de hace mucho tiempo."
+    },
+    {
+      "name": "Yu Seol",
+      "role": "Figura central",
+      "desc": "Artista de flores preservadas de 36 años, con estudio en una azotea de Haebangchon. Detesta la mentira, pero está aislada y agotada, y empezó a escribir un diario como tarea de terapia."
+    },
+    {
+      "name": "Yun Sehui",
+      "role": "Esposa de Yu Seol",
+      "desc": "Directora de un estudio de pilates de 35 años. Con el sentimiento de haber perdido sin consultar a la persona que amaba, se aferra solo al nombre de matrimonio; es un personaje que no se retrata como una simple villana."
+    },
+    {
+      "name": "Min Dohyeon",
+      "role": "Antiguo amor de Mujin",
+      "desc": "Pediatra de Mapo de 40 años. Tiene el rostro de un cabeza de familia ejemplar y amable, y reaparece ante Mujin después de seis años."
+    },
+    {
+      "name": "Park Junyeong",
+      "role": "Detective subalterno",
+      "desc": "Sargento de 31 años, subalterno de Mujin. Prepara un examen de ascenso, y una frase que soltó a la ligera en la escena del caso vuelve más tarde por la espalda."
+    },
+    {
+      "name": "El jefe del equipo",
+      "role": "Superior",
+      "desc": "Jefe del equipo de crímenes violentos, de 48 años, a quien todos consideran un marido ejemplar. Se apresura a cerrar el caso como una simple muerte sospechosa."
+    }
+  ],
+  "keywords": [
+    "#thrillerpsicológico",
+    "#misterio",
+    "#detective",
+    "#diario",
+    "#relectura",
+    "#vidadoble"
+  ],
+  "notice": "Aparecen una muerte y el proceso de investigación, un personaje de la diversidad sexual (transgénero) y los prejuicios y la discriminación que lo rodean, y temas de conflicto y violencia doméstica. No se indica clasificación por edades porque no se pudo comprobar en el manuscrito."
+}

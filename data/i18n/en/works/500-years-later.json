@@ -1,0 +1,93 @@
+{
+ "title": "The Man I'll Protect Five Hundred Years Later",
+ "genre": "Korean-Japanese-Chinese Folklore Occult Romance Fantasy (Sequel to The Man I Killed Five Hundred Years Ago)",
+ "tagline": "This time I'm the one who protects: five years into marriage",
+ "logline": "Beom, the former Mountain Lord who became human and has been growing old with Seo-ha, is five years into marriage when the spark fades. That winter, a kind Japanese investor approaches Seo-ha, and a beautiful woman who promises to give Beom back his power approaches him. As two traps are laid between the couple, an old calamity wakes across the sea.",
+ "synopsis": [
+  "Some years have passed since Seo-ha and Beom decided to grow old together. The heart on the rolled omelet is gone, and fights over the remote and lines like \"Back then, you used honorifics with me\" are the daily routine. Seo-ha feels she looks after everyone while no one looks after her, and Beom feels that, without his power, he is a burden to her.",
+  "In that gap, the chairman of a Japanese investment firm appears over the Sanmaru investment deal and sincerely recognizes Seo-ha's work. Around the same time, a beautiful consultant joins Beom's forestry field team, and a silver-haired wolf mountain god gets involved too, so that every time Beom gets jealous, white-tiger ears pop out of his head.",
+  "On a rainy night, a baby fox with a single tail lies collapsed in front of Seo-ha's door. In this story that moves between Korea, Japan and China, the one doing the protecting changes. This time it is Seo-ha's turn to protect Beom."
+ ],
+ "world": {
+  "intro": "A sequel whose stage widens from Korea to Japan and China. Every land has its guardians and the calamities that covet it, and the line between sides is not nationality but whether one is a \"guardian\" or a \"calamity.\"",
+  "items": [
+   {
+    "name": "Guardians of Every Land",
+    "desc": "The basic rule of this story is that wherever there are mountains and rivers, there is a being that guards that land."
+   },
+   {
+    "name": "Earth Veins and Human Customs",
+    "desc": "The land's energy is said to stay alive only where people keep up the customs of honoring it, such as mountain rites, village guardian trees, shamanic rituals and shrine visits."
+   },
+   {
+    "name": "The Baekdu-daegan Is the Hinge",
+    "desc": "The Baekdu-daegan is the only link joining the island's veins to the continent's. The fight over this spot is at the heart of the story."
+   },
+   {
+    "name": "Japanese Yokai and Divine Beasts",
+    "desc": "Beings from Japanese folklore appear, including a wolf mountain god who guards the keystone, the catfish said to cause earthquakes, and onmyoji families."
+   },
+   {
+    "name": "Chinese Divine Beasts and Taoist Priests",
+    "desc": "Set at the foot of Changbai Mountain, the Chinese side of Baekdusan, a divine beast who knows the names of all the Taoist priests and yokai joins the story."
+   },
+   {
+    "name": "The Three-Nation Yokai Response Alliance",
+    "desc": "A secret cooperative system in which Korea's Baeksan, Japan's onmyoji families and China's Taoist priests join forces."
+   }
+  ]
+ },
+ "characters": [
+  {
+   "name": "Yoon Seo-ha",
+   "role": "Protagonist",
+   "desc": "Thirty-six, team lead at J&Company. Her body ages again, but her shaman's blood is unchanged. Worn out from juggling work and home, she steps forward as the true protagonist of this story."
+  },
+  {
+   "name": "Seo Beom",
+   "role": "Love Interest",
+   "desc": "The former Mountain Lord of Jirisan, now an employee on Baeksan's forestry field team. The borrowed skills and the power are gone, but when he gets jealous or worked up, white-tiger ears still pop out of his head."
+  },
+  {
+   "name": "Ara (Hong Mi-ju)",
+   "role": "Ally",
+   "desc": "A Korean gumiho with six tails remaining, and still a top actor. Like an older sister to Seo-ha, she is the first to catch the scent of anything suspicious.",
+   "quote": "Orabeoni, that woman smells like our kind."
+  },
+  {
+   "name": "Choi I-hyeon",
+   "role": "Ally",
+   "desc": "Head of Baeksan. He keeps his feelings for Seo-ha buried and serves as the Korean lead at the headquarters of the three-nation alliance."
+  },
+  {
+   "name": "Steward Oh (Oh Seon-hwa)",
+   "role": "Ally",
+   "desc": "A mansin of the Mountain Lord's household. She relies on a wheelchair and a cane, yet her nagging is as active as ever."
+  },
+  {
+   "name": "Kurosawa Jin",
+   "role": "New Character",
+   "desc": "Chairman of a major Japanese investment firm. Graceful and kind, he approaches Seo-ha over the Sanmaru investment deal, and he sincerely recognizes her work.",
+   "quote": "Team Lead Yoon, you always protect others first. Who protects you?"
+  },
+  {
+   "name": "Magami",
+   "role": "New Character",
+   "desc": "A silver-haired wolf mountain god who guards Japan's keystone. He is Beom's comic jealousy target: all Seo-ha has to do is say \"he has a wolfish look,\" and Beom's ears shoot up."
+  },
+  {
+   "name": "Somi",
+   "role": "New Character",
+   "desc": "A young fox yokai with only one tail. Chased until she collapses at Seo-ha's door, she ends up binding the couple's rocky marriage together through what amounts to \"parenting.\""
+  }
+ ],
+ "keywords": [
+  "#RomanceFantasy",
+  "#Sequel",
+  "#MarriageSlump",
+  "#KoreaChinaJapanFolklore",
+  "#YokaiParenting",
+  "#OfficeRomance"
+ ],
+ "notice": "A sequel for readers who have already read The Man I Killed Five Hundred Years Ago; it assumes knowledge of the first book's ending. Contains battle and peril scenes."
+}

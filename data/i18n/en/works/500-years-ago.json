@@ -1,0 +1,92 @@
+{
+ "title": "The Man I Killed Five Hundred Years Ago",
+ "genre": "Hiking × Korean Folklore Occult Romance Fantasy",
+ "tagline": "On Jirisan in midwinter, she wakes a Mountain Lord who has slept for five hundred years",
+ "logline": "Yoon Seo-ha, a thirty-one-year-old ad executive who has just had her pitch stolen and been dumped by her boyfriend, climbs Jirisan in a winter rage and ends up stranded in a blizzard. Her rescuer is Beom, the white-tiger Mountain Lord who has slept for five hundred years. And the person who drove a blade into his chest five hundred years ago was Seo-ha's past self.",
+ "synopsis": [
+  "On the day her boyfriend of three years ends things with a single text, Seo-ha also has the pitch she spent three sleepless months on taken by her boss. Exhausted and furious, she climbs Jirisan in December, gets caught in a heavy snowstorm and is stranded. The blood she sheds breaks a seal that has held for five hundred years.",
+  "The white-tiger Mountain Lord Beom wakes and follows Seo-ha all the way to unfamiliar, modern Seoul. He \"borrows\" human skills and picks them up fast, yet around Seo-ha he is a gentle, clumsy man. When her studio apartment is suddenly sold out from under her, Seo-ha moves into a home arranged by Beom's people, and a top actor in disguise and a gentlemanly chaebol heir begin to orbit her.",
+  "At the office she is a realist and a contender for team lead; after work she is the Mountain Lord's unlikely lover. Following real hiking trails from Jirisan to Bukhansan and the peaks of the Baekdu-daegan, Seo-ha comes face to face with her own story from five hundred years ago."
+ ],
+ "world": {
+  "intro": "Set on the real trails of modern Seoul and the Baekdu-daegan mountain range, this is a world where the yokai and spirit beings of the Samguk Yusa, folktales and shamanic belief live among modern society.",
+  "items": [
+   {
+    "name": "The Mountain Lord (Sangun)",
+    "desc": "The tiger long revered as the messenger of the mountain god and master of the mountain. In this story, the white tiger Beom of Jirisan's Chilseon Valley has held that place."
+   },
+   {
+    "name": "The Peaks of the Baekdu-daegan",
+    "desc": "The real hiking trails of Jirisan, Sobaeksan, Taebaeksan, Odaesan, Seoraksan and Bukhansan become the roads of the story. Spiritual energy runs through each mountain, and gathering it is the key to the plot."
+   },
+   {
+    "name": "Yokai of Korean Folklore",
+    "desc": "Beings from real folktales, such as the Geuseunde, Eoduksini, Dueoksini, Changgwi and Haetae, appear with their own rules and weaknesses."
+   },
+   {
+    "name": "The Baeksan Society",
+    "desc": "An organization that grew out of Joseon's tiger-hunting corps, the Chakho Gapsa, and has protected the Mountain Lord for five hundred years. It now operates in the guise of a corporation."
+   },
+   {
+    "name": "Shamans and Mansin",
+    "desc": "A mansin family that has served the Mountain Lord for generations looks after his residence and household in Seoul. Seo-ha's past self was also a shaman of Jirisan."
+   },
+   {
+    "name": "Spiritual Energy and Qigong",
+    "desc": "A discipline of absorbing the mountain's energy to recover strength. Its rules, in which power is taken away and won back, keep tension running through the couple's relationship."
+   }
+  ]
+ },
+ "characters": [
+  {
+   "name": "Yoon Seo-ha",
+   "role": "Protagonist",
+   "desc": "Thirty-one, a deputy manager in digital marketing at an ad agency. Worn out but never shy about speaking up, she is a realist, with the unflappable manner of a thirty-something office worker and a touch of playful sulking. On the mountain she wears trendy hiking gear and trail-running shoes."
+  },
+  {
+   "name": "Seo Beom (Beom)",
+   "role": "Love Interest",
+   "desc": "The white-tiger Mountain Lord of Jirisan's Chilseon Valley. He is 190 cm tall, with black hair, amber eyes and an all-black wardrobe. Around Seo-ha he is a gentle, clumsy man, and he has a habit of making excuses, claiming he just happened to be passing when he came because he was worried.",
+   "quote": "How did you... break the barrier?"
+  },
+  {
+   "name": "Steward Oh (Oh Seon-hwa)",
+   "role": "Ally",
+   "desc": "The matriarch of the mansin family that has served the Mountain Lord for generations. She manages Beom's Seoul residence and household, nagging him politely, and the two bicker over trivial things."
+  },
+  {
+   "name": "Ara (Hong Mi-ju)",
+   "role": "Rival and Ally",
+   "desc": "The country's top actor, living in disguise. She has long carried a one-sided love for Beom, whom she calls \"Orabeoni,\" and goes from a tense battle of wills with Seo-ha to a slowly growing closeness."
+  },
+  {
+   "name": "Shin Je-hyeon",
+   "role": "Rival",
+   "desc": "Heir to the Shinsung Group. With his wire-rimmed glasses and Rolls-Royce, he is gentlemanly and at ease around Seo-ha. He and Beom have been enemies from the start."
+  },
+  {
+   "name": "Choi I-hyeon",
+   "role": "Ally",
+   "desc": "A director at the Baeksan Group, which has protected the Mountain Lord. He quietly watches over Seo-ha, keeping his feelings to himself."
+  },
+  {
+   "name": "Lord Hwang and Heukung",
+   "role": "Comic Relief",
+   "desc": "A cat spirit who keeps a ledger of his Churu treat debts, and a Jirisan Asiatic black bear spirit. The dependable pair in charge of laughs."
+  },
+  {
+   "name": "Na-yeon and Mom",
+   "role": "Family and Friends",
+   "desc": "Na-yeon, Seo-ha's colleague and best friend, and her mother, who runs a side-dish shop in Namwon. They keep Seo-ha's feet on the ground."
+  }
+ ],
+ "keywords": [
+  "#RomanceFantasy",
+  "#KoreanFolklore",
+  "#MountainLord",
+  "#Hiking",
+  "#PastLife",
+  "#OfficeRomCom"
+ ],
+ "notice": "Contains battle and peril scenes with tigers, yokai and other figures from folklore. Scenes between lovers are depicted without explicit content."
+}

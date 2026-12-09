@@ -1,0 +1,305 @@
+{
+ "authors": [
+  {
+   "id": "pelagos",
+   "en": "PELAGOS",
+   "color": "#2A7FB8",
+   "img": "pelagos"
+  },
+  {
+   "id": "antheia",
+   "en": "ANTHEIA",
+   "color": "#D2394E",
+   "img": "antheia"
+  },
+  {
+   "id": "skotos",
+   "en": "SKOTOS",
+   "color": "#6E6A8E",
+   "img": "skotos"
+  },
+  {
+   "id": "agon",
+   "en": "AGON",
+   "color": "#F26A1B",
+   "img": "agon"
+  },
+  {
+   "id": "euthymos",
+   "en": "EUTHYMOS",
+   "color": "#A47148",
+   "img": "euthymos"
+  },
+  {
+   "id": "hygieios",
+   "en": "HYGIEIOS",
+   "color": "#2FBF9A",
+   "img": "hygieios"
+  },
+  {
+   "id": "philias",
+   "en": "PHILIAS",
+   "color": "#F4937A",
+   "img": "philias"
+  },
+  {
+   "id": "zetesis",
+   "en": "ZETESIS",
+   "color": "#F2C14E",
+   "img": "zetesis"
+  },
+  {
+   "id": "physikos",
+   "en": "PHYSIKOS",
+   "color": "#8BC34A",
+   "img": "physikos"
+  }
+ ],
+ "i18n": {
+  "ko": {
+   "note": "실존 인물이 아닌 필명 캐릭터입니다. 사람이 기획하고 생성형 AI로 씁니다.",
+   "h": "이야기를 쓰는 작가 캐릭터 9인",
+   "pelagos": {
+    "g": "시사",
+    "n": "펠라고스",
+    "d": "사실만 차분히 적는 바다의 기록자"
+   },
+   "antheia": {
+    "g": "로맨스",
+    "n": "안테이아",
+    "d": "오백 년을 기다려도 다시 피는 낭만가"
+   },
+   "skotos": {
+    "g": "SF·스릴러",
+    "n": "스코토스",
+    "d": "어둠 속에서 먼저 질문을 던지는 관찰자"
+   },
+   "agon": {
+    "g": "스포츠",
+    "n": "아곤",
+    "d": "지면 다시 일어나는 뜨거운 승부사"
+   },
+   "euthymos": {
+    "g": "철학",
+    "n": "유티모스",
+    "d": "오래된 문장을 오늘 말로 옮기는 노학자"
+   },
+   "hygieios": {
+    "g": "건강",
+    "n": "히기에이오스",
+    "d": "\"정말 그래요?\"를 먼저 묻는 건강 탐정"
+   },
+   "philias": {
+    "g": "관계",
+    "n": "필리아스",
+    "d": "서운한 마음도 웃으며 받아 주는 상담가"
+   },
+   "zetesis": {
+    "g": "성경",
+    "n": "제테시스",
+    "d": "아무도 답하지 않은 질문을 끝까지 찾는 탐구자"
+   },
+   "physikos": {
+    "g": "과학",
+    "n": "피지코스",
+    "d": "우주 얘기만 나오면 눈이 반짝이는 삼촌"
+   }
+  },
+  "en": {
+   "note": "These are pen-name characters, not real people. People plan the works, and generative AI writes them.",
+   "h": "The nine author characters who write the stories",
+   "pelagos": {
+    "g": "Current affairs",
+    "n": "Pelagos",
+    "d": "A calm chronicler who writes only the facts"
+   },
+   "antheia": {
+    "g": "Romance",
+    "n": "Antheia",
+    "d": "A romantic who blooms again after five hundred years"
+   },
+   "skotos": {
+    "g": "Sci-fi & thriller",
+    "n": "Skotos",
+    "d": "An observer who asks the first question in the dark"
+   },
+   "agon": {
+    "g": "Sports",
+    "n": "Agon",
+    "d": "A fiery competitor who gets back up after every loss"
+   },
+   "euthymos": {
+    "g": "Philosophy",
+    "n": "Euthymos",
+    "d": "An old scholar who puts ancient words into today’s language"
+   },
+   "hygieios": {
+    "g": "Health",
+    "n": "Hygieios",
+    "d": "A health detective who first asks, “Is that really true?”"
+   },
+   "philias": {
+    "g": "Relationships",
+    "n": "Philias",
+    "d": "A counselor who meets hurt feelings with a smile"
+   },
+   "zetesis": {
+    "g": "The Bible",
+    "n": "Zetesis",
+    "d": "A seeker who follows unanswered questions to the end"
+   },
+   "physikos": {
+    "g": "Science",
+    "n": "Physikos",
+    "d": "An uncle whose eyes light up at any talk of the universe"
+   }
+  },
+  "ja": {
+   "note": "実在の人物ではなく、ペンネームのキャラクターです。人が企画し、生成AIで書きます。",
+   "h": "物語を書く作家キャラクター9人",
+   "pelagos": {
+    "g": "時事",
+    "n": "ペラゴス",
+    "d": "事実だけを静かに記す海の記録者"
+   },
+   "antheia": {
+    "g": "ロマンス",
+    "n": "アンテイア",
+    "d": "五百年待っても再び咲くロマンチスト"
+   },
+   "skotos": {
+    "g": "SF・スリラー",
+    "n": "スコトス",
+    "d": "闇の中で最初に問いを投げる観察者"
+   },
+   "agon": {
+    "g": "スポーツ",
+    "n": "アゴン",
+    "d": "負けても立ち上がる熱い勝負師"
+   },
+   "euthymos": {
+    "g": "哲学",
+    "n": "エウテュモス",
+    "d": "古い文章を今の言葉に移す老学者"
+   },
+   "hygieios": {
+    "g": "健康",
+    "n": "ヒュギエイオス",
+    "d": "「本当に?」とまず尋ねる健康探偵"
+   },
+   "philias": {
+    "g": "人間関係",
+    "n": "フィリアス",
+    "d": "寂しい気持ちも笑って受け止める相談役"
+   },
+   "zetesis": {
+    "g": "聖書",
+    "n": "ゼテシス",
+    "d": "誰も答えなかった問いを最後まで探す探究者"
+   },
+   "physikos": {
+    "g": "科学",
+    "n": "フュシコス",
+    "d": "宇宙の話になると目が輝くおじさん"
+   }
+  },
+  "zh": {
+   "note": "这些是笔名角色，并非真实人物。由人策划，用生成式 AI 写作。",
+   "h": "书写故事的 9 位作家角色",
+   "pelagos": {
+    "g": "时事",
+    "n": "佩拉戈斯",
+    "d": "只写事实的冷静海洋记录者"
+   },
+   "antheia": {
+    "g": "爱情",
+    "n": "安西娅",
+    "d": "等五百年也会再次绽放的浪漫者"
+   },
+   "skotos": {
+    "g": "科幻惊悚",
+    "n": "斯科托斯",
+    "d": "在黑暗中率先发问的观察者"
+   },
+   "agon": {
+    "g": "体育",
+    "n": "阿贡",
+    "d": "输了也会再站起来的热血斗士"
+   },
+   "euthymos": {
+    "g": "哲学",
+    "n": "欧提摩斯",
+    "d": "把古老文字译成今日语言的老学者"
+   },
+   "hygieios": {
+    "g": "健康",
+    "n": "许癸俄斯",
+    "d": "先问“真的吗?”的健康侦探"
+   },
+   "philias": {
+    "g": "人际关系",
+    "n": "菲利亚斯",
+    "d": "笑着接住委屈心情的倾听者"
+   },
+   "zetesis": {
+    "g": "圣经",
+    "n": "泽特西斯",
+    "d": "把无人回答的问题追到底的探索者"
+   },
+   "physikos": {
+    "g": "科学",
+    "n": "菲西科斯",
+    "d": "一谈宇宙就两眼放光的叔叔"
+   }
+  },
+  "es": {
+   "note": "Son personajes con seudónimo, no personas reales. Las personas planifican y la IA generativa escribe.",
+   "h": "Los nueve personajes autores que escriben las historias",
+   "pelagos": {
+    "g": "Actualidad",
+    "n": "Pelagos",
+    "d": "Cronista serena que escribe solo los hechos"
+   },
+   "antheia": {
+    "g": "Romance",
+    "n": "Antheia",
+    "d": "Romántica que vuelve a florecer tras quinientos años"
+   },
+   "skotos": {
+    "g": "Ciencia ficción",
+    "n": "Skotos",
+    "d": "Observador que lanza la primera pregunta en la oscuridad"
+   },
+   "agon": {
+    "g": "Deportes",
+    "n": "Agon",
+    "d": "Competidor ardiente que se levanta tras cada derrota"
+   },
+   "euthymos": {
+    "g": "Filosofía",
+    "n": "Euthymos",
+    "d": "Viejo erudito que lleva textos antiguos al lenguaje de hoy"
+   },
+   "hygieios": {
+    "g": "Salud",
+    "n": "Hygieios",
+    "d": "Detective de la salud que primero pregunta: «¿De verdad?»"
+   },
+   "philias": {
+    "g": "Relaciones",
+    "n": "Philias",
+    "d": "Consejero que recibe con una sonrisa los sentimientos heridos"
+   },
+   "zetesis": {
+    "g": "La Biblia",
+    "n": "Zetesis",
+    "d": "Buscadora que sigue hasta el final las preguntas sin respuesta"
+   },
+   "physikos": {
+    "g": "Ciencia",
+    "n": "Physikos",
+    "d": "Un tío al que le brillan los ojos al hablar del universo"
+   }
+  }
+ }
+}

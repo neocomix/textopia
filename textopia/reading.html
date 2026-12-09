@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>옷의 기억 · 이서의 리딩 — 텍스토피아</title>
+<meta name="description" content="버리기엔 아깝고, 왠지 못 버리는 옷. 그거 이서에게 보내주세요. 제가 읽어드릴게요.">
+<link rel="canonical" href="https://textopia.world/textopia/reading">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="텍스토피아">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:url" content="https://textopia.world/textopia/reading">
+<meta property="og:title" content="옷의 기억 · 이서의 리딩 — 텍스토피아">
+<meta property="og:description" content="버리기엔 아깝고, 왠지 못 버리는 옷. 그거 이서에게 보내주세요. 제가 읽어드릴게요.">
+<meta property="og:image" content="https://textopia.world/assets/og-image.jpg?v=1">
+<meta property="og:image:secure_url" content="https://textopia.world/assets/og-image.jpg?v=1">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="옷의 기억 · 이서의 리딩 — 텍스토피아">
+<meta name="twitter:description" content="버리기엔 아깝고, 왠지 못 버리는 옷. 그거 이서에게 보내주세요. 제가 읽어드릴게요.">
+<meta name="twitter:image" content="https://textopia.world/assets/og-image.jpg?v=1">
+<link rel="stylesheet" href="/assets/styles.css?v=6">
+<script src="/assets/i18n.js?v=10"></script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='13' fill='none' stroke='%23C96F8F' stroke-width='3'/%3E%3Ccircle cx='12' cy='12' r='2' fill='%23C96F8F'/%3E%3Ccircle cx='20' cy='12' r='2' fill='%23C96F8F'/%3E%3Ccircle cx='12' cy='20' r='2' fill='%23C96F8F'/%3E%3Ccircle cx='20' cy='20' r='2' fill='%23C96F8F'/%3E%3C/svg%3E">
+<style>
+.rd-wrap{max-width:600px;margin:0 auto;padding:30px 18px 110px}
+.rd-hero{text-align:center;margin-bottom:24px}
+.rd-kicker{font-size:11.5px;letter-spacing:.22em;color:var(--accent);font-weight:800;text-transform:uppercase}
+.rd-hero h1{font-family:var(--font-display);font-size:clamp(26px,6vw,36px);margin:8px 0 6px}
+.rd-hero p{color:var(--ink-soft);font-size:14.5px;max-width:400px;margin:0 auto;line-height:1.7}
+.rd-card{background:var(--surface);border:1.5px dashed var(--stitch);border-radius:14px;padding:18px 18px 20px;margin-bottom:14px}
+.rd-q{font-size:13px;font-weight:800;color:var(--primary);margin-bottom:10px;display:flex;align-items:center;gap:7px}
+.rd-q .n{width:19px;height:19px;border-radius:50%;background:var(--accent);color:#fff;font-size:11px;display:grid;place-items:center;font-weight:800;flex:none}
+.rd-q .opt{font-size:11px;color:var(--ink-soft);font-weight:600;margin-left:auto}
+.rd-chips{display:flex;flex-wrap:wrap;gap:7px}
+.rd-chip{border:1.4px solid var(--stitch);background:var(--bg);color:var(--ink);border-radius:22px;padding:7px 13px;font-size:13.5px;cursor:pointer;transition:all var(--dur-fast) var(--ease);font-weight:600;font-family:var(--font-ui)}
+.rd-chip:hover{border-color:var(--accent)}
+.rd-chip.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.rd-wrap input[type=text],.rd-wrap textarea{width:100%;border:1.4px solid var(--stitch);border-radius:10px;padding:11px 12px;font:inherit;font-size:14.5px;background:var(--bg);color:var(--ink);font-family:var(--font-ui);resize:vertical}
+.rd-wrap input:focus,.rd-wrap textarea:focus{outline:none;border-color:var(--accent)}
+.rd-hint{font-size:11.5px;color:var(--ink-soft);margin-top:6px}
+.rd-send{width:100%;border:none;border-radius:12px;background:var(--primary);color:#fff;padding:15px;font-size:15.5px;font-weight:800;cursor:pointer;margin-top:4px;font-family:var(--font-ui);transition:transform var(--dur-fast) var(--ease)}
+.rd-send:active{transform:scale(.98)}
+.rd-err{color:var(--accent);font-size:12.5px;text-align:center;margin-top:9px;min-height:15px;font-weight:600}
+.rd-stage{margin-top:6px}
+.rd-loading{text-align:center;padding:56px 0;color:var(--ink-soft);font-family:var(--font-display)}
+.rd-needle{width:32px;height:32px;margin:0 auto 15px;border:3px solid var(--stitch);border-top-color:var(--accent);border-radius:50%;animation:rdspin 1s linear infinite;opacity:.7}
+@keyframes rdspin{to{transform:rotate(360deg)}}
+.rd-result{animation:rdrise .6s var(--ease)}
+@keyframes rdrise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.rd-mem{border-radius:18px;overflow:hidden;box-shadow:0 20px 50px -20px rgba(58,55,48,.45);border:1px solid rgba(0,0,0,.05)}
+.rd-art{padding:28px 24px 16px;color:#fff;position:relative}
+.rd-art::after{content:'';position:absolute;inset:9px;border:1px dashed rgba(255,255,255,.4);border-radius:12px;pointer-events:none}
+.rd-mk{font-size:11px;letter-spacing:.2em;text-transform:uppercase;opacity:.85;font-weight:800}
+.rd-title{font-family:var(--font-display);font-size:25px;font-weight:800;margin:5px 0 0;line-height:1.3}
+.rd-body{background:var(--surface);padding:22px 24px 18px}
+.rd-reading{font-family:var(--font-serif);font-size:16.5px;line-height:1.95;color:var(--ink);white-space:pre-wrap}
+.rd-sign{margin-top:14px;font-size:13px;color:var(--ink-soft);text-align:right}
+.rd-foot{display:flex;align-items:center;justify-content:space-between;padding:11px 24px 14px;background:var(--surface);border-top:1px dashed var(--stitch)}
+.rd-brand{font-size:12px;color:var(--ink-soft);font-weight:700}
+.rd-brand b{color:var(--accent)}
+.rd-safe .rd-art{background:linear-gradient(135deg,#4a6b8a,#2d4a63)!important}
+.rd-safebox{background:var(--bg);border:1.4px solid var(--stitch);border-radius:11px;padding:13px 15px;margin-top:13px;font-size:13.5px;color:var(--primary);line-height:1.7}
+.rd-safebox b{color:var(--accent)}
+.rd-optin{display:flex;align-items:center;gap:9px;margin-top:14px;padding:12px 14px;background:var(--bg);border-radius:11px;font-size:13px;color:var(--ink-soft);cursor:pointer}
+.rd-optin input{width:17px;height:17px;accent-color:var(--accent);flex:none}
+.rd-actions{display:flex;gap:9px;margin-top:14px}
+.rd-actions button,.rd-actions a{flex:1;border-radius:11px;padding:12px;font-size:14px;font-weight:800;cursor:pointer;border:1.5px solid var(--stitch);background:var(--surface);color:var(--ink);text-align:center;text-decoration:none;font-family:var(--font-ui)}
+.rd-actions .pri{background:var(--accent);border-color:var(--accent);color:#fff}
+.rd-toast{position:fixed;left:50%;bottom:80px;transform:translateX(-50%) translateY(16px);background:var(--primary);color:#fff;padding:10px 18px;border-radius:22px;font-size:13px;opacity:0;pointer-events:none;transition:all .3s var(--ease);font-weight:600;z-index:50}
+.rd-toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+/* photo upload */
+.rd-photo-zone{display:flex;flex-direction:column;gap:10px}
+.rd-up{display:flex;align-items:center;justify-content:center;gap:8px;border:1.6px dashed var(--stitch);border-radius:12px;padding:16px;background:var(--bg);color:var(--ink-soft);font-size:13.5px;font-weight:700;cursor:pointer;font-family:var(--font-ui)}
+.rd-up:hover{border-color:var(--accent);color:var(--accent)}
+.rd-prev{display:flex;gap:12px;align-items:center}
+.rd-prev-img{width:74px;height:74px;border-radius:10px;object-fit:cover;border:1.4px dashed var(--stitch);flex:none}
+.rd-prev-btns{display:flex;flex-direction:column;gap:6px}
+.rd-prev-btns button{border:1.4px solid var(--stitch);background:var(--surface);color:var(--ink);border-radius:9px;padding:7px 16px;font-size:12.5px;font-weight:700;cursor:pointer;font-family:var(--font-ui)}
+.rd-prev-btns .rm{color:var(--danger);border-color:var(--danger)}
+/* editor modal */
+.rd-ed{position:fixed;inset:0;z-index:120;background:rgba(30,26,22,.72);display:flex;align-items:center;justify-content:center;padding:16px}
+.rd-ed-in{background:var(--surface);border-radius:16px;max-width:380px;width:100%;padding:18px;max-height:94vh;overflow:auto}
+.rd-ed-h{font-family:var(--font-display);font-weight:800;font-size:17px;margin-bottom:12px}
+.rd-canvas-wrap{position:relative;width:100%;aspect-ratio:1/1;border-radius:12px;overflow:hidden;background:#1a1512;touch-action:none}
+.rd-canvas-wrap canvas{width:100%;height:100%;display:block;cursor:grab}
+.rd-canvas-wrap::after{content:'';position:absolute;inset:10px;border:1px dashed rgba(255,255,255,.5);border-radius:8px;pointer-events:none}
+.rd-ed-row{display:flex;align-items:center;gap:10px;margin-top:12px}
+.rd-ed-row label{font-size:12px;color:var(--ink-soft);font-weight:700;flex:none;width:38px}
+.rd-ed-row input[type=range]{flex:1;accent-color:var(--accent)}
+.rd-ed-row .rot{border:1.4px solid var(--stitch);background:var(--bg);color:var(--ink);border-radius:9px;padding:7px 13px;font-size:15px;cursor:pointer;font-weight:700}
+.rd-filters{display:flex;gap:7px;margin-top:12px;flex-wrap:wrap}
+.rd-filters button{border:1.4px solid var(--stitch);background:var(--bg);color:var(--ink);border-radius:20px;padding:6px 13px;font-size:12.5px;font-weight:700;cursor:pointer;font-family:var(--font-ui)}
+.rd-filters button.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.rd-ed-acts{display:flex;gap:9px;margin-top:16px}
+.rd-ed-acts button{flex:1;border-radius:11px;padding:12px;font-size:14px;font-weight:800;cursor:pointer;border:1.5px solid var(--stitch);background:var(--surface);color:var(--ink);font-family:var(--font-ui)}
+.rd-ed-acts .done{background:var(--accent);border-color:var(--accent);color:#fff}
+/* result card photo */
+.rd-photobox{position:relative;aspect-ratio:1/1;background-size:cover;background-position:center}
+.rd-photobox .ov{position:absolute;inset:0;z-index:1}
+.rd-photobox::before{content:'';position:absolute;inset:9px;border:1px dashed rgba(255,255,255,.45);border-radius:12px;pointer-events:none;z-index:2}
+.rd-photobox .cap{position:absolute;left:0;right:0;bottom:0;padding:22px 24px 16px;color:#fff;z-index:3}
+.rd-hidden{display:none!important}
+</style>
+</head>
+<body>
+<header class="gnb">
+  <a class="logo" href="/textopia"><span data-i18n="common.drawer.brand">텍스토피아</span><span class="dot"></span></a>
+  <nav class="gnb-menu">
+    <a href="/textopia/world" data-i18n="common.nav.world">세계관</a>
+    <a href="/textopia/reading" style="color:var(--primary)">옷의 기억</a>
+    <a href="/textopia/book" data-i18n="common.nav.book">작품</a>
+    <a href="/contact" data-i18n="common.nav.contact">문의</a>
+    <a class="btn btn--sm" href="/textopia/read"><span class="btn-hole"></span><span data-i18n="common.nav.read">무료 1화 읽기</span></a>
+  </nav>
+  <div class="gnb-right"><button class="theme-toggle" aria-label="테마 전환">☾</button></div>
+</header>
+
+<main class="rd-wrap">
+  <div class="rd-hero">
+    <div class="rd-kicker" id="rdKicker">TEXTOPIA · 이서의 리딩</div>
+    <h1 id="rdH1">옷의 기억, 이서가 읽어드려요</h1>
+    <p id="rdSub">버리기엔 아깝고, 왠지 못 버리는 옷. 그거 이서에게 보내주세요. 제가 읽어드릴게요.</p>
+  </div>
+
+  <div id="rdForm">
+    <div class="rd-card"><div class="rd-q"><span class="n">1</span><span id="lq1">이 옷은 어떤 옷인가요?</span></div><div class="rd-chips" data-group="garment"></div><input type="text" id="rdEtc" class="rd-hidden" maxlength="24" placeholder="어떤 옷인지 적어주세요" style="margin-top:10px"></div>
+    <div class="rd-card"><div class="rd-q"><span class="n">2</span><span id="lq2">지금 이 옷의 모습은?</span><span class="opt" id="lopt2">선택</span></div><div class="rd-chips" data-group="wear"></div></div>
+    <div class="rd-card"><div class="rd-q"><span class="n">3</span><span id="lq3">이 옷엔 누가 함께 있나요?</span></div><div class="rd-chips" data-group="relation"></div></div>
+    <div class="rd-card"><div class="rd-q"><span class="n">4</span><span id="lq4">언제의 옷인가요?</span><span class="opt" id="lopt4">선택</span></div><div class="rd-chips" data-group="era"></div></div>
+    <div class="rd-card"><div class="rd-q"><span class="n">5</span><span id="lq5">지금 이 옷을 보면?</span></div><div class="rd-chips" data-group="emotion"></div></div>
+    <div class="rd-card"><div class="rd-q"><span class="n">6</span><span id="lq6">이 옷은 지금?</span><span class="opt" id="lopt6">선택</span></div><div class="rd-chips" data-group="status"></div></div>
+    <div class="rd-card"><div class="rd-q"><span class="n">7</span><span id="lq7">이 옷을 한 단어로 부른다면?</span><span class="opt" id="lopt7">선택 · 추천</span></div><input type="text" id="rdWord" maxlength="20" placeholder="예: 보풀, 봄, 파랑"></div>
+    <div class="rd-card"><div class="rd-q"><span class="n">8</span><span id="lq8">짧은 사연이 있다면 들려주세요.</span><span class="opt" id="lopt8">선택</span></div><textarea id="rdStory" rows="3" placeholder="예: 엄마가 떠주신 스웨터, 소매가 다 늘어났는데 못 버리겠어요."></textarea><div class="rd-hint" id="rdHint">남겨주신 말 한마디를 이서가 리딩에 함께 엮어드려요.</div></div>
+    <div class="rd-card"><div class="rd-q"><span class="n">9</span><span id="lq9">옷 사진을 올려볼까요?</span><span class="opt" id="lopt9">선택</span></div>
+      <div class="rd-photo-zone">
+        <label class="rd-up" id="rdUpLabel" for="rdFile"><span>📷</span><span id="rdUpText">사진 올리기</span></label>
+        <input type="file" id="rdFile" accept="image/*" class="rd-hidden">
+        <div class="rd-prev rd-hidden" id="rdPrev">
+          <img class="rd-prev-img" id="rdPrevImg" alt="">
+          <div class="rd-prev-btns"><button id="rdEditBtn">편집</button><button class="rm" id="rdRmBtn">제거</button></div>
+        </div>
+      </div>
+      <div class="rd-hint" id="rdPhotoHint">사진은 지금 보시는 브라우저에서만 쓰이고, 따로 저장되거나 전송되지 않아요.</div>
+    </div>
+    <button class="rd-send" id="rdSend">이서에게 보내기</button>
+    <div class="rd-err" id="rdErr"></div>
+  </div>
+
+  <div class="rd-stage rd-hidden" id="rdStage"></div>
+  <p class="rd-hint" style="text-align:center;margin-top:24px" id="rdNote">지금은 데모 리딩(로컬) 버전이에요. 정식 서비스에서는 이서가 직접 읽어드립니다. 입력한 내용은 저장·전송되지 않아요.</p>
+</main>
+
+<footer>
+  <div class="ft-grid">
+    <div class="ft-brand"><b data-i18n="common.drawer.brand">텍스토피아</b><br><span data-i18n="common.footer.brandDesc">옷이 살아 숨 쉬는 세계. 버려진 것들의 두 번째 이야기.</span></div>
+    <div><b data-i18n="common.footer.exploreH">둘러보기</b><br><a class="stitch-link" href="/textopia/world" data-i18n="common.footer.world">세계관</a><br><a class="stitch-link" href="/textopia/reading">옷의 기억</a><br><a class="stitch-link" href="/textopia/wall">기억의 벽</a><br><a class="stitch-link" href="/textopia/read" data-i18n="common.footer.read">무료 1화</a><br><a class="stitch-link" href="/contact" data-i18n="common.nav.contact">문의</a></div>
+    <div><b data-i18n="common.footer.policyH">약관·정책</b><br><a class="stitch-link" href="/terms" data-i18n="common.footer.terms">이용약관</a><br><a class="stitch-link" href="/privacy" data-i18n="common.footer.privacy">개인정보처리방침</a></div>
+  </div>
+  <div class="ft-bottom" data-i18n="common.footer.bottom">ⓒ 2026 Orsion. 오늘 당신의 옷은, 행복한가요?</div>
+</footer>
+
+<nav class="bottom-nav">
+  <a href="/textopia/world"><span class="ico">🧵</span><span data-i18n="common.bottom.world">세계관</span></a>
+  <a href="/textopia/reading" class="active"><span class="ico">🧶</span>옷의 기억</a>
+  <a class="cta" href="/textopia/read"><span class="pill" data-i18n="common.bottom.read">무료 1화</span></a>
+  <a href="/textopia/wall"><span class="ico">🪡</span>기억의 벽</a>
+</nav>
+
+<div class="rd-toast" id="rdToast"></div>
+
+<div class="rd-ed rd-hidden" id="rdEd">
+  <div class="rd-ed-in">
+    <div class="rd-ed-h" id="rdEdH">사진 편집</div>
+    <div class="rd-canvas-wrap"><canvas id="rdCanvas" width="600" height="600"></canvas></div>
+    <div class="rd-ed-row"><label id="rdZoomL">확대</label><input type="range" id="rdZoom" min="1" max="3" step="0.01" value="1"><button class="rot" id="rdRot" aria-label="rotate">↻</button></div>
+    <div class="rd-filters" id="rdFilters"></div>
+    <div class="rd-ed-acts"><button id="rdEdCancel">취소</button><button class="done" id="rdEdDone">완료</button></div>
+  </div>
+</div>
+
+<script src="/assets/app.js?v=7"></script>
+<script>
+(function(){
+  function TX(p,fb){ var v=window.txT?window.txT(p):null; return v==null?fb:v; }
+  var lang=((window.txLang||document.documentElement.lang||'ko')+'').slice(0,2);
+  if(lang!=='ko') lang='en'; // 데모 UI/리딩은 ko·en 지원, ja/zh/es는 en 폴백(정식은 LLM이 원어 처리)
+
+  var OPTS={
+    garment:[["knit","니트","Knit"],["coat","코트","Coat"],["dress","원피스","Dress"],["shirt","셔츠","Shirt"],["jeans","청바지","Jeans"],["shoes","신발","Shoes"],["scarf","스카프","Scarf"],["bag","가방","Bag"],["uniform","교복·유니폼","Uniform"],["baby","아기옷","Baby"],["etc","기타","Other"]],
+    wear:[["new","새것 같음","Like new"],["old","많이 낡음","Well-worn"],["stain","얼룩·자국","Stained"],["frayed","헤짐·늘어남","Frayed"]],
+    relation:[["self","나 자신","Myself"],["parent","부모","A parent"],["grand","조부모","Grandparent"],["lover","연인·배우자","Partner"],["friend","친구","A friend"],["child","자녀","My child"],["gone","떠난 사람","Someone gone"],["stranger","모르는 사람","A stranger"]],
+    era:[["child","어린 시절","Childhood"],["school","학창 시절","School days"],["youth","청춘","Younger years"],["recent","최근","Recently"],["longago","아주 오래전","Long ago"]],
+    emotion:[["longing","그리움","Longing"],["love","사랑","Love"],["regret","후회","Regret"],["comfort","위로","Comfort"],["pride","자부심","Pride"],["growth","성장·이별","Growth"],["thanks","감사","Gratitude"]],
+    status:[["kept","아직 간직","Still keeping"],["passed","떠나보냄","Passed on"],["almost","버리려다 멈춤","Almost let go"]]
+  };
+  var sel={garment:null,wear:null,relation:null,era:null,emotion:null,status:null};
+  var TONE={knit:"#B98A4A",coat:"#6B4A2B",dress:"#C96F8F",shirt:"#5E7B9E",jeans:"#28456E",shoes:"#4A4A4A",scarf:"#8F5A7E",bag:"#7A6A55",uniform:"#3E6B5A",baby:"#D9A7B0",etc:"#8A6D4A"};
+
+  function chips(){
+    document.querySelectorAll('.rd-chips[data-group]').forEach(function(box){
+      var g=box.dataset.group; box.innerHTML='';
+      OPTS[g].forEach(function(o){
+        var el=document.createElement('button');
+        el.className='rd-chip'+(sel[g]===o[0]?' on':'');
+        el.textContent=lang==='ko'?o[1]:o[2];
+        el.onclick=function(){ sel[g]=sel[g]===o[0]?null:o[0]; chips(); };
+        box.appendChild(el);
+      });
+    });
+    var etc=document.getElementById('rdEtc'); if(etc) etc.classList.toggle('rd-hidden', sel.garment!=='etc');
+  }
+  var UITEXT={
+    ko:{kicker:"TEXTOPIA · 이서의 리딩",h1:"옷의 기억, 이서가 읽어드려요",sub:"버리기엔 아깝고, 왠지 못 버리는 옷. 그거 이서에게 보내주세요. 제가 읽어드릴게요.",
+        q1:"이 옷은 어떤 옷인가요?",q2:"지금 이 옷의 모습은?",q3:"이 옷엔 누가 함께 있나요?",q4:"언제의 옷인가요?",q5:"지금 이 옷을 보면?",q6:"이 옷은 지금?",q7:"이 옷을 한 단어로 부른다면?",q8:"짧은 사연이 있다면 들려주세요.",
+        opt:"선택",optStrong:"선택 · 추천",hint:"남겨주신 말 한마디를 이서가 리딩에 함께 엮어드려요.",note:"지금은 데모 리딩(로컬) 버전이에요. 정식 서비스에서는 이서가 직접 읽어드립니다. 입력한 내용은 저장·전송되지 않아요.",send:"이서에게 보내기",phWord:"예: 보풀, 봄, 파랑",phStory:"예: 엄마가 떠주신 스웨터, 소매가 다 늘어났는데 못 버리겠어요.",
+        q9:"옷 사진을 올려볼까요?",up:"사진 올리기",photoHint:"사진은 지금 보시는 브라우저에서만 쓰이고, 따로 저장되거나 전송되지 않아요.",editH:"사진 편집",zoom:"확대",phEtc:"어떤 옷인지 적어주세요",edit:"편집",remove:"제거",cancel:"취소",done:"완료"},
+    en:{kicker:"TEXTOPIA · THE MENDER'S READING",h1:"Iseo reads the memory in your clothes",sub:"That garment you can't throw away, though you've tried. Send it to Iseo — she'll read it for you.",
+        q1:"What is this garment?",q2:"How does it look now?",q3:"Who lives in it?",q4:"From when?",q5:"When you see it now?",q6:"And now, this garment is…",q7:"One word for it?",q8:"Tell its short story, if you'd like.",
+        opt:"optional",optStrong:"optional · powerful",hint:"Iseo will weave your own words into the reading.",note:"This is a local demo reading; the real service is written by Iseo. Nothing is stored or sent.",send:"Send to Iseo",phWord:"e.g. blue, spring",phStory:"e.g. His shirt. I kept it three years. I think I'm ready now.",
+        q9:"Add a photo of the garment?",up:"Add a photo",photoHint:"Your photo stays in this browser only — nothing is stored or sent.",editH:"Edit photo",zoom:"Zoom",phEtc:"What kind of garment?",edit:"Edit",remove:"Remove",cancel:"Cancel",done:"Done"}
+  };
+  function setT(id,v){var e=document.getElementById(id); if(e)e.textContent=v;}
+  function applyText(){var u=UITEXT[lang];
+    setT('rdKicker',u.kicker);setT('rdH1',u.h1);setT('rdSub',u.sub);
+    setT('lq1',u.q1);setT('lq2',u.q2);setT('lq3',u.q3);setT('lq4',u.q4);setT('lq5',u.q5);setT('lq6',u.q6);setT('lq7',u.q7);setT('lq8',u.q8);
+    setT('lopt2',u.opt);setT('lopt4',u.opt);setT('lopt6',u.opt);setT('lopt7',u.optStrong);setT('lopt8',u.opt);
+    setT('rdHint',u.hint);setT('rdNote',u.note);setT('rdSend',u.send);
+    setT('lq9',u.q9);setT('lopt9',u.opt);setT('rdUpText',u.up);setT('rdPhotoHint',u.photoHint);setT('rdEdH',u.editH);setT('rdZoomL',u.zoom);
+    var eb=document.getElementById('rdEditBtn'); if(eb)eb.textContent=u.edit;
+    var rb=document.getElementById('rdRmBtn'); if(rb)rb.textContent=u.remove;
+    var cc=document.getElementById('rdEdCancel'); if(cc)cc.textContent=u.cancel;
+    var dd=document.getElementById('rdEdDone'); if(dd)dd.textContent=u.done;
+    var et=document.getElementById('rdEtc'); if(et)et.placeholder=u.phEtc;
+    var w=document.getElementById('rdWord'); if(w)w.placeholder=u.phWord;
+    var s=document.getElementById('rdStory'); if(s)s.placeholder=u.phStory;
+  }
+  applyText(); chips();
+  (function localizeNav(){ var L={ 'reading.html':{ko:'옷의 기억',en:'Memories in Cloth'}, 'wall.html':{ko:'기억의 벽',en:'Wall of Memories'} };
+    document.querySelectorAll('a[href="/textopia/reading"],a[href="/textopia/wall"]').forEach(function(a){ var m=L[a.getAttribute('href')]; if(!m)return;
+      for(var i=a.childNodes.length-1;i>=0;i--){ var n=a.childNodes[i]; if(n.nodeType===3 && n.nodeValue.trim()){ n.nodeValue=m[lang]; break; } } }); })();
+
+  var CRISIS=[/죽(고|어|을|자)/,/사라지고\s*싶/,/끝내(버|고)/,/자해/,/살기\s*싫/,/kill myself/i,/end it all/i,/want to (die|disappear)/i,/suicide/i];
+  function isCrisis(s){ return CRISIS.some(function(r){return r.test(s||"");}); }
+
+  var FRAG={ko:{
+   M1:{knit:"당신은 이 니트를 손끝으로 먼저 알아보는군요. 오래 만진 옷이 그렇죠.",coat:"어깨의 결이 이미 한 사람의 모양을 기억하고 있네요.",dress:"이 원피스에는 어떤 하루가 통째로 접혀 있어요.",shirt:"이 셔츠는 입던 사람보다 더 멀리 왔네요.",jeans:"많이 접히고 펴진 천이에요. 무릎 자리가 당신의 하루를 아는군요.",shoes:"이 신발은 당신이 걸어온 길을 밑창으로 기억해요.",scarf:"가볍지만, 목에 감기던 온기는 가볍지 않았겠죠.",bag:"많은 것을 담고도 아무 말 없던 물건이네요.",uniform:"이 옷엔 어떤 한 시절이 통째로 배어 있어요.",baby:"이 옷은… 참 작네요. 손바닥 위에 다 담기는.",etc:"오래 곁에 둔 물건은, 만지면 먼저 알아요."},
+   M2:{child:"어린 계절의 냄새가 아직 배어 있어요.",school:"교실 창가의 빛 같은 게 남아 있네요.",youth:"가장 겁 없이 빛나던 시절의 색이에요.",recent:"아직 온기가 다 식지 않았어요.",longago:"아주 오래전의 공기가 접혀 있네요."},
+   M3:{self:"여기 깃든 건 다름 아닌 당신이에요. 그때의 당신을 이 옷이 붙들고 있죠.",parent:"여기, 당신이 따뜻하길 바라며 애쓴 손이 있어요.",grand:"한 생을 건너온 사람의 등이 여기 남아 있어요.",lover:"이 솔기 안에 한때 누군가가 살았어요. 당신은 작은 것들로 그를 사랑했고요.",friend:"나란히 걷던 어깨가 이 천에 기대 있어요.",child:"짧았대도 온전했던 하나의 시간이 여기 담겨 있어요.",gone:"떠난 이의 온기가, 아직 이 천에 머물러 있네요.",stranger:"당신은 모르는 이의 기억까지 받아 안았군요."},
+   M4:{longing:"그래서 놓지 못하는 거예요. 이건 옷이 아니라 아직 곁에 남은 온기니까.",love:"사랑은 길이로 재는 것이 아니었죠. 이 옷이 그걸 알아요.",regret:"다 여미지 못한 마음이 소맷단에 남아 있네요. 그래도 괜찮아요.",comfort:"지친 날, 이 옷이 당신을 대신 안아줬군요.",pride:"당신이 여기까지 온 증거예요. 낡음은 흠이 아니라 훈장이고요.",growth:"이 옷을 지나 당신은 조금 더 자랐어요. 이별도 성장의 다른 이름이죠.",thanks:"고맙다는 말을, 이 천이 대신 오래 품고 있었네요."},
+   M5:{kept:"제가 실을 다시 여며 둘게요. 이대로, 그대로 두고요.",passed:"해진 끝단을 여며 다음 길로 보낼게요. 다음 겨울도 따뜻하기를.",almost:"버리지 않아도 돼요. 오늘은 그냥, 한 번 더 안아만 주세요."}
+  },en:{
+   M1:{knit:"You know this knit by your fingertips before your eyes — worn things are like that.",coat:"Its shoulders already remember the shape of one person.",dress:"A whole day sits folded into this dress.",shirt:"This shirt has traveled further than the one who wore it.",jeans:"Cloth folded and unfolded many times; the knees know your days.",shoes:"These shoes remember your road in their soles.",scarf:"Light — but the warmth once wound at your neck was not.",bag:"A quiet thing that held so much and said nothing.",uniform:"A whole season is soaked into this cloth.",baby:"This one is… so small. It fits in the palm of a hand.",etc:"A thing kept close — your hands know it first."},
+   M2:{child:"The scent of an early season still lingers.",school:"Something like classroom-window light remains.",youth:"The color of your most fearless years.",recent:"Its warmth hasn't fully cooled.",longago:"The air of long ago is folded in."},
+   M3:{self:"What lives here is you — the you of then, held by this cloth.",parent:"Here, a pair of hands that tried so hard to keep you warm.",grand:"The back of someone who crossed a whole life stays here.",lover:"Someone lived inside these seams once; you loved them in small things.",friend:"A shoulder that walked beside you leans into this cloth.",child:"A time short but whole is gathered here.",gone:"The warmth of someone gone still rests in this cloth.",stranger:"You took in even a stranger's memory."},
+   M4:{longing:"That's why you can't let go — not a garment, but a warmth still beside you.",love:"Love was never measured in length; this cloth knows that.",regret:"An unfinished feeling stays in the cuff. And that's alright.",comfort:"On tired days, this held you when no one else could.",pride:"Proof of how far you've come — the wear is a medal, not a flaw.",growth:"Past this garment you grew a little; parting is another word for growth.",thanks:"A thank-you this cloth has carried quietly, for a long time."},
+   M5:{kept:"Let me tuck the threads back in, and leave it just as it is.",passed:"I'll hem the frayed edge and send it on — may its next winter be warm.",almost:"You don't have to let it go. Today, just hold it once more."}
+  }};
+  var TITLE={ko:{longing:"아직 남은 온기",love:"사랑의 길이",regret:"여미지 못한 소맷단",comfort:"대신 안아준 옷",pride:"여기까지의 증거",growth:"지나온 자리",thanks:"오래 품은 말"},
+             en:{longing:"A Warmth Still Here",love:"The Length of Love",regret:"The Unfinished Cuff",comfort:"The Cloth That Held You",pride:"Proof of the Road",growth:"The Place You Passed",thanks:"A Long-Kept Thank-You"}};
+
+  function compose(){
+    var F=FRAG[lang], g=sel.garment||'etc', w=document.getElementById('rdWord').value.trim();
+    var etcEl=document.getElementById('rdEtc'), etcName=(g==='etc'&&etcEl)?etcEl.value.trim():'';
+    var m1=F.M1[g];
+    if(g==='etc'&&etcName){ m1= lang==='ko' ? ('당신이 '+etcName+'라 부르는 이 옷을, 저는 손끝으로 먼저 알아봐요.') : ('This '+etcName+', as you call it — my fingertips know it before my eyes.'); }
+    var m2=F.M2[sel.era||'recent']; if(w){ m2+= lang==='ko'?(' 당신이 "'+w+'"이라 부른 그것이, 지나온 계절의 지문 같네요.'):(' the "'+w+'" you named it by — like a fingerprint of a season you walked through.'); }
+    var m5=F.M5[sel.status||'kept']; if(w){ m5+= lang==='ko'?(' "'+w+'"도 그대로요.'):(' The "'+w+'" too, just as it is.'); }
+    return [m1,m2,F.M3[sel.relation||'self'],F.M4[sel.emotion||'longing'],m5].join(" ");
+  }
+  function shade(hex){var n=parseInt(hex.slice(1),16),r=Math.max(0,(n>>16)-30),g=Math.max(0,((n>>8)&255)-30),b=Math.max(0,(n&255)-30);return '#'+((1<<24)+(r<<16)+(g<<8)+b).toString(16).slice(1);}
+
+  /* ---------- 사진 업로드 + 가벼운 편집기 (전부 브라우저 안, 저장·전송 없음) ---------- */
+  var photoData=null;
+  var FILTERS_LABEL={ko:{none:'원본',textopia:'텍스토피아',vintage:'빈티지',mono:'흑백'},en:{none:'Original',textopia:'Textopia',vintage:'Vintage',mono:'Mono'}};
+  var ed={img:null,scale:1,ox:0,oy:0,rot:0,filter:'textopia',src:null,raw:null};
+  var cv=document.getElementById('rdCanvas'), edModal=document.getElementById('rdEd'), zoomEl=document.getElementById('rdZoom');
+  var fileInput=document.getElementById('rdFile'), prevBox=document.getElementById('rdPrev'), prevImg=document.getElementById('rdPrevImg'), upLabel=document.getElementById('rdUpLabel');
+
+  // iOS Safari는 canvas ctx.filter 지원이 불안정 → 필터를 픽셀 단위로 직접 구워 offscreen에 저장(전 브라우저 호환)
+  function buildSource(){
+    var MAX=1400, iw=ed.img.width, ih=ed.img.height, sc=Math.min(1, MAX/Math.max(iw,ih));
+    var w=Math.max(1,Math.round(iw*sc)), h=Math.max(1,Math.round(ih*sc));
+    ed.raw=document.createElement('canvas'); ed.raw.width=w; ed.raw.height=h; ed.raw.getContext('2d').drawImage(ed.img,0,0,w,h);
+    ed.src=document.createElement('canvas'); ed.src.width=w; ed.src.height=h;
+    applyFilter();
+  }
+  function clamp(v){ return v<0?0:v>255?255:v; }
+  function applyFilter(){
+    if(!ed.raw)return; var w=ed.raw.width,h=ed.raw.height, ctx=ed.src.getContext('2d');
+    ctx.clearRect(0,0,w,h); ctx.drawImage(ed.raw,0,0);
+    if(ed.filter==='none') return;
+    var id=ctx.getImageData(0,0,w,h), d=id.data, i,r,g,b;
+    for(i=0;i<d.length;i+=4){ r=d[i]; g=d[i+1]; b=d[i+2];
+      if(ed.filter==='mono'){ var y=0.299*r+0.587*g+0.114*b; y=(y-128)*1.08+128; r=g=b=y; }
+      else if(ed.filter==='vintage'){ var a=0.62,
+        sr=0.393*r+0.769*g+0.189*b, sg=0.349*r+0.686*g+0.168*b, sb=0.272*r+0.534*g+0.131*b;
+        r=r+(sr-r)*a; g=g+(sg-g)*a; b=b+(sb-b)*a;
+        r=(r-128)*0.96+128+8; g=(g-128)*0.96+128+5; b=(b-128)*0.96+128-2; }
+      else if(ed.filter==='textopia'){ var a2=0.34,
+        tr=0.393*r+0.769*g+0.189*b, tg=0.349*r+0.686*g+0.168*b, tb=0.272*r+0.534*g+0.131*b;
+        r=r+(tr-r)*a2; g=g+(tg-g)*a2; b=b+(tb-b)*a2;
+        r=r*1.06+10; g=g*1.0+3; b=b*0.95+3; }
+      d[i]=clamp(r); d[i+1]=clamp(g); d[i+2]=clamp(b);
+    }
+    ctx.putImageData(id,0,0);
+  }
+  function paint(ctx,S){ if(!ed.src)return; var f=S/cv.width, img=ed.src, iw=img.width, ih=img.height;
+    ctx.setTransform(1,0,0,1,0,0); ctx.clearRect(0,0,S,S);
+    ctx.save(); ctx.translate(S/2+ed.ox*f, S/2+ed.oy*f); ctx.rotate(ed.rot*Math.PI/180);
+    var rw=(ed.rot%180===0)?iw:ih, rh=(ed.rot%180===0)?ih:iw, s=Math.max(S/rw,S/rh)*ed.scale;
+    ctx.drawImage(img,-iw*s/2,-ih*s/2,iw*s,ih*s); ctx.restore();
+  }
+  function drawEd(){ paint(cv.getContext('2d'), cv.width); }
+  function drawFilters(){ var box=document.getElementById('rdFilters'); box.innerHTML='';
+    ['none','textopia','vintage','mono'].forEach(function(k){ var b=document.createElement('button'); b.textContent=FILTERS_LABEL[lang][k]; if(ed.filter===k)b.className='on';
+      b.onclick=function(){ ed.filter=k; applyFilter(); drawFilters(); drawEd(); }; box.appendChild(b); }); }
+  function openEditor(){ edModal.classList.remove('rd-hidden'); zoomEl.value=ed.scale; drawFilters(); drawEd(); }
+  function closeEditor(){ edModal.classList.add('rd-hidden'); }
+  if(fileInput){
+    fileInput.onchange=function(e){ var f=e.target.files&&e.target.files[0]; if(!f)return;
+      var r=new FileReader(); r.onload=function(){ var im=new Image(); im.onload=function(){ ed={img:im,scale:1,ox:0,oy:0,rot:0,filter:'textopia',src:null,raw:null}; buildSource(); openEditor(); }; im.src=r.result; }; r.readAsDataURL(f); };
+    zoomEl.oninput=function(){ ed.scale=parseFloat(zoomEl.value); drawEd(); };
+    document.getElementById('rdRot').onclick=function(){ ed.rot=(ed.rot+90)%360; ed.ox=0; ed.oy=0; drawEd(); };
+    (function(){ var drag=false,px,py;
+      cv.addEventListener('pointerdown',function(e){ drag=true;px=e.clientX;py=e.clientY; try{cv.setPointerCapture(e.pointerId);}catch(x){} });
+      cv.addEventListener('pointermove',function(e){ if(!drag)return; var rect=cv.getBoundingClientRect(),k=cv.width/rect.width; ed.ox+=(e.clientX-px)*k; ed.oy+=(e.clientY-py)*k; px=e.clientX;py=e.clientY; drawEd(); });
+      function up(){drag=false;} cv.addEventListener('pointerup',up); cv.addEventListener('pointercancel',up);
+    })();
+    document.getElementById('rdEdCancel').onclick=closeEditor;
+    document.getElementById('rdEdDone').onclick=function(){ var out=document.createElement('canvas'); out.width=720; out.height=720; paint(out.getContext('2d'),720);
+      photoData=out.toDataURL('image/jpeg',0.9); prevImg.src=photoData; prevBox.classList.remove('rd-hidden'); upLabel.classList.add('rd-hidden'); closeEditor(); if(window.txEvent)txEvent('reading_photo',{}); };
+    document.getElementById('rdEditBtn').onclick=function(){ if(ed.img) openEditor(); };
+    document.getElementById('rdRmBtn').onclick=function(){ photoData=null; ed.img=null; prevBox.classList.add('rd-hidden'); upLabel.classList.remove('rd-hidden'); fileInput.value=''; };
+  }
+
+  var stage=document.getElementById('rdStage'),form=document.getElementById('rdForm'),toastEl=document.getElementById('rdToast');
+  function toast(m){toastEl.textContent=m;toastEl.classList.add('show');setTimeout(function(){toastEl.classList.remove('show');},1900);}
+
+  document.getElementById('rdSend').onclick=function(){
+    var err=document.getElementById('rdErr');
+    if(!sel.garment||!sel.relation||!sel.emotion){ err.textContent=lang==='ko'?'옷과 사람, 마음 항목을 골라주세요.':'Please pick garment, person, and feeling.'; return; }
+    err.textContent='';
+    if(window.txEvent) txEvent('reading_submit',{garment:sel.garment,relation:sel.relation,emotion:sel.emotion});
+    form.classList.add('rd-hidden'); stage.classList.remove('rd-hidden');
+    stage.innerHTML='<div class="rd-loading"><div class="rd-needle"></div>'+(lang==='ko'?'이서가 옷을 읽고 있어요…':'Iseo is reading the cloth…')+'</div>';
+    window.scrollTo({top:0,behavior:'smooth'});
+    var story=document.getElementById('rdStory').value.trim();
+    setTimeout(function(){ isCrisis(story)?renderSafe():renderCard(); },1400);
+  };
+
+  function renderCard(){
+    var g=sel.garment||'etc',tone=TONE[g]||'#8A6D4A',reading=compose(),title=TITLE[lang][sel.emotion||'longing'];
+    var again=lang==='ko'?'다시 읽어보기':'Read again', share=lang==='ko'?'카드 공유':'Share', wall=lang==='ko'?'기억의 벽에 걸기':'Hang on the Wall';
+    var tagTxt=lang==='ko'?'옷의 기억':'MEMORY IN CLOTH', signTxt=lang==='ko'?'— 이서':'— Iseo', brandTxt=lang==='ko'?'텍스토피아 <b>·</b> 이서의 리딩':"Textopia <b>·</b> The Mender's Reading";
+    if(window.txEvent) txEvent('reading_done',{emotion:sel.emotion,photo:!!photoData});
+    var head = photoData
+      ? '<div class="rd-photobox" style="background-image:url('+photoData+')"><div class="ov" style="background:linear-gradient(180deg,rgba(20,16,14,.05) 30%,'+tone+'F0)"></div><div class="cap"><div class="rd-mk">'+tagTxt+'</div><div class="rd-title">'+title+'</div></div></div>'
+      : '<div class="rd-art" style="background:linear-gradient(135deg,'+tone+','+shade(tone)+')"><div class="rd-mk">'+tagTxt+'</div><div class="rd-title">'+title+'</div></div>';
+    stage.innerHTML='<div class="rd-result"><div class="rd-mem">'
+      +head
+      +'<div class="rd-body"><div class="rd-reading">'+reading+'</div><div class="rd-sign">'+signTxt+'</div>'
+      +'<label class="rd-optin"><input type="checkbox" id="rdOptin"> '+(lang==='ko'?'이 리딩을 익명으로 「기억의 벽」에 걸어도 될까요?':'May I hang this anonymously on the Wall of Memories?')+'</label></div>'
+      +'<div class="rd-foot"><span class="rd-brand">'+brandTxt+'</span><span class="rd-brand">textopia</span></div></div>'
+      +'<div class="rd-actions"><button id="rdAgain">'+again+'</button><a href="/textopia/wall" id="rdWall">'+wall+'</a><button class="pri" id="rdShare">'+share+'</button></div></div>';
+    document.getElementById('rdAgain').onclick=reset;
+    document.getElementById('rdShare').onclick=function(){ var s=lang==='ko'?"— 이서 · 텍스토피아":"— Iseo · Textopia"; if(navigator.clipboard) navigator.clipboard.writeText(title+"\n\n"+reading+"\n\n"+s); toast(lang==='ko'?'카드 문구가 복사됐어요.':'Reading copied.'); };
+    document.getElementById('rdWall').onclick=function(){
+      // 옵트인 시에만 기억의 벽으로 (데모: localStorage 적재. 정식: Supabase is_public=true)
+      if(document.getElementById('rdOptin').checked){
+        try{ var w=JSON.parse(localStorage.getItem('tx_wall')||'[]'); w.unshift({title:title,reading:reading,excerpt:reading.slice(0,64)+'…',tone:tone,emotion:sel.emotion,ts:Date.now()}); localStorage.setItem('tx_wall',JSON.stringify(w.slice(0,60))); }catch(e){}
+        if(window.txEvent) txEvent('wall_optin',{emotion:sel.emotion});
+      }
+    };
+  }
+  function renderSafe(){
+    if(window.txEvent) txEvent('reading_safe',{});
+    var body=lang==='ko'?'옷에 담긴 이야기를 읽으려다 잠시 멈췄어요. 지금 건네주신 건 옷보다 더 중요한 마음 같아서요. 그 무게, 혼자 들기엔 너무 무거워요.':"I paused before reading this cloth. What you've handed me feels more important than any garment — and that weight is too heavy to carry alone.";
+    var note=lang==='ko'?'혼자가 아니에요. 지금 바로 마음을 털어놓을 곳이 있어요. <b>자살예방상담 109</b>(24시간)로 연락해 보세요. 당신의 옷은 제가 잘 맡아둘게요.':"You're not alone. Please reach a local crisis line right now. I'll keep your garment safe for you.";
+    stage.innerHTML='<div class="rd-result"><div class="rd-mem rd-safe"><div class="rd-art"><div class="rd-mk">TEXTOPIA</div><div class="rd-title">'+(lang==='ko'?'여기 있어요':"I'm here")+'</div></div>'
+      +'<div class="rd-body"><div class="rd-reading">'+body+'</div><div class="rd-safebox">'+note+'</div></div>'
+      +'<div class="rd-foot"><span class="rd-brand">'+(lang==='ko'?'텍스토피아 <b>·</b> 이서':'Textopia <b>·</b> Iseo')+'</span><span class="rd-brand">safe mode</span></div></div>'
+      +'<div class="rd-actions"><button id="rdAgain">'+(lang==='ko'?'돌아가기':'Back')+'</button></div></div>';
+    document.getElementById('rdAgain').onclick=reset;
+  }
+  function reset(){ stage.classList.add('rd-hidden'); stage.innerHTML=''; form.classList.remove('rd-hidden'); window.scrollTo({top:0,behavior:'smooth'}); }
+})();
+</script>
+</body>
+</html>

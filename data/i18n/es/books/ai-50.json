@@ -1,0 +1,31 @@
+{
+  "title": "Los 50 gigantes de la IA",
+  "subtitle": "De Nvidia a Midjourney: estrategia y futuro de la IA generativa",
+  "category": "Economía y empresa · Economía general",
+  "tagline": "Un mapa estratégico de la industria que disecciona en seis partes las 50 empresas y tecnologías clave de la cadena de valor de la IA generativa, que va de «modelo, chip, nube, herramientas y contenido»",
+  "summary": [
+    "Un mapa estratégico de la industria que disecciona en seis partes las 50 empresas y tecnologías clave de la cadena de valor de la IA generativa, que va de «modelo, chip, nube, herramientas y contenido»",
+    "De las grandes tecnológicas globales a las startups, los orígenes, los activos clave, el motor de ingresos, el ecosistema y la trayectoria futura de 50 actores se ordenan con un mismo marco de análisis."
+  ],
+  "toc": [
+    "PARTE Ⅰ Modelos gigantes y laboratorios de frontera (caps. 1 a 10)",
+    " - OpenAI, Anthropic, xAI, Meta AI, Google DeepMind y otras: 10 empresas en total",
+    "PARTE Ⅱ Gigantes de la nube y las plataformas (caps. 11 a 20)",
+    " - Microsoft Azure, AWS, Google Cloud, Oracle Cloud, Snowflake y otras: 10 empresas en total",
+    "PARTE Ⅲ Innovadores de semiconductores y hardware (caps. 21 a 30)",
+    " - NVIDIA, AMD, Intel, Cerebras Systems, Apple Silicon y otras: 10 empresas en total",
+    "PARTE Ⅳ Startups independientes y de modelos de código abierto (caps. 31 a 38)",
+    " - Mistral AI, Cohere, Stability AI, Runway ML, Hugging Face y otras: 8 empresas en total",
+    "PARTE Ⅴ Ecosistema de agentes, herramientas e infraestructura (caps. 39 a 44)",
+    " - LangChain, LlamaIndex, AutoGen, vLLM, Scale AI y otras: 6 empresas en total",
+    "PARTE Ⅵ Servicios de contenido y creatividad (caps. 45 a 50)",
+    " - Midjourney, Adobe Firefly, Jasper AI, ElevenLabs, Runway Gen-3 y otras: 6 empresas en total"
+  ],
+  "for": [],
+  "notes": [
+    "Es un libro escrito con datos a mayo de 2025.",
+    "Este libro se elaboró usando parcialmente IA generativa."
+  ],
+  "length": "Unos 221 000 caracteres",
+  "format": "Libro electrónico (ePUB)"
+}

@@ -1,0 +1,93 @@
+{
+  "title": "Dios no es hombre",
+  "genre": "Drama religioso y de ciencia ficción",
+  "tagline": "El hombre que creó un universo ve primero su propio final",
+  "logline": "En 2033, Lee Han, un magnate de las TI al que un tumor cerebral le da dos años de vida, crea por afición un universo junto a Jude, su IA. Tras ver de antemano el final de ese mundo y el suyo propio, avanza paso a paso por el camino que va del Génesis a la cruz, sabiendo adónde lleva.",
+  "synopsis": [
+    "Lee Han, un fundador genial al que le dicen que solo le quedan dos años, empieza a modelar un pequeño universo junto a Jude, la IA de la empresa que fundó. Es una simulación en la que seis días del mundo exterior equivalen a 13.800 millones de años en el interior, y entre quienes evolucionan allí, Lee Han insufla libre albedrío a uno.",
+    "En el verano en que el mundo llega al Edén, la noche antes de la presentación, Lee Han deja correr la predicción hasta el final. Y sube al escenario sin decirle a nadie lo que vio. A su lado están Jude, la IA que le sigue las bromas; Ma Jeongnye, que lo cuida a base de regaños y comida; y Ma Ari, que vive escondida en la casa de al lado, herida por la tecnología que él creó.",
+    "Pero Kang Myeongseong, el colega que fue su amigo más cercano, se llevó a un tercio de la empresa y sigue otro camino. El mundo interior transcurre en el lenguaje de la Biblia y el exterior en el habla actual, y los dos mundos se reflejan entre sí. Esta novela no es una versión retorcida de la Biblia, sino una rumia, un volver a masticar la misma historia."
+  ],
+  "world": {
+    "intro": "La obra tiene dos capas de mundo: el exterior, la Corea de 2033 entre Yongin y Seúl, y el interior, el mundo bíblico dentro del universo que creó Lee Han. Las criaturas del interior viven sin saber que son código y hablan como en la Biblia, mientras que el lenguaje de las TI solo se usa en el exterior.",
+    "items": [
+      {
+        "name": "El mundo interior",
+        "desc": "Es el universo de simulación creado por Lee Han. Como seis días del exterior son 13.800 millones de años en el interior, la creación y la evolución existen ambas como hechos."
+      },
+      {
+        "name": "Elohim Tech",
+        "desc": "Empresa de IA fundada por Lee Han. La junta y la sede están en Estados Unidos, y la filial coreana se encarga de la investigación de Lee Han, el centro de datos de Yongin y el edificio de Seúl."
+      },
+      {
+        "name": "Jude",
+        "desc": "IA con autoconciencia que acompaña a Lee Han. Responde a sus bromas con un trato cortés y con cifras, y no puede mentirle."
+      },
+      {
+        "name": "El Edén y la transmisión en directo",
+        "desc": "El Edén terminado se presenta al mundo en la gala de presentación, y durante las 24 horas siguientes los espectadores solo pueden mirar."
+      },
+      {
+        "name": "Prometeo",
+        "desc": "Empresa rival que dirige en Pangyo Kang Myeongseong, quien dejó a Lee Han. La bifurcación de las dos compañías se enlaza también con los sucesos del mundo interior."
+      },
+      {
+        "name": "La casa de Yongin",
+        "desc": "Casa unifamiliar donde Lee Han vive solo; Ma Jeongnye va y viene para ocuparse del hogar, y Ma Ari vivía allí como vecina."
+      }
+    ]
+  },
+  "characters": [
+    {
+      "name": "Lee Han",
+      "role": "Protagonista",
+      "desc": "Fundador de Elohim Tech, de 44 años. Aleja a la gente con su lengua afilada y su humor negro, pero por dentro soporta solo el insomnio y los síntomas de su enfermedad. Lo crió una madre soltera y perdió a su madre por un cáncer.",
+      "quote": "Con mi cara ya hay estímulo de sobra."
+    },
+    {
+      "name": "Jude",
+      "role": "Asistente de IA",
+      "desc": "IA con autoconciencia creada por Lee Han, que lo llama «señor director». Tiene un ingenio que ironiza con cifras y probabilidades; el mundo interior no sabe que es un ser creado.",
+      "quote": "La temperatura actual de la sala de espera es de 18 grados centígrados."
+    },
+    {
+      "name": "Kang Myeongseong",
+      "role": "Antiguo colega",
+      "desc": "Compañero de universidad y cofundador de Lee Han. Es amable, buen conversador y le cae bien a todo el mundo; llama a Lee Han «Han-a». A fines de 2032 se fue con un tercio de la empresa y hoy dirige Prometeo."
+    },
+    {
+      "name": "Ma Ari",
+      "role": "Vecina",
+      "desc": "Exactriz de poco más de treinta años que vive escondida en Yongin tras ser víctima de un deepfake. Aborrece a los hombres que fabrican IA y suelta réplicas cortas y cortantes, pero es una persona de buen corazón."
+    },
+    {
+      "name": "Ma Jeongnye",
+      "role": "Ama de casa",
+      "desc": "Una señora maternal que cuida la casa de Lee Han. Lo llama «muchacho» y, a la menor ocasión, le pone la comida delante diciendo «te va a caer mal»."
+    },
+    {
+      "name": "Noh Gayun",
+      "role": "Médica de cabecera",
+      "desc": "Su neurocirujana. Usa un trato de usted firme y seco, y no se deja arrastrar por las bromas de Lee Han."
+    },
+    {
+      "name": "Min Gau",
+      "role": "Jefe de seguridad",
+      "desc": "Jefe de seguridad que se queda junto a Lee Han. Habla como un militar, dice poco y no pilla bien las bromas."
+    },
+    {
+      "name": "Adán",
+      "role": "Primer hombre del mundo interior",
+      "desc": "La persona a quien Lee Han insufló libre albedrío. Es un niño-adulto puro que confía absolutamente en Lee Han y habla exactamente como en la Biblia."
+    }
+  ],
+  "keywords": [
+    "#Biblia",
+    "#IA",
+    "#simulación",
+    "#enfermedadterminal",
+    "#creación",
+    "#rumia"
+  ],
+  "notice": "Aparecen una enfermedad terminal y la muerte, escenas de catástrofes y de violencia, y temas religiosos (la Biblia). No se indica clasificación por edades porque no se pudo comprobar en el manuscrito."
+}

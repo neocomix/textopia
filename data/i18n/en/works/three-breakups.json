@@ -1,0 +1,52 @@
+{
+ "title": "On the Eve of the Singularity, We Broke Up Three Times",
+ "genre": "Youth Romance · Near-Future Realistic Coming-of-Age",
+ "tagline": "While the world changed, we broke up three times",
+ "logline": "Two high school classmates who sat the 2026 college entrance exam grow up and fall in love through the years from 2026 to 2030, as the AI singularity approaches. The two who got together the winter the exam ended break up three times, and meet again.",
+ "synopsis": [
+  "In the winter after the 2026 exam, two people from the same high school begin dating. The male lead takes an early interest in the future AI will create and plunges into starting a company. He builds an AI app for smart glasses that interprets his girlfriend's true feelings and guards against scams, but he is a pushover who trusts people too easily. The female lead goes to a business and accounting program and prepares for the CPA exam. His parents run a restaurant, and her father works at a bank: ordinary families.",
+  "Between 2026 and 2030, as AI changes jobs and daily life, their paths keep diverging. There is no great villain, only small, irritating people who brush past them. This story has no fantasy device. It follows a reality that today's technology could plausibly lead to, so it is frightening, yet it is drawn in a tone that never lets go of hope.",
+  "Breaking up three times and meeting again, the two pass through each other's twenties. In 2030, a big company makes an acquisition offer for the male lead's company, and the female lead heads toward the final hurdle of the CPA exam that autumn. The ending is left open."
+ ],
+ "world": {
+  "intro": "The setting is real-world Korea from 2026 to 2030. With no magic or superpowers, it realistically follows today's AI technology as it enters daily life one step at a time.",
+  "items": [
+   {
+    "name": "The Age of the AI Singularity",
+    "desc": "The period from 2026 to 2030 in which AI changes jobs, schools and daily life. Vague fear and small hope grow together."
+   },
+   {
+    "name": "The Smart Glasses AI App",
+    "desc": "The service the male lead builds by starting a company. Its selling points are interpreting a girlfriend's true feelings and guarding against scams."
+   },
+   {
+    "name": "The World of CPA Exam Prep",
+    "desc": "The path the female lead walks. She goes to a business and accounting program and prepares for the exam, and her final pass comes in September 2030."
+   },
+   {
+    "name": "The Two Households",
+    "desc": "The male lead's parents run a restaurant, and the female lead's father works at a bank. An ordinary sense of everyday life anchors the choices of the two."
+   }
+  ]
+ },
+ "characters": [
+  {
+   "name": "The Male Lead",
+   "role": "Protagonist",
+   "desc": "A person who takes an early interest in the future AI will bring and plunges into starting a company. He is a pushover who trusts people too easily, and his parents run a restaurant."
+  },
+  {
+   "name": "The Female Lead",
+   "role": "Love Interest",
+   "desc": "A person preparing for the CPA exam in a business and accounting program. Her father is a bank employee, and she passes the final exam in September 2030."
+  }
+ ],
+ "keywords": [
+  "#AISingularity",
+  "#YouthRomance",
+  "#ThreeBreakups",
+  "#Reunion",
+  "#NearFuture"
+ ],
+ "notice": "A work planned with a rating for ages 15 and up in mind."
+}

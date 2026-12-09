@@ -1,0 +1,87 @@
+{
+  "title": "Carril",
+  "genre": "Melodrama maduro y emotivo · romance de la vida cotidiana",
+  "tagline": "Estaban cerca, pero nunca cruzaron al mismo carril",
+  "logline": "Taeha, un médico internista de barrio que cría solo a sus dos hijos, y Yeoreum, una exbailarina de ballet que iba perdiendo su nombre junto a un marido indiferente. Se reconocen a las diez de la mañana en una piscina privada y, sin llegar a decir lo que sienten, cada uno permanece dentro de su propio carril.",
+  "synopsis": [
+    "«Haon Swim», una pequeña piscina privada de una ciudad nueva del área metropolitana. Taeha se inscribe adrede en esta piscina subterránea de un barrio vecino, lejos de su casa. Quería aprender a nadar, pero no quería que lo vieran nadando personas que lo conocen. Cada mañana les recoloca las mochilas a sus hijos y solo abre la consulta por la tarde, y para él las diez de la mañana bajo el agua son la única hora del día en que nadie le pregunta nada.",
+    "Al final del carril de principiantes, Taeha repara en una mujer del carril de al lado. Hace un ruido mínimo al cortar el agua, y la superficie apenas se agita después de que su cuerpo pasa. Dicen que ronda los treinta y tantos, pero bajo el agua Yeoreum parece perder la edad. En la clase de la mañana hay muchas amas de casa y los rumores corren más rápido que el agua. Por eso Taeha aprende, antes que nada, a no mirar.",
+    "Pasado un año, los dos coinciden en la misma clase avanzada. Aun así, todo se queda en un saludo. Incluso cuando empiezan a hablar, guardan más silencio. Esta historia no sigue una confesión, sino los sentimientos que, más allá de una estación, se van acumulando entre asistencias y ausencias, nombres dichos y silencios, y las pequeñas grietas de los días de lluvia."
+  ],
+  "world": {
+    "intro": "El escenario es «Haon Swim», una piscina privada de barrio en el primer sótano de un edificio comercial de una ciudad nueva del área metropolitana. No es grande ni nueva, pero tiene muchos socios de toda la vida. En esta obra, la piscina no es un lugar donde se expone el cuerpo, sino un espacio donde se guardan la cortesía y la distancia.",
+    "items": [
+      {
+        "name": "Haon Swim",
+        "desc": "Piscina privada de cinco carriles de 25 metros en el primer sótano de un edificio comercial. Es más cara que un centro deportivo público, pero se puede asistir con estabilidad y sin sorteo, y es poco probable cruzarse con gente de cerca de casa."
+      },
+      {
+        "name": "Los cinco carriles",
+        "desc": "El carril 1 es de principiantes, el 3 de nivel intermedio, el 4 de avanzados y el 5 de perfeccionamiento. Los carriles son líneas dentro del agua, pero también líneas del corazón que ellos dos no cruzan fácilmente."
+      },
+      {
+        "name": "La clase de las diez de la mañana",
+        "desc": "Casi todos son amas de casa que vienen después de llevar a los niños al colegio, así que se conocen más por la asistencia que por el nivel. Hay pocos hombres, y Taeha recibe a la vez un interés discreto y la presión de los rumores."
+      },
+      {
+        "name": "Las clases del profesor Park Jihun",
+        "desc": "Es un profesor aplicado que trata de usted a todos los socios. Alguna frase de sus clases, como «no peleen con el agua», a veces dice en lugar de los personajes lo que sienten."
+      },
+      {
+        "name": "El restaurante de bossam y el chat grupal",
+        "desc": "En el restaurante de bossam justo encima de la piscina se celebra la comida de grupo y se crea el chat de la clase de la mañana. Ahí nace el canal mínimo con el que los dos pueden dirigirse la palabra."
+      },
+      {
+        "name": "Clínica de Medicina Interna Seoon",
+        "desc": "Pequeña clínica en el tercer piso de un edificio comercial, a unos diez minutos en coche de Haon Swim. Taeha atiende solo por la tarde, después de preparar el desayuno de sus hijos e ir a nadar."
+      }
+    ]
+  },
+  "characters": [
+    {
+      "name": "Seo Taeha",
+      "role": "Protagonista",
+      "desc": "Director de una clínica de medicina interna del barrio, de unos 43 años. Cría directamente a sus dos hijos, uno de secundaria y otro de primaria, y no explica por qué está separado de su esposa. Habla poco y con precisión, y su cautela para no cruzar la línea es a la vez su encanto y su debilidad.",
+      "quote": "Se arregla antes de que duela."
+    },
+    {
+      "name": "Han Yeoreum",
+      "role": "Interés romántico",
+      "desc": "Ama de casa de unos treinta y tantos años que dejó los escenarios por una lesión de tobillo mientras bailaba ballet. Parece de veintitantos por su aspecto joven, pero cuando se queda quieta asoma el rostro de una adulta cansada. Bajo el agua se vuelve extrañamente nítida y en casa se va volviendo transparente."
+    },
+    {
+      "name": "Park Jihun",
+      "role": "Profesor de natación",
+      "desc": "Instructor de unos treinta y tantos años que lleva mucho tiempo con la clase de la mañana de Haon Swim. Bromea, pero no cruza la línea, y no tutea a ningún socio.",
+      "quote": "Si hacen fuerza, se hunden. No peleen con el agua."
+    },
+    {
+      "name": "Oh Mikyeong",
+      "role": "Socia que hace de delegada de la clase",
+      "desc": "Veterana de unos cincuenta y pocos años, delegada informal que organiza las comidas y el chat grupal. Habla mucho, pero con poca mala intención, y muestra a la vez el cariño y los rumores de la clase de la mañana."
+    },
+    {
+      "name": "Kang Minjun",
+      "role": "Marido de Yeoreum",
+      "desc": "Oficinista de poco más de cuarenta años que trabaja muchas horas extra. No es mala persona, pero en casa solo dice cosas funcionales como «ajá» o «luego», y no gasta energía en darse cuenta de los cambios de su esposa."
+    },
+    {
+      "name": "Hajun e Ijun",
+      "role": "Los dos hijos de Taeha",
+      "desc": "Hajun, que entra en la pubertad, habla cada vez menos pero cuida de su hermano. Ijun tiene diez años, es alegre y lleno de energía, y cada mañana cambia lo que hay que llevar al colegio. La vida cotidiana de los dos muestra, sin explicarla, la separación de Taeha."
+    },
+    {
+      "name": "Lee Sujin",
+      "role": "Empleada de la clínica Seoon",
+      "desc": "Auxiliar de enfermería y recepcionista, de poco más de cuarenta años. Es lista y resuelta, y observa sin preguntar a su director, que siempre parece cansado."
+    }
+  ],
+  "keywords": [
+    "#romancemaduro",
+    "#piscina",
+    "#melodramacontenido",
+    "#exbailarina",
+    "#díasdelluvia"
+  ],
+  "notice": "Es un melodrama sobre sentimientos contenidos entre personas casadas. Se cuenta con miradas, silencios y detalles cotidianos, sin escenas explícitas ni descripciones corporales."
+}
