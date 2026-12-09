@@ -8,3 +8,9 @@
 - 새 단행본: `data/books/<slug>.ko.json` + `catalog.json` 의 bookOrder + `assets/img/books/<slug>/cover.webp`.
 - 번역: `data/i18n/<lang>/works|books/<slug>.json` 에 번역한 키만 두면 됩니다. 없으면 한국어로 표시됩니다.
 - 작가 9인: `data/authors.json`, 이미지 `assets/img/authors/`.
+
+## 호스팅: Cloudflare Pages
+
+- 빌드 명령 없음(정적 파일). 출력 디렉터리는 저장소 루트(`/`)입니다. 데이터를 고쳤다면 `node scripts/build.mjs`를 먼저 실행해 커밋합니다.
+- `_redirects`(301 50건)와 `_headers`(캐시)는 `vercel.json`을 변환한 것입니다. Pages는 `.html` 확장자를 자동으로 없애 주므로 `cleanUrls` 설정은 필요 없습니다.
+- 리다이렉트나 캐시를 바꿀 때는 `_redirects`/`_headers`를 고칩니다. Vercel로 되돌릴 경우를 위해 `vercel.json`은 남겨 둡니다.
