@@ -29,5 +29,257 @@
         }
       ]
     }
+  ],
+  "redirects": [
+    {
+      "source": "/world",
+      "destination": "/textopia/world",
+      "permanent": true
+    },
+    {
+      "source": "/world.html",
+      "destination": "/textopia/world",
+      "permanent": true
+    },
+    {
+      "source": "/book",
+      "destination": "/textopia/book",
+      "permanent": true
+    },
+    {
+      "source": "/book.html",
+      "destination": "/textopia/book",
+      "permanent": true
+    },
+    {
+      "source": "/read",
+      "destination": "/textopia/read",
+      "permanent": true
+    },
+    {
+      "source": "/read.html",
+      "destination": "/textopia/read",
+      "permanent": true
+    },
+    {
+      "source": "/reading",
+      "destination": "/textopia/reading",
+      "permanent": true
+    },
+    {
+      "source": "/reading.html",
+      "destination": "/textopia/reading",
+      "permanent": true
+    },
+    {
+      "source": "/imagebook",
+      "destination": "/textopia/imagebook",
+      "permanent": true
+    },
+    {
+      "source": "/imagebook.html",
+      "destination": "/textopia/imagebook",
+      "permanent": true
+    },
+    {
+      "source": "/quiz",
+      "destination": "/textopia/quiz",
+      "permanent": true
+    },
+    {
+      "source": "/quiz.html",
+      "destination": "/textopia/quiz",
+      "permanent": true
+    },
+    {
+      "source": "/room",
+      "destination": "/textopia/room",
+      "permanent": true
+    },
+    {
+      "source": "/room.html",
+      "destination": "/textopia/room",
+      "permanent": true
+    },
+    {
+      "source": "/wall",
+      "destination": "/textopia/wall",
+      "permanent": true
+    },
+    {
+      "source": "/wall.html",
+      "destination": "/textopia/wall",
+      "permanent": true
+    },
+    {
+      "source": "/welcome",
+      "destination": "/textopia/welcome",
+      "permanent": true
+    },
+    {
+      "source": "/welcome.html",
+      "destination": "/textopia/welcome",
+      "permanent": true
+    },
+    {
+      "source": "/en/world",
+      "destination": "/en/textopia/world",
+      "permanent": true
+    },
+    {
+      "source": "/en/world.html",
+      "destination": "/en/textopia/world",
+      "permanent": true
+    },
+    {
+      "source": "/en/book",
+      "destination": "/en/textopia/book",
+      "permanent": true
+    },
+    {
+      "source": "/en/book.html",
+      "destination": "/en/textopia/book",
+      "permanent": true
+    },
+    {
+      "source": "/en/imagebook",
+      "destination": "/en/textopia/imagebook",
+      "permanent": true
+    },
+    {
+      "source": "/en/imagebook.html",
+      "destination": "/en/textopia/imagebook",
+      "permanent": true
+    },
+    {
+      "source": "/en/quiz",
+      "destination": "/en/textopia/quiz",
+      "permanent": true
+    },
+    {
+      "source": "/en/quiz.html",
+      "destination": "/en/textopia/quiz",
+      "permanent": true
+    },
+    {
+      "source": "/ja/world",
+      "destination": "/ja/textopia/world",
+      "permanent": true
+    },
+    {
+      "source": "/ja/world.html",
+      "destination": "/ja/textopia/world",
+      "permanent": true
+    },
+    {
+      "source": "/ja/book",
+      "destination": "/ja/textopia/book",
+      "permanent": true
+    },
+    {
+      "source": "/ja/book.html",
+      "destination": "/ja/textopia/book",
+      "permanent": true
+    },
+    {
+      "source": "/ja/imagebook",
+      "destination": "/ja/textopia/imagebook",
+      "permanent": true
+    },
+    {
+      "source": "/ja/imagebook.html",
+      "destination": "/ja/textopia/imagebook",
+      "permanent": true
+    },
+    {
+      "source": "/ja/quiz",
+      "destination": "/ja/textopia/quiz",
+      "permanent": true
+    },
+    {
+      "source": "/ja/quiz.html",
+      "destination": "/ja/textopia/quiz",
+      "permanent": true
+    },
+    {
+      "source": "/zh/world",
+      "destination": "/zh/textopia/world",
+      "permanent": true
+    },
+    {
+      "source": "/zh/world.html",
+      "destination": "/zh/textopia/world",
+      "permanent": true
+    },
+    {
+      "source": "/zh/book",
+      "destination": "/zh/textopia/book",
+      "permanent": true
+    },
+    {
+      "source": "/zh/book.html",
+      "destination": "/zh/textopia/book",
+      "permanent": true
+    },
+    {
+      "source": "/zh/imagebook",
+      "destination": "/zh/textopia/imagebook",
+      "permanent": true
+    },
+    {
+      "source": "/zh/imagebook.html",
+      "destination": "/zh/textopia/imagebook",
+      "permanent": true
+    },
+    {
+      "source": "/zh/quiz",
+      "destination": "/zh/textopia/quiz",
+      "permanent": true
+    },
+    {
+      "source": "/zh/quiz.html",
+      "destination": "/zh/textopia/quiz",
+      "permanent": true
+    },
+    {
+      "source": "/es/world",
+      "destination": "/es/textopia/world",
+      "permanent": true
+    },
+    {
+      "source": "/es/world.html",
+      "destination": "/es/textopia/world",
+      "permanent": true
+    },
+    {
+      "source": "/es/book",
+      "destination": "/es/textopia/book",
+      "permanent": true
+    },
+    {
+      "source": "/es/book.html",
+      "destination": "/es/textopia/book",
+      "permanent": true
+    },
+    {
+      "source": "/es/imagebook",
+      "destination": "/es/textopia/imagebook",
+      "permanent": true
+    },
+    {
+      "source": "/es/imagebook.html",
+      "destination": "/es/textopia/imagebook",
+      "permanent": true
+    },
+    {
+      "source": "/es/quiz",
+      "destination": "/es/textopia/quiz",
+      "permanent": true
+    },
+    {
+      "source": "/es/quiz.html",
+      "destination": "/es/textopia/quiz",
+      "permanent": true
+    }
   ]
 }

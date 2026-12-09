@@ -1,0 +1,31 @@
+{
+ "title": "Hyperscale AI 50",
+ "subtitle": "From Nvidia to Midjourney: The Strategy and Future of Generative AI",
+ "category": "Business & Economics · Economics",
+ "tagline": "An industrial strategy map that dissects, in six parts, the 50 key companies and technologies of the generative AI value chain, from model to chip to cloud to tools to content",
+ "summary": [
+  "An industrial strategy map that dissects, in six parts, the 50 key companies and technologies of the generative AI value chain, from model to chip to cloud to tools to content",
+  "From global Big Tech to startups, the book lays out the origins, core assets, revenue engines, ecosystems and future paths of 50 players within a single analytical framework."
+ ],
+ "toc": [
+  "PART I Hyperscale Models and Frontier Labs (Chapters 1-10)",
+  " - 10 players including OpenAI, Anthropic, xAI, Meta AI and Google DeepMind",
+  "PART II Cloud and Platform Giants (Chapters 11-20)",
+  " - 10 players including Microsoft Azure, AWS, Google Cloud, Oracle Cloud and Snowflake",
+  "PART III Semiconductor and Hardware Innovators (Chapters 21-30)",
+  " - 10 players including NVIDIA, AMD, Intel, Cerebras Systems and Apple Silicon",
+  "PART IV Independent and Open-Source Model Startups (Chapters 31-38)",
+  " - 8 players including Mistral AI, Cohere, Stability AI, Runway ML and Hugging Face",
+  "PART V Agent, Tooling and Infrastructure Ecosystems (Chapters 39-44)",
+  " - 6 players including LangChain, LlamaIndex, AutoGen, vLLM and Scale AI",
+  "PART VI Content and Creative Services (Chapters 45-50)",
+  " - 6 players including Midjourney, Adobe Firefly, Jasper AI, ElevenLabs and Runway Gen-3"
+ ],
+ "for": [],
+ "notes": [
+  "Written as of May 2025.",
+  "This book was produced with partial use of generative AI."
+ ],
+ "length": "About 221,000 characters",
+ "format": "E-book (ePUB)"
+}
