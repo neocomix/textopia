@@ -1,0 +1,92 @@
+{
+ "title": "I'll Divorce You When the War Ends",
+ "genre": "Contemporary Romance (Contract Marriage, Reunion, Chaebol, Shipping Mystery)",
+ "tagline": "Every ceasefire headline sets the clock of this marriage ticking",
+ "logline": "With her father's company about to collapse because of the war, shipping heiress Yoon Seo-rin enters a contract marriage with her first love, Kang Tae-jun, who left her ten years ago. There is only one condition: they divorce when the war ends. But her husband is hiding something about the two brothers who vanished at sea ten years ago.",
+ "synopsis": [
+  "In May 2026, war closes the Strait of Hormuz and traps three Taesung Shipping vessels and forty-one crew inside it. Tae-jun, the vice chairman of Sehyun Group, which has bought up the company's debt, proposes with an offer of 100 billion won in support and a guarantee of management control. The contract spells it out: separate bedrooms, no physical contact, and arm-in-arm only once a month.",
+  "The divorce condition is the day the government lifts its navigation warning for the strait and the trapped ships get out. Seo-rin, who once hoped the war would end quickly, finds her heart sinking at every ceasefire headline. This calculating husband, whose weak points are seasickness and coffee machines, miscalculates only around her.",
+  "Seo-rin is a cool-headed executive who fights with numbers and contracts. As her in-laws, the board, marine insurance and an international lawsuit close in on her, a ship that vanished in the Indian Ocean ten years ago resurfaces before the two of them."
+ ],
+ "world": {
+  "intro": "From May 2026 into the following spring, the story moves between Seoul, Busan, Dubai, London and Singapore against a shipping industry shaken by war. Shipping, management and insurance terms are kept short and precise, and the events serve to shake up the relationship between the two leads.",
+  "items": [
+   {
+    "name": "The Blockade of the Strait of Hormuz",
+    "desc": "Three Taesung Shipping vessels and forty-one crew are trapped inside the strait, closed by war. The day these ships get out is the contractual condition for the divorce."
+   },
+   {
+    "name": "Article 7 of the Marriage Contract",
+    "desc": "The clause that ends the marriage on the day the government lifts the strait's navigation warning and the trapped Byeolbit and Miri get out. Every ceasefire headline sets the marriage's clock ticking."
+   },
+   {
+    "name": "Taesung Shipping and Sehyun Group",
+    "desc": "Taesung Shipping, the mid-sized shipping company of Seo-rin's family, and Sehyun Group, the conglomerate that bought its debt. A power struggle entangling the board and the in-laws drags on."
+   },
+   {
+    "name": "The Disappearance of the Hanbyeol",
+    "desc": "The Hanbyeol, which vanished in the Indian Ocean ten years ago, carried Seo-rin's brother and Tae-jun's older brother. It is the axis of the hidden story the two must unravel together."
+   },
+   {
+    "name": "Atlas Marine",
+    "desc": "A shipping company that negotiates with a smile and makes ships disappear behind the scenes. It is the rival threatening Seo-rin and Taesung."
+   },
+   {
+    "name": "The Settings",
+    "desc": "Real shipping hubs serve as the stage, including Taesung Shipping's headquarters in Jung-gu, Seoul, Sehyun Group in Gwanghwamun, Busan New Port and Yeongdo, and Jebel Ali Port in Dubai."
+   }
+  ]
+ },
+ "characters": [
+  {
+   "name": "Yoon Seo-rin",
+   "role": "Protagonist",
+   "desc": "Thirty, head of strategic planning at Taesung Shipping. A cool-headed executive who fights with numbers and contracts, she becomes more formal in her honorifics when she is angry. She cannot forget her brother, who went missing at sea ten years ago.",
+   "quote": "This is where our contract ends."
+  },
+  {
+   "name": "Kang Tae-jun",
+   "role": "Love Interest",
+   "desc": "Thirty-four, vice chairman of Sehyun Group. A man who calculates everything, but miscalculates only around Seo-rin. His weak points are seasickness and coffee machines, and he speaks to Seo-rin in short, dry honorifics, showing his warmth through actions."
+  },
+  {
+   "name": "Chief Jo",
+   "role": "Ally",
+   "desc": "Forty-one, head of Tae-jun's executive secretariat. He stabs with facts and a straight face, and always carries motion-sickness pills for his seasick boss."
+  },
+  {
+   "name": "Kang Hye-ran",
+   "role": "Mother-in-law",
+   "desc": "Fifty-six, chairwoman of Sehyun Group and Tae-jun's birth mother. An elegant, sharp-tongued woman who never raises her voice."
+  },
+  {
+   "name": "Kevin Lim",
+   "role": "Rival",
+   "desc": "Forty-eight, CEO of Atlas Marine. A man who always negotiates with a smile."
+  },
+  {
+   "name": "Han Ha-eun",
+   "role": "Ally",
+   "desc": "Seo-rin's friend and a securities analyst. She tracks numbers to the very end."
+  },
+  {
+   "name": "Cha Do-yun",
+   "role": "Ally",
+   "desc": "A London marine insurance lawyer and an old friend of Seo-rin's. He adds another flutter to the story."
+  },
+  {
+   "name": "Foreman Ma",
+   "role": "Ally",
+   "desc": "A man who has lived forty years at sea. He is the link that connects the sailors to one another."
+  }
+ ],
+ "keywords": [
+  "#ContractMarriage",
+  "#Reunion",
+  "#Shipping",
+  "#Chaebol",
+  "#Satisfying",
+  "#Mystery"
+ ],
+ "notice": "A contemporary romance set against war and maritime accidents. It is a work of fiction unrelated to any real persons, companies or vessels."
+}

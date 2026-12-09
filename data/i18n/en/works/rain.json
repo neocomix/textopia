@@ -1,0 +1,87 @@
+{
+ "title": "Rain",
+ "genre": "Midlife Melodrama · Slice-of-Life Romance",
+ "tagline": "They were close, but never crossed into the same lane",
+ "logline": "Tae-ha, a neighborhood internist raising two children on his own, and Yeo-reum, a former ballerina losing her name beside an indifferent husband. They recognize each other at a private pool at ten in the morning, and swallowing the words they never say, each stays inside their own lane.",
+ "synopsis": [
+  "Haon Swim, a small private pool in a new town outside Seoul. Tae-ha deliberately signs up at this basement pool in the next neighborhood, far from home. He wanted to learn to swim, but he didn't want to be seen swimming by anyone who knew him. He fixes his children's backpacks every morning and opens his clinic only in the afternoon, so ten o'clock in the water is the one hour of the day when no one asks him anything.",
+  "At the end of the beginners' lane, Tae-ha notices a woman in the next lane. The sound of her cutting through the water is small, and the surface barely stirs after her body has passed. She is said to be in her late thirties, yet in the water her age seems to disappear. The morning class is full of housewives, and gossip travels faster than water. So Tae-ha learns, first of all, how not to look.",
+  "A year later, the two end up in the same advanced class. Still, they exchange little more than greetings. Even after they begin to talk, they grow quieter. This story follows not a confession but attendance and absence, being called by name and silence, and a feeling that builds, over more than a single season, through small gaps on rainy days."
+ ],
+ "world": {
+  "intro": "The setting is Haon Swim, a neighborhood private pool on the first basement level of a commercial building in a new town outside Seoul. It is neither big nor new, but many members have been coming for years. In this work the pool is not a place for exposing the body but a place for keeping courtesy and distance.",
+  "items": [
+   {
+    "name": "Haon Swim",
+    "desc": "A private pool with five 25-meter lanes on the first basement level of a commercial building. It costs more than a public sports center, but you can attend steadily with no lottery, and you are unlikely to run into anyone from home."
+   },
+   {
+    "name": "The Five Lanes",
+    "desc": "Lane 1 is for beginners, lane 3 for intermediate, lane 4 for advanced and lane 5 for the training class. The lanes are lines in the water, and also lines in the heart that the two do not easily cross."
+   },
+   {
+    "name": "The Ten O'Clock Morning Class",
+    "desc": "Most members are housewives who come after sending their kids to school, so they know each other's attendance before they know each other's skill. Men are rare, so Tae-ha feels both quiet attention and the pressure of gossip."
+   },
+   {
+    "name": "Instructor Park Ji-hun's Class",
+    "desc": "A conscientious instructor who uses honorifics with every member. A line from class, like \"Don't fight the water,\" sometimes says what a character's heart cannot."
+   },
+   {
+    "name": "The Bossam Restaurant and the Group Chat",
+    "desc": "The class has lunch gatherings at the bossam restaurant right above the pool, and a morning-class group chat is created. This is where the minimum channel for the two to speak to each other opens."
+   },
+   {
+    "name": "Seoon Internal Medicine Clinic",
+    "desc": "A small internal medicine clinic on the third floor of a commercial building about ten minutes by car from Haon Swim. Tae-ha sees patients only in the afternoon, after making his children's breakfast and going for a swim."
+   }
+  ]
+ },
+ "characters": [
+  {
+   "name": "Seo Tae-ha",
+   "role": "Protagonist",
+   "desc": "Around forty-three, the director of a neighborhood internal medicine clinic. He is raising a middle-school son and an elementary-school son himself, and he does not explain why he is separated from his wife. He speaks briefly and precisely, and his careful effort not to cross lines is both his charm and his weakness.",
+   "quote": "Fix it before it hurts."
+  },
+  {
+   "name": "Han Yeo-reum",
+   "role": "Love Interest",
+   "desc": "A full-time homemaker in her late thirties who left the stage with an ankle injury while dancing ballet. She looks young enough to pass for her twenties, but when she is still, the face of a tired adult shows through. She is strangely vivid in the water and grows more transparent at home."
+  },
+  {
+   "name": "Park Ji-hun",
+   "role": "Swim Instructor",
+   "desc": "A late-thirties instructor who has long led the Haon Swim morning class. He jokes but never crosses a line, and never uses informal speech with any member.",
+   "quote": "If you tense up, you sink. Don't fight the water."
+  },
+  {
+   "name": "Oh Mi-gyeong",
+   "role": "Unofficial Class Leader",
+   "desc": "A longtime member in her early fifties and the unofficial class leader who runs the lunch gatherings and group chat. She talks a lot but means little harm, showing both the warmth and the gossip of the morning class."
+  },
+  {
+   "name": "Kang Min-jun",
+   "role": "Yeo-reum's Husband",
+   "desc": "An office worker in his early forties who often works late. He is not a bad man, but at home he speaks only functional words like \"yeah\" and \"later,\" and spends no energy noticing the changes in his wife."
+  },
+  {
+   "name": "Ha-jun and I-jun",
+   "role": "Tae-ha's Two Sons",
+   "desc": "Ha-jun is an early-adolescent middle schooler who has gone quiet but looks after his brother. I-jun is ten, bright and full of energy, with different supplies needed every morning. The daily lives of the two boys show Tae-ha's separation without explanation."
+  },
+  {
+   "name": "Lee Su-jin",
+   "role": "Seoon Clinic Staff",
+   "desc": "A nursing assistant and receptionist in her early forties. Quick-witted and resourceful, she watches the always-tired director without asking."
+  }
+ ],
+ "keywords": [
+  "#MidlifeRomance",
+  "#Pool",
+  "#RestrainedMelodrama",
+  "#FormerBallerina",
+  "#RainyDays"
+ ],
+ "notice": "A melodrama about restrained feelings between married characters. It tells its story through glances, silence and the details of daily life, with no explicit scenes or physical description."
+}

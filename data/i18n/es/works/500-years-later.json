@@ -1,0 +1,93 @@
+{
+  "title": "Quinientos años después, el hombre al que protegeré",
+  "genre": "Romance fantástico y ocultismo con leyendas de Corea, Japón y China (secuela de «Quinientos años atrás, el hombre al que maté»)",
+  "tagline": "Esta vez lo protejo yo: cinco años de casados",
+  "logline": "El antiguo sangun Beom se hizo humano y envejece junto a Seoha. En el invierno en que llega la crisis del quinto año de matrimonio, a Seoha se le acerca un amable inversor japonés y a Beom una hermosa mujer que le promete devolverle su poder. Mientras se tienden dos trampas entre los esposos, al otro lado del mar despierta una antigua calamidad que dormía desde hacía siglos.",
+  "synopsis": [
+    "Han pasado unos años desde que Seoha y Beom decidieron envejecer juntos. El corazón dibujado en la tortilla de huevo ha desaparecido, y las peleas por el mando a distancia y reproches como «en aquel entonces tú me hablabas de usted» son lo cotidiano. Seoha siente que se ocupa de todo y que nadie la mira a ella; Beom siente que, sin sus poderes, es una carga para Seoha.",
+    "En ese hueco, por la inversión en Sanmaru aparece el presidente de una firma inversora japonesa, que valora de verdad el trabajo de Seoha. Al mismo tiempo entra una hermosa asesora en el equipo forestal de Beom, y un dios lobo de pelo plateado se suma al cuadro: cada vez que siente celos, a Beom le brotan orejas de tigre blanco.",
+    "Una noche de lluvia, un zorrito de una sola cola yace caído frente a la puerta de Seoha. En esta historia que va y viene entre Corea, Japón y China, cambia quién protege a quién. Esta vez le toca a Seoha proteger a Beom."
+  ],
+  "world": {
+    "intro": "Es una secuela cuyo escenario, centrado en Corea, se ensancha hasta Japón y China. Cada país tiene sus seres guardianes de la tierra y las calamidades que la codician, y lo que divide a los bandos no es la nacionalidad, sino si se es un «guardián» o una «calamidad».",
+    "items": [
+      {
+        "name": "Guardianes de cada tierra",
+        "desc": "La regla básica de esta historia es que en toda tierra con montañas y ríos hay un ser que la protege."
+      },
+      {
+        "name": "Las venas (脈) y las costumbres de la gente",
+        "desc": "Se dice que la energía de la tierra solo está viva donde siguen vivas las costumbres que la veneran: los ritos al espíritu de la montaña, los árboles sagrados, los gut chamánicos, las visitas a los santuarios."
+      },
+      {
+        "name": "El Baekdudaegan, una bisagra",
+        "desc": "El único eslabón que une la vena de la isla con la del continente es el Baekdudaegan. La lucha por ese lugar está en el centro de la historia."
+      },
+      {
+        "name": "Yokai y bestias sagradas de Japón",
+        "desc": "Aparecen seres de los relatos japoneses, como el dios lobo que guarda la piedra clave, el siluro que provoca terremotos y la familia de onmyoji."
+      },
+      {
+        "name": "Bestias sagradas y taoístas de China",
+        "desc": "En la ladera china del monte Baekdu, llamada Changbaishan, una bestia sagrada que conoce los nombres de todos los taoístas y los yokai se une a la historia."
+      },
+      {
+        "name": "Cooperación trilateral contra los yokai",
+        "desc": "Un sistema secreto de cooperación en el que se unen el Baeksan de Corea, la familia de onmyoji de Japón y los taoístas de China."
+      }
+    ]
+  },
+  "characters": [
+    {
+      "name": "Yun Seoha",
+      "role": "Protagonista",
+      "desc": "Treinta y seis años, jefa de equipo en J&Company. Su cuerpo vuelve a envejecer, pero conserva la sangre de chamana. Agotada de atender trabajo y hogar, en esta historia se planta delante como la verdadera protagonista."
+    },
+    {
+      "name": "Seo Beom",
+      "role": "Interés romántico",
+      "desc": "Antiguo sangun del Jirisan, hoy empleado del equipo forestal de Baeksan. Han desaparecido el ingenio y el poder que tenía prestados, pero le queda la costumbre de que, cuando siente celos o se exalta, le salen de golpe las orejas de tigre blanco."
+    },
+    {
+      "name": "Ara (Hong Miju)",
+      "role": "Aliada",
+      "desc": "Gumiho coreana a la que le quedan seis colas y que sigue siendo actriz estrella. Es como una hermana mayor para Seoha y la primera en detectar los olores sospechosos.",
+      "quote": "Oraboni, esa mujer huele a uno de los nuestros."
+    },
+    {
+      "name": "Choi Ihyeon",
+      "role": "Aliado",
+      "desc": "Responsable general de Baeksan. Con sus sentimientos por Seoha guardados, asume la dirección coreana de la sede de cooperación trilateral."
+    },
+    {
+      "name": "La mayordoma Oh (Oh Seonhwa)",
+      "role": "Aliada",
+      "desc": "Mansin de la familia del sangun. Aunque depende de una silla de ruedas y un bastón, en lo de regañar sigue en activo."
+    },
+    {
+      "name": "Kurosawa Jin",
+      "role": "Personaje nuevo",
+      "desc": "Presidente de una gran firma inversora japonesa. Elegante y amable, se acerca a Seoha por la inversión en Sanmaru y valora de verdad su trabajo.",
+      "quote": "La jefa Yun siempre protege primero a los demás. ¿Y a usted, quién la protege?"
+    },
+    {
+      "name": "Magami",
+      "role": "Personaje nuevo",
+      "desc": "Dios lobo de pelo plateado que guarda la piedra clave de Japón. Es el cómico rival de celos de Beom: basta con que Seoha diga «tiene cara de lobo» para que a Beom se le levanten las orejas."
+    },
+    {
+      "name": "Somi",
+      "role": "Personaje nuevo",
+      "desc": "Una joven yokai zorro con una sola cola. Perseguida, cae desmayada frente a la puerta de Seoha y, sin quererlo, convierte a la pareja en crisis en una pareja de «crianza»."
+    }
+  ],
+  "keywords": [
+    "#romancefantástico",
+    "#secuela",
+    "#crisisdepareja",
+    "#leyendasdeCoreaJapónyChina",
+    "#crianzadeyokai",
+    "#romanceenlaoficina"
+  ],
+  "notice": "Es una secuela para quienes ya leyeron «Quinientos años atrás, el hombre al que maté». Da por sabido el final del primer libro. Hay escenas de combate y de peligro."
+}

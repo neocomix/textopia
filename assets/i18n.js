@@ -181,6 +181,7 @@ window.I18N.es = {
   function pageKey(){
     var p = location.pathname.replace(/\/+$/,'');
     var f = p.substring(p.lastIndexOf('/')+1) || 'index.html';
+    if (f==='textopia') f='index.html';
     return f.replace(/\.html$/,'') || 'index';
   }
   window.txPage = pageKey();

@@ -1,0 +1,89 @@
+{
+ "title": "The Seal",
+ "genre": "Contemporary Fantasy · Office Comedy Action",
+ "tagline": "Forty years of holding back: the career deputy manager steps into the cage",
+ "logline": "Lee Tae-ha, a perennial deputy general manager on Donga Trading's overseas sales team, has lived for twenty-seven years without clenching a fist since he was thirteen. The day a junior he cares for is left collapsed and bloodied, he breaks the seal on his strength and climbs into the cage of a fighting tournament as the masked fighter \"Nameless.\"",
+ "synopsis": [
+  "On Monday mornings, Deputy General Manager Lee Tae-ha serves up polite, satisfying comebacks to the manager who tries to steal credit, and after work he cleans up after his juniors. He is a man with nothing noticeable about him but an old scar on the back of his hand and a habit of twirling his pen. But inside his ordinary body lies strength beyond common sense, and since one day when he was thirteen he has lived with it sealed away by his own hand.",
+  "When Seong-jun, his direct junior, is beaten and collapses, Tae-ha's patience reaches retirement age. In an alley on his way home, the seal breaks, just once, and the incident catches the eye of people hunting for a fighting tournament. He sets one condition: he will wear a mask and keep his name and face hidden to the end. His ring name is \"Nameless.\"",
+  "By day he is busy hiding his secret. Associate Bae Su-jin, who has read too many martial arts novels, is convinced that the deputy general manager is a hidden master, and Manager Oh Chang-sik tries to steal credit again today and is humiliated. By night, he climbs the ranks one step at a time inside the cage. The more he uses his power, the greater the strain on his body and heart, and the people around him come closer, one by one, to his secret."
+ ],
+ "world": {
+  "intro": "The setting is a mid-sized trading company in contemporary Seoul and a prize-money fighting tournament. In the daytime office, polite speech and tact protect Tae-ha, and in the cage at night, a mask and silence do. The gap between the two worlds creates the work's laughs and its satisfying payback.",
+  "items": [
+   {
+    "name": "Donga Trading's Overseas Sales Team",
+    "desc": "Tae-ha's workplace. Credit-stealing, power games and client complaints never stop here, and Tae-ha is a fifteen-year overseas sales veteran who is even fluent in Russian."
+   },
+   {
+    "name": "The Masked Fighter \"Nameless\"",
+    "desc": "Another name Tae-ha uses in the cage. His real name, age, face and affiliation are all undisclosed, and the more videos spread, the more the speculation about his identity grows."
+   },
+   {
+    "name": "The Tournament \"FIGHT Season 2\"",
+    "desc": "A heavyweight tournament in which fighters meet in a bracket. Tae-ha's condition for entering is a mask and no personal information, and with each round the opponents and the scale of the event grow."
+   },
+   {
+    "name": "The Seal and the Heart-Rate Watch",
+    "desc": "The more Tae-ha uses his strength, the more it strains his own body. So his friend Do-hun straps a heart-rate monitor watch on his wrist, and the moment the number climbs becomes the warning light."
+   },
+   {
+    "name": "Small Props of Daily Life",
+    "desc": "Recurring props, such as the pen he twirls to suppress his thoughts, the shoes that make no sound, and the sip of condensed milk he reaches for on days he's used his strength, tie Tae-ha's double life together with humor."
+   }
+  ]
+ },
+ "characters": [
+  {
+   "name": "Lee Tae-ha",
+   "role": "Protagonist",
+   "desc": "Forty, deputy general manager on Donga Trading's overseas sales team. He looks ordinary and courteous, but there is an old scar on the back of his hand and he has a habit of twirling a pen in his right hand. He is endlessly generous to juniors, and with rude people he fires back precisely in polite speech.",
+   "quote": "Manager Oh. A spoon? We didn't even pick up a ladle."
+  },
+  {
+   "name": "Seo Yeo-reum",
+   "role": "Girlfriend",
+   "desc": "Thirty-two, Tae-ha's girlfriend. She recognizes the injured back of Tae-ha's hand and senses early on that he is hiding something. She is the younger sister of attorney Seo Chae-won.",
+   "quote": "Oppa, what do you really want?"
+  },
+  {
+   "name": "Park Seong-jun",
+   "role": "Direct Junior",
+   "desc": "A thirty-one-year-old assistant manager. He is timid and flinches at the sound of metal, but he works earnestly. The incident in which he collapses becomes the trigger that shakes Tae-ha's seal, and afterward he gradually grows steadier."
+  },
+  {
+   "name": "Bae Su-jin",
+   "role": "Junior · Comic Relief",
+   "desc": "A twenty-seven-year-old associate. She firmly believes Tae-ha is a hidden master come down from the martial world, and interprets situations in martial-arts-novel diction. When a team member is wronged, she is the first to raise her voice.",
+   "quote": "Deputy General Manager! Why are you giving up seven to three?"
+  },
+  {
+   "name": "Oh Chang-sik",
+   "role": "Overseas Sales Manager",
+   "desc": "A man with a talent for stealing the team's credit and a lot of bluster, but he is also an ordinary family man worried about his wife, two kids and his loan. He is the star of the humiliation relay, though he sometimes shows a human side."
+  },
+  {
+   "name": "Choi Do-hun",
+   "role": "Friend",
+   "desc": "An orthopedic specialist at a university hospital and Tae-ha's friend of twenty-seven years. He worries most closely about Tae-ha's condition and never stops nagging as he straps the heart-rate watch on him."
+  },
+  {
+   "name": "Seo Chae-won",
+   "role": "Attorney",
+   "desc": "Yeo-reum's older sister, a lawyer who wears glasses. She eyes Tae-ha coolly and bickers with him, yet gradually comes to see who he is. Tae-ha jokingly calls her \"sister-in-law\" and is corrected."
+  },
+  {
+   "name": "Son Gi-bong",
+   "role": "Chairman of Donga Trading",
+   "desc": "An elderly chairman who walks with a cane. Leaning on his cane, he closely watches the career deputy manager's gait and eyes."
+  }
+ ],
+ "keywords": [
+  "#HiddenStrength",
+  "#CareerDeputyManager",
+  "#MaskedFighter",
+  "#OfficeComedy",
+  "#Satisfying"
+ ],
+ "notice": "Contains fighting tournament scenes and the violent depictions that come with them."
+}

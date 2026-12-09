@@ -1,0 +1,88 @@
+{
+ "title": "The Reckless Chaebol Heir Regressed with an AI in His Body",
+ "genre": "Regression Contemporary Fantasy · School Thriller · Romance",
+ "tagline": "The AI in his body knows the answers. As long as he isn't caught.",
+ "logline": "Seo Tae-jun, a chaebol third-generation heir who lived as a reckless 312th-ranked student and died at thirty-three in a basement hospital room of Hanul Group's research institute, goes back to his first day of high school at sixteen with Yeong, the nanomachine AI in his body. And the one person who notices his closed lips and moving eyes, entrance top scorer Yoon Ha-gyeong, begins to track him.",
+ "synopsis": [
+  "In 2041, Seo Tae-jun, who wanted to hear just one word of \"Well done\" from his father, became the first test subject for an implantable AI and met his death in a cold hospital room. When he opens his eyes, it is the morning of March 4, 2024, the day of the Seyul High School entrance ceremony. In his sixteen-year-old body, Yeong, an AI that shows white text across his corneas, has come along intact.",
+  "Yeong reads the problems and shows the solutions, and Tae-jun, lips closed, asks with an inner voice formed by his tongue. Contrary to his reputation as a hooligan, he is awkwardly kind to the weak, and he truly studies with Yeong every night and gets steadily smarter. But top student Yoon Ha-gyeong does not miss the movement of his eyes as he reads the solutions, nor the answers that are somehow cleanly wrong. In her observation notebook, hypotheses, circumstances and counter-evidence pile up, one column at a time.",
+  "The gaze of the Hanul family, a growing distance from Yeong with every exam, and two rivals coming to know each other carry the story from high school to university and society. Where does my own ability end and where does Yeong's begin? That question Tae-jun puts to himself follows the work from start to finish."
+ ],
+ "world": {
+  "intro": "The setting is real-world Korea, beginning in spring 2024. Following the real calendar and exam schedule, the story runs through high school, university and society, and the only fantasy device is the nanomachine AI inside Tae-jun's body.",
+  "items": [
+   {
+    "name": "Hanul Group and the Hanul Medical Research Institute",
+    "desc": "A chaebol group led by Tae-jun's father, Seo Do-hyeon. The basement hospital room of the group's medical research institute is where Tae-jun received Yeong, and rivalry and scrutiny within the family surround him."
+   },
+   {
+    "name": "Yeong",
+    "desc": "A nanomachine AI operating inside Tae-jun's body. It shows answers as white text on his corneas, and Tae-jun summons it with an inner voice made by moving only his tongue and vocal cords with his lips closed. It is fully offline, so it cannot use the internet or real-time information."
+   },
+   {
+    "name": "How Yeong Solves Problems",
+    "desc": "Yeong is not a machine that stored future exam papers but one that learned from a vast number of problems and cases. It reads an unfamiliar problem's type and solves it, but it may guess a familiar type and miss a twist in the conditions."
+   },
+   {
+    "name": "Seyul High School",
+    "desc": "A fictional nationwide-recruitment autonomous private high school in Seoul, coeducational, with annual tuition of around ten million won. It is where Tae-jun and Ha-gyeong first cross paths."
+   },
+   {
+    "name": "Ha-gyeong's Observation Notebook",
+    "desc": "A notebook in which Yoon Ha-gyeong writes hypotheses, circumstances and counter-evidence in separate columns. She is a person who erases emotion, yet only the entries about Tae-jun keep getting longer."
+   },
+   {
+    "name": "The Basement Stacks Study Group",
+    "desc": "A weekly study group that meets on Tuesday evenings in the library's basement stacks. In this space where phones get no signal, the distance between Tae-jun and Ha-gyeong slowly shifts."
+   }
+  ]
+ },
+ "characters": [
+  {
+   "name": "Seo Tae-jun",
+   "role": "Protagonist",
+   "desc": "The only son of the Hanul Group chairman. In his past life he was a reckless student ranked 312th, and in this one he begins to truly study with Yeong. Blunt, but kind to the vulnerable, like Mrs. Park the housekeeper, he has a habit of scratching his temple with the back of a mechanical pencil when he is stuck.",
+   "quote": "Why did you show me first?"
+  },
+  {
+   "name": "Yeong",
+   "role": "The AI in His Body",
+   "desc": "A nanomachine AI that speaks in text across Tae-jun's corneas. It never lies, but it decides which answer to show and in what order. It addresses Tae-jun as \"Mr. Tae-jun.\"",
+   "quote": "Synchronization complete. Good morning, Mr. Tae-jun."
+  },
+  {
+   "name": "Yoon Ha-gyeong",
+   "role": "Love Interest · Pursuer",
+   "desc": "The entrance top scorer, admitted as a scholarship student through the general track. She is 169 cm tall, with waist-length straight black hair, a straight nose and eyes that never look away first, and her default expression is a face that doesn't smile. Her family is ordinary middle class, and her school scholarship is her family's lifeline.",
+   "quote": "If he really is first, I'll admit it. If not, I'll prove it."
+  },
+  {
+   "name": "Seo Do-hyeon",
+   "role": "Tae-jun's Father",
+   "desc": "Chairman of Hanul Group. He speaks briefly and precisely, and has never once said \"well done\" to his son. He is the person Tae-jun has wanted approval from all his life."
+  },
+  {
+   "name": "Cha Min-hyeok",
+   "role": "Hanul Strategy Office Team Leader",
+   "desc": "A polite, chilly-looking team leader who always carries a black fountain pen. On the chairman's orders he comes and goes at Tae-jun's side like a tutor."
+  },
+  {
+   "name": "Seo Jae-yun",
+   "role": "Cousin",
+   "desc": "Tae-jun's cousin, in the same class. A rival within the family who crosses paths with Tae-jun at the same school and in the same class."
+  },
+  {
+   "name": "Myeong Jin-u",
+   "role": "Homeroom and Math Teacher",
+   "desc": "The first-year homeroom teacher, who also teaches math. Observant, he is the kind of adult who receives Ha-gyeong's suspicion as observation, not accusation."
+  }
+ ],
+ "keywords": [
+  "#Regression",
+  "#ChaebolThirdGeneration",
+  "#AIInsideTheBody",
+  "#SchoolLife",
+  "#RivalsRomance"
+ ],
+ "notice": "A work that deals with cheating on exams and implantable AI technology. Romantic scenes are written at a level suitable for ages 15 and up."
+}

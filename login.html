@@ -69,7 +69,7 @@ html,body{margin:0;height:100%;background:#160d08;overflow:hidden;font-family:va
 </div>
 
 <div class="gate-top">
-  <a class="gate-back" href="index.html" id="gBack">‹ <span id="gBackT">돌아가기</span></a>
+  <a class="gate-back" href="/textopia" id="gBack">‹ <span id="gBackT">돌아가기</span></a>
   <span class="gate-brand" id="gBrand">텍스토피아</span>
 </div>
 
@@ -144,7 +144,7 @@ html,body{margin:0;height:100%;background:#160d08;overflow:hidden;font-family:va
     if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v)){ msg.className='gate-msg err'; msg.textContent=T.errFmt; return; }
     bloom.classList.add('hot'); btn.disabled=true; btn.textContent=T.sending; msg.className='gate-msg'; msg.textContent='';
     if(!sb){ msg.className='gate-msg err'; msg.textContent=T.fail; btn.disabled=false; btn.textContent=T.btn; return; }
-    sb.auth.signInWithOtp({ email:v, options:{ emailRedirectTo: location.origin+'/welcome.html', shouldCreateUser:true } })
+    sb.auth.signInWithOtp({ email:v, options:{ emailRedirectTo: location.origin+'/textopia/welcome', shouldCreateUser:true } })
       .then(function(res){
         if(res.error){ throw res.error; }
         document.body.classList.add('gate-sent');
