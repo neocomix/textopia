@@ -51,10 +51,6 @@
         var p = res.map[el.getAttribute('data-sku')];
         if (p) el.textContent = won(p.price_direct);
       });
-      root.querySelectorAll('[data-sum3-sku]').forEach(function (el) {
-        var p = res.map[el.getAttribute('data-sum3-sku')];
-        if (p) el.textContent = won(p.price_direct * 3);
-      });
       root.querySelectorAll('[data-buy-sku]').forEach(function (el) {
         if (res.map[el.getAttribute('data-buy-sku')]) return;
         el.classList.add('is-soldout');
