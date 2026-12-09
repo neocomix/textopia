@@ -1,0 +1,88 @@
+{
+  "title": "El nieto descarriado del chaebol regresó con una IA en el cuerpo",
+  "genre": "Fantasía contemporánea de regresión · thriller escolar · romance",
+  "tagline": "La IA de mi cuerpo sabe la respuesta. Mientras no nos descubran.",
+  "logline": "Seo Taejun, un descarriado de tercera generación de un chaebol que fue el 312.º de su colegio y murió a los treinta y tres años en una habitación subterránea del instituto de investigación del Grupo Hanul. Regresa, junto con la IA de nanomáquinas que lleva en el cuerpo, «Yeong», al día de su ceremonia de ingreso a los dieciséis años. Y una sola persona, Yun Hagyeong, la primera de su promoción, repara en sus labios cerrados y en el movimiento de sus ojos, y empieza a seguirle la pista.",
+  "synopsis": [
+    "En 2041, Seo Taejun, que quería oír de su padre un simple «bien hecho», se convirtió en el primer sujeto de prueba de una IA implantable y murió en una fría habitación de hospital. Cuando abre los ojos es la mañana del 4 de marzo de 2024, el día de la ceremonia de ingreso del Instituto Seyul. En su cuerpo de dieciséis años sigue Yeong, la IA que proyecta letras blancas sobre su córnea.",
+    "Yeong lee los problemas y le muestra la resolución; Taejun, con los labios cerrados, le pregunta con la lengua, en un susurro interno. A diferencia de su fama de descarriado, Taejun es torpemente tierno con los débiles y, estudiando de verdad con Yeong cada noche, se va volviendo más listo. Pero Yun Hagyeong, la primera de la escuela, no pasa por alto el movimiento de sus ojos al leer las soluciones ni sus respuestas, limpiamente equivocadas en algún punto. En su cuaderno de observación se acumulan, casilla a casilla, hipótesis, indicios y pruebas en contra.",
+    "La mirada de la familia del Grupo Hanul, la distancia con Yeong que se hace más honda con cada examen y la historia de dos personas que pasan de rivales a conocerse se extienden del instituto a la universidad y a la vida adulta. ¿Hasta dónde llega mi capacidad y desde dónde empieza la de Yeong? Esa pregunta que Taejun se hace a sí mismo acompaña a la obra de principio a fin."
+  ],
+  "world": {
+    "intro": "El escenario es la Corea real a partir de la primavera de 2024. Siguiendo el calendario y los exámenes reales, pasa del instituto a la universidad y a la sociedad, y el único recurso fantástico es una IA de nanomáquinas dentro del cuerpo.",
+    "items": [
+      {
+        "name": "El Grupo Hanul y el Instituto de Investigación Médica Hanul",
+        "desc": "Conglomerado que dirige Seo Dohyeon, el padre de Taejun. Es en una habitación subterránea del instituto médico de su grupo donde a Taejun le implantaron a Yeong, y las rivalidades y miradas dentro de la familia lo rodean."
+      },
+      {
+        "name": "Yeong",
+        "desc": "Una IA de nanomáquinas que funciona dentro del cuerpo de Taejun. Muestra las respuestas en letras blancas sobre la córnea, y Taejun la llama con un susurro interno que solo hace vibrar la lengua y las cuerdas vocales con los labios cerrados. Está totalmente desconectada, así que no puede usar internet ni información en tiempo real."
+      },
+      {
+        "name": "La forma de resolver de Yeong",
+        "desc": "Yeong no es una máquina que guarde los exámenes del futuro, sino una máquina de resolver que aprendió un enorme número de problemas y casos. Resuelve incluso problemas que ve por primera vez identificando su tipo, pero si supone que es un tipo conocido puede pasar por alto un giro en las condiciones."
+      },
+      {
+        "name": "Instituto Seyul",
+        "desc": "Un instituto privado autónomo de alcance nacional en Seúl, mixto y con una matrícula de unos diez millones de wones al año; es un colegio ficticio. Es donde se encuentran por primera vez Taejun y Hagyeong."
+      },
+      {
+        "name": "El cuaderno de observación de Hagyeong",
+        "desc": "Cuaderno en el que Yun Hagyeong divide en casillas las hipótesis, los indicios y las pruebas en contra. Es una persona que borra sus emociones, pero lo que anota sobre Taejun se alarga cada vez más."
+      },
+      {
+        "name": "El grupo de estudio del depósito subterráneo",
+        "desc": "Grupo de estudio que se reúne cada martes por la tarde en el depósito subterráneo de la biblioteca. En ese espacio, donde no hay cobertura de móvil, la distancia entre Taejun y Hagyeong va cambiando poco a poco."
+      }
+    ]
+  },
+  "characters": [
+    {
+      "name": "Seo Taejun",
+      "role": "Protagonista",
+      "desc": "Hijo único del presidente del Grupo Hanul. En su vida anterior fue un descarriado, el 312.º del colegio, y en esta empieza a estudiar de verdad junto a Yeong. Es seco, pero tierno con los débiles, como la empleada doméstica, la señora Park, y cuando se atasca tiene la manía de rascarse la sien con la parte trasera del portaminas.",
+      "quote": "¿Por qué me lo mostraste primero?"
+    },
+    {
+      "name": "Yeong",
+      "role": "IA del cuerpo",
+      "desc": "IA de nanomáquinas que habla con letras sobre la córnea de Taejun. No miente, pero es ella quien decide qué respuesta mostrar y en qué orden. Llama a Taejun «señor Taejun».",
+      "quote": "Sincronización completada. Buenos días, señor Taejun."
+    },
+    {
+      "name": "Yun Hagyeong",
+      "role": "Interés romántico · perseguidora",
+      "desc": "La primera de la promoción, becada por admisión general. Mide 169 centímetros y tiene el pelo negro y liso hasta la cintura, la nariz recta y una mirada que nunca es la primera en apartarse; su gesto por defecto es no sonreír. Su familia es de clase media corriente, y la beca del colegio es el respiro de su casa.",
+      "quote": "Si de verdad es el primero, lo reconoceré. Si no, lo demostraré."
+    },
+    {
+      "name": "Seo Dohyeon",
+      "role": "Padre de Taejun",
+      "desc": "Presidente del Grupo Hanul. Habla poco y con precisión, y nunca le ha dicho «bien hecho» a su hijo. Es la persona de quien Taejun quiso toda la vida ser reconocido."
+    },
+    {
+      "name": "Cha Minhyeok",
+      "role": "Jefe del equipo de estrategia de Hanul",
+      "desc": "Jefe de equipo de trato cortés e impresión fría. Lleva siempre una estilográfica negra y, por orden del presidente, entra y sale como preceptor al lado de Taejun."
+    },
+    {
+      "name": "Seo Jaeyun",
+      "role": "Primo",
+      "desc": "Primo de Taejun, en su misma clase. Es el rival dentro de la familia con quien Taejun se cruza en el mismo colegio y la misma aula."
+    },
+    {
+      "name": "Myeong Jinu",
+      "role": "Tutor · profesor de matemáticas",
+      "desc": "Tutor de primero de bachillerato y profesor de matemáticas. Observa con agudeza y es el adulto que recibe las sospechas de Hagyeong no como una denuncia, sino como una observación."
+    }
+  ],
+  "keywords": [
+    "#regresión",
+    "#nietodechaebol",
+    "#IAenelcuerpo",
+    "#historiasdecolegio",
+    "#romanceentrerivales"
+  ],
+  "notice": "Es una obra que trata de las trampas en los exámenes y de la tecnología de la IA implantable. Las escenas de amor se representan con un nivel apto para mayores de 15 años."
+}

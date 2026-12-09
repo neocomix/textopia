@@ -1,0 +1,79 @@
+{
+ "title": "The Man Who Decided to Become God",
+ "genre": "Mystery Thriller",
+ "tagline": "My daughter walked into the arms of the cult leader I killed with an article",
+ "logline": "Yoon Jae-hui, a former reporter, exposed the allegations against the cult \"Awakening Society\" twelve years ago and drove its leader, Lee Do, to his death. One Friday night, her twenty-year-old daughter Ji-su disappears, leaving only two words: \"Yangpyeong.\"",
+ "synopsis": [
+  "Lee Do, a genius who never forgot a sentence he had read once and could read a person's mind like a book, decided to become a god himself. The Awakening Society he led once shook society, and it is known to have ended with a fire at an abandoned factory in the mid-2000s.",
+  "Yoon Jae-hui, who wrote that article, has spent more than a decade since as a journalist. But on the night her daughter Ji-su, a student retaking the college entrance exam, cuts off contact after saying she's going on a retreat, Jae-hui finds an old tape recorder and a printout of her own old article in her daughter's drawer. Ji-su's white shirt bore a badge of a circle overlaid with a dot.",
+  "The work moves between the points of view of Jae-hui, Lee Do and the people around him, intercutting from his childhood in the 1970s to the present of 2016. Across 150 episodes it asks a single question: did Lee Do really become a god, or did someone make him one?"
+ ],
+ "world": {
+  "intro": "Set in a period of great upheaval for Korean society, from the 1997 financial crisis through the 2002 World Cup to the present of 2016. The story moves between past and present in six parts.",
+  "items": [
+   {
+    "name": "The Awakening Society",
+    "desc": "A religious order formed by readers of Lee Do's books who call themselves \"the awakened.\" It is now headquartered in Seocho-dong, Seoul."
+   },
+   {
+    "name": "The Yangpyeong Retreat Center",
+    "desc": "The place pointed to by the last words Ji-su left, a training compound ringed with iron gates and walls."
+   },
+   {
+    "name": "Two Timelines",
+    "desc": "The present-day 2016 perspective of Jae-hui and the past perspective of Lee Do alternate, marked by the date and name at the head of each episode."
+   },
+   {
+    "name": "Lee Do's Books",
+    "desc": "Lee Do's writings, such as The Absence of the Absolute and The Way of God, move people and sit at the center of the story."
+   },
+   {
+    "name": "The Six-Part Structure",
+    "desc": "The story runs in this order: The Prison of Knowledge, The Book of God, The Back Door, Persecution, The Final Apocalypse, and Those Who Made God."
+   }
+  ]
+ },
+ "characters": [
+  {
+   "name": "Yoon Jae-hui",
+   "role": "Protagonist",
+   "desc": "A former weekly-magazine reporter in horn-rimmed glasses, now writing for an independent outlet. She lives with the guilt that a man died because of an article she wrote more than a decade ago, and after her daughter vanishes she opens her reporter's notebook again.",
+   "quote": "In fifteen years as a reporter, exactly one person has died because of something I wrote."
+  },
+  {
+   "name": "Lee Do",
+   "role": "Key Figure",
+   "desc": "A genius who never forgets what he has read and grasps any concept at once. He has read every book in the world but has never felt for himself the emotions written in them, and he reaches for God to fill that void.",
+   "quote": "Ask your questions."
+  },
+  {
+   "name": "Kim Ji-su",
+   "role": "Jae-hui's Daughter",
+   "desc": "A twenty-year-old retaking the college entrance exam, an indifferent girl with short hair who walks around with one earbud in. She disappears leaving only the word \"Yangpyeong\" as her last message."
+  },
+  {
+   "name": "Han Seo-ha",
+   "role": "Lee Do's Follower",
+   "desc": "The follower who asked Lee Do, \"Are you happy?\" She went missing one day in 2003, and that disappearance drives the story's great mystery."
+  },
+  {
+   "name": "Kwon Tae-jun",
+   "role": "Chairman of the Awakening Society",
+   "desc": "The Awakening Society's chairman, who appears before Jae-hui to deliver a chilling warning."
+  },
+  {
+   "name": "Oh Sang-gyun",
+   "role": "Former Detective",
+   "desc": "A retired detective who approaches Jae-hui with a tip."
+  }
+ ],
+ "keywords": [
+  "#Cult",
+  "#Mystery",
+  "#Thriller",
+  "#Disappearance",
+  "#BattleOfWits",
+  "#PayoffOfForeshadowing"
+ ],
+ "notice": "Contains incidents involving a religious organization, disappearance and death, and psychological pressure. Prepared as a work for ages 15 and up (per release materials)."
+}

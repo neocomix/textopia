@@ -57,3 +57,6 @@ h1,h2,h3{font-family:var(--serif);line-height:1.35}
 details.tc>summary{cursor:pointer;list-style:none;padding:12px 0;font-weight:600;color:var(--gold-d)}details.tc[open]>summary{display:none}
 .buy{margin-top:18px}.bk .wh .cv{box-shadow:var(--shadow)}
 .bl{list-style:none}.bl li{padding:6px 0}
+html:lang(zh) body,html:lang(ja) body{word-break:normal;overflow-wrap:anywhere;line-break:strict}
+html:lang(en) body,html:lang(es) body{word-break:normal;overflow-wrap:break-word}
+.wi,.ch,.nc,.card h3{overflow-wrap:anywhere}

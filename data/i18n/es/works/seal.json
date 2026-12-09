@@ -1,0 +1,89 @@
+{
+  "title": "El sello",
+  "genre": "Fantasía contemporánea · comedia de oficina y acción",
+  "tagline": "Un eterno subgerente que aguantó cuarenta años sube a la jaula",
+  "logline": "Lee Taeha, eterno subgerente del equipo de ventas internacionales de Donga Trading, es un hombre que, desde los trece años, lleva veintisiete sin cerrar el puño. El día en que un querido subalterno queda tendido, cubierto de sangre, rompe el sello de su fuerza, se convierte en «Mumyeong», un luchador enmascarado, y sube a la jaula de un torneo de combate.",
+  "synopsis": [
+    "El subgerente Lee Taeha es el que, cada lunes por la mañana, le sirve su dosis de catarsis, siempre con trato de usted, al jefe de sección que quiere robarle el mérito al equipo, y el que, al salir del trabajo, arregla lo que dejan sus subalternos. Aparte de la vieja cicatriz en el dorso de la mano y la manía de girar el bolígrafo, no tiene nada que destaque. Pero dentro de ese cuerpo corriente hay una fuerza que excede el sentido común, y desde un día a los trece años vive con ella sellada por su propia mano.",
+    "Cuando Seongjun, su subalterno directo, es agredido y cae al suelo, la paciencia de Taeha llega a su jubilación. En un callejón de camino a casa, el sello se rompe una sola vez, y ese hecho cae a la vista de quienes buscan figuras para un torneo de combate. Su condición es una: ir enmascarado y ocultar para siempre su nombre y su rostro. Su nombre de ring: «Mumyeong» (Sin Nombre).",
+    "De día está ocupado ocultando su secreto. La encargada Bae Sujin, que ha leído demasiadas novelas de artes marciales, está convencida de que el subgerente es un maestro retirado, y el jefe de sección Oh Changsik, que hoy también intenta robarse el mérito, termina avergonzado. De noche, dentro de la reja, sube un paso más. Cuanto más usa su fuerza, mayor es la carga sobre su cuerpo y su corazón, y quienes lo rodean se acercan uno a uno a su secreto."
+  ],
+  "world": {
+    "intro": "El escenario es una empresa comercial mediana del Seúl actual y un torneo de combate con premio en metálico. En la oficina de día, a Taeha lo protegen el trato de usted y el tacto; en la jaula de noche, la máscara y el silencio. El contraste entre los dos mundos es lo que genera la risa y la catarsis de esta obra.",
+    "items": [
+      {
+        "name": "El equipo de ventas internacionales de Donga Trading",
+        "desc": "El lugar donde trabaja Taeha. Allí no cesan los robos de mérito, las luchas de tacto ni las quejas de los clientes, y Taeha tiene quince años de experiencia en ventas internacionales y domina incluso el ruso."
+      },
+      {
+        "name": "El luchador enmascarado «Mumyeong»",
+        "desc": "Otro nombre que Taeha usa en la jaula. Su nombre real, su edad, su rostro y su afiliación son confidenciales, y cuanto más se difunden los vídeos, más crecen las conjeturas sobre su identidad."
+      },
+      {
+        "name": "El torneo de combate «FIGHT Temporada 2»",
+        "desc": "Un torneo en el que se enfrentan por eliminatoria luchadores de peso pesado. La condición de Taeha para participar son la máscara y el anonimato, y a medida que suben las rondas crecen los rivales y la escala del evento."
+      },
+      {
+        "name": "El sello y el reloj de pulsaciones",
+        "desc": "Cuanto más usa su fuerza Taeha, más carga recae sobre su propio cuerpo. Por eso su amigo Dohun le pone en la muñeca un reloj que mide el pulso, y el momento en que los números suben se convierte en una luz de alarma."
+      },
+      {
+        "name": "Pequeños objetos de la vida diaria",
+        "desc": "El bolígrafo que gira para calmar sus pensamientos, los zapatos que no hacen ruido al andar y el sorbo de leche condensada que busca los días en que usó su fuerza: objetos que se repiten y que unen con humor la doble vida de Taeha."
+      }
+    ]
+  },
+  "characters": [
+    {
+      "name": "Lee Taeha",
+      "role": "Protagonista",
+      "desc": "Cuarenta años, subgerente del equipo de ventas internacionales de Donga Trading. A simple vista es corriente y cortés, pero tiene una vieja cicatriz en el dorso de la mano y la costumbre de girar un bolígrafo con la derecha. Es generosísimo con sus subalternos y, ante la gente grosera, contesta con precisión, sin perder el trato de usted.",
+      "quote": "Jefe Oh. ¿Cuchara? Nosotros ni el cucharón hemos agarrado."
+    },
+    {
+      "name": "Seo Yeoreum",
+      "role": "Pareja",
+      "desc": "Treinta y dos años, novia de Taeha. Se fija en el dorso herido de la mano de Taeha y desde muy pronto intuye que él esconde algo. Es la hermana menor de la abogada Seo Chaewon.",
+      "quote": "Oppa, de verdad, ¿tú qué es lo que quieres?"
+    },
+    {
+      "name": "Park Seongjun",
+      "role": "Subalterno directo",
+      "desc": "Treinta y un años, asistente. Es miedoso y se encoge ante el ruido del metal, pero es aplicado en el trabajo. El incidente en que cae agredido es lo que sacude el sello de Taeha, y a partir de entonces se va volviendo poco a poco más firme."
+    },
+    {
+      "name": "Bae Sujin",
+      "role": "Subalterna · alivio cómico",
+      "desc": "Veintisiete años, encargada. Está firmemente convencida de que Taeha es un maestro retirado bajado del mundo de las artes marciales e interpreta las situaciones con tono de novela de artes marciales. Cuando a alguien del equipo le hacen una injusticia, es la primera en alzar la voz.",
+      "quote": "¡Subgerente! ¿Por qué se lo va a ceder en siete a tres?"
+    },
+    {
+      "name": "Oh Changsik",
+      "role": "Jefe de sección de ventas internacionales",
+      "desc": "Tiene talento para robar el mérito del equipo y mucha fanfarronería, pero es un cabeza de familia corriente, con esposa, dos hijos y preocupaciones por la hipoteca. Protagoniza la cadena de vergüenzas y, aun así, a veces muestra su lado humano."
+    },
+    {
+      "name": "Choi Dohun",
+      "role": "Amigo",
+      "desc": "Especialista en traumatología de un hospital universitario y amigo de Taeha desde hace 27 años. Es quien más de cerca se preocupa por el estado físico de Taeha; le pone el reloj de pulsaciones y no deja de regañarlo."
+    },
+    {
+      "name": "Seo Chaewon",
+      "role": "Abogada",
+      "desc": "Abogada de gafas, hermana mayor de Yeoreum. Mira a Taeha con frialdad y discute con él, pero poco a poco reconoce cómo es. Taeha la llama en broma «cuñada» y lo corrigen."
+    },
+    {
+      "name": "Son Gibong",
+      "role": "Presidente de Donga Trading",
+      "desc": "Presidente anciano que anda con bastón. Apoyado en el bastón, observa con atención el andar y la mirada del eterno subgerente."
+    }
+  ],
+  "keywords": [
+    "#fuerzaoculta",
+    "#eternosubgerente",
+    "#luchadorenmascarado",
+    "#comediadeoficina",
+    "#catarsis"
+  ],
+  "notice": "Hay escenas de torneos de combate y la violencia que conllevan."
+}

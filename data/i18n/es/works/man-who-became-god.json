@@ -1,0 +1,79 @@
+{
+  "title": "El hombre que decidió ser dios",
+  "genre": "Misterio y suspense",
+  "tagline": "A la secta del líder al que maté con un artículo, entró caminando mi hija",
+  "logline": "Hace doce años, la entonces periodista Yun Jaehui destapó las sospechas sobre la secta «Gakseonghoe» y llevó a la muerte a su líder, Lee Do. Una noche de viernes, su hija Jisu, de veinte años, desaparece sin dejar más que dos palabras: «Yangpyeong».",
+  "synopsis": [
+    "Lee Do, un genio que no olvidaba una frase una vez leída y que leía el corazón de las personas como un libro, decide convertirse en dios. La Gakseonghoe que lideró sacudió en su día a la sociedad, y se sabe que terminó a mediados de los años 2000 con el incendio de una fábrica abandonada.",
+    "Yun Jaehui, que escribió aquel reportaje, ha vivido desde entonces una década larga como periodista. Pero la noche en que su hija Jisu, que prepara de nuevo el examen de ingreso, deja de dar señales tras decir que se va a un retiro, en un cajón de su cuarto aparecen una grabadora antigua y una copia impresa de aquel viejo artículo suyo. En la camisa blanca de su hija había una insignia con un círculo y un punto superpuestos.",
+    "La obra alterna los puntos de vista de Yun Jaehui, de Lee Do y de las personas que lo rodearon, y avanza entrecruzando desde la infancia de los años setenta hasta el presente de 2016. La pregunta que lanza a lo largo de 150 capítulos es una sola: ¿se convirtió Lee Do de verdad en dios, o alguien lo convirtió en dios?"
+  ],
+  "world": {
+    "intro": "El escenario es la época en que la sociedad coreana se vio más sacudida, de la crisis financiera de 1997 al Mundial de 2002 y hasta el presente de 2016. La historia va y viene entre el pasado y el presente y se organiza en seis partes.",
+    "items": [
+      {
+        "name": "Gakseonghoe",
+        "desc": "Secta que formaron quienes leyeron el libro de Lee Do y se hacen llamar «despertados». Hoy tiene su sede en Seocho-dong, en Seúl."
+      },
+      {
+        "name": "El centro de retiros de Yangpyeong",
+        "desc": "El lugar al que apunta el último mensaje de Jisu: un espacio de retiro rodeado de puertas de hierro y muros."
+      },
+      {
+        "name": "Dos tiempos",
+        "desc": "Al comienzo de cada capítulo, la fecha y el nombre alternan el punto de vista de Jaehui en el presente de 2016 con el del pasado de Lee Do."
+      },
+      {
+        "name": "Los libros de Lee Do",
+        "desc": "Obras suyas como «La ausencia de lo absoluto» y «El camino de Dios» mueven a la gente y están en el centro del relato."
+      },
+      {
+        "name": "Estructura en seis partes",
+        "desc": "Avanza en este orden: La prisión del conocimiento, El libro de Dios, La puerta trasera, La persecución, El apocalipsis final y Quienes crearon a Dios."
+      }
+    ]
+  },
+  "characters": [
+    {
+      "name": "Yun Jaehui",
+      "role": "Protagonista",
+      "desc": "Experiodista de un semanario, de gafas de pasta, que hoy escribe en un medio independiente. Vive con la culpa de que un artículo suyo, de hace más de diez años, causó la muerte de una persona, y tras la desaparición de su hija vuelve a abrir su libreta de reportera.",
+      "quote": "En quince años de periodista, solo ha muerto una persona por un artículo mío."
+    },
+    {
+      "name": "Lee Do",
+      "role": "Figura central",
+      "desc": "Un genio que no olvida nada de lo que lee y comprende de golpe cualquier concepto. Ha leído todos los libros del mundo, pero nunca ha sentido por sí mismo las emociones que describen, y para llenar ese vacío intenta alcanzar a Dios.",
+      "quote": "Pregunte."
+    },
+    {
+      "name": "Kim Jisu",
+      "role": "Hija de Jaehui",
+      "desc": "Una chica de veinte años que repite el examen de ingreso, de pelo corto y siempre con un auricular puesto, indiferente al mundo. Desaparece dejando como último mensaje solo dos palabras: «Yangpyeong»."
+    },
+    {
+      "name": "Han Seoha",
+      "role": "Fiel de Lee Do",
+      "desc": "De entre los fieles que seguían a Lee Do, la que le preguntó: «¿Es usted feliz?». Desaparece un día de 2003, y esa desaparición guía el gran enigma de la historia."
+    },
+    {
+      "name": "Kwon Taejun",
+      "role": "Presidente de la Gakseonghoe",
+      "desc": "Presidente de la Gakseonghoe: se presenta ante Jaehui y le lanza una advertencia escalofriante."
+    },
+    {
+      "name": "Oh Sanggyun",
+      "role": "Exdetective",
+      "desc": "Detective jubilado que se acerca a Jaehui con un soplo."
+    }
+  ],
+  "keywords": [
+    "#secta",
+    "#misterio",
+    "#suspense",
+    "#desaparición",
+    "#duelomental",
+    "#pistasquecierran"
+  ],
+  "notice": "Aparecen sucesos en torno a una organización religiosa, desapariciones y muertes, y presión psicológica. Es una obra preparada con una clasificación para mayores de 15 años (según el material de entrega)."
+}

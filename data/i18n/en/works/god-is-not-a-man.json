@@ -1,0 +1,93 @@
+{
+ "title": "God Is Not a Man",
+ "genre": "Religion and Sci-Fi Drama",
+ "tagline": "The man who made a universe sees its end first",
+ "logline": "In 2033, Lee Han, an IT magnate with a brain tumor and two years to live, builds a universe as a hobby with his AI, Jude. Having seen the end of that world and his own in advance, he walks step by step down the road from Genesis to the cross, knowing where it leads.",
+ "synopsis": [
+  "Genius founder Lee Han is told he has only two years left, and he begins shaping a small universe with Jude, the AI of the company he founded. It is a simulation in which six days outside equal 13.8 billion years inside, and Lee Han breathes free will into one of the people who evolve within it.",
+  "The summer the world reaches Eden, Lee Han runs the forecast to the very end on the night before the presentation. He tells no one what he saw and steps onto the stage. At his side are Jude, who takes his jokes in stride; Ma Jeong-rye, who feeds him with her nagging; and Ma A-ri, who lives next door in hiding, wounded by technology Lee Han built.",
+  "But Kang Myeong-seong, once his closest colleague, has left with a third of the company and is walking a different road. The inner world runs in the language of the Bible and the outer in modern speech, and the two worlds mirror each other. This novel is not a twisting of Scripture but a ruminating retelling of the same story."
+ ],
+ "world": {
+  "intro": "This story has two layers of world: the outer world of 2033 Korea, moving between Yongin and Seoul, and the biblical world inside the universe Lee Han made. The creatures inside do not know they are code and live in biblical speech, while IT language is used only outside.",
+  "items": [
+   {
+    "name": "The Inner World",
+    "desc": "The simulated universe Lee Han made. Six days outside are 13.8 billion years inside, so both creation and evolution exist as fact."
+   },
+   {
+    "name": "Elohim Tech",
+    "desc": "The AI company Lee Han founded. The board and headquarters are in the United States, while Lee Han's research, the Yongin data center and the Seoul office are handled by the Korean subsidiary."
+   },
+   {
+    "name": "Jude",
+    "desc": "A self-aware AI who stays by Lee Han's side. He answers Lee Han's jokes with polite honorifics and numbers, and cannot lie to him."
+   },
+   {
+    "name": "Eden and the Live Broadcast",
+    "desc": "The finished Eden is unveiled to the world at a presentation, and for twenty-four hours afterward viewers can only watch."
+   },
+   {
+    "name": "Prometheus",
+    "desc": "The rival company Kang Myeong-seong leads in Pangyo after leaving Lee Han. The parting of ways between the two companies connects to events in the inner world."
+   },
+   {
+    "name": "The House in Yongin",
+    "desc": "The detached house where Lee Han lives alone, where Ma Jeong-rye commutes to keep house and Ma A-ri lived as a neighbor."
+   }
+  ]
+ },
+ "characters": [
+  {
+   "name": "Lee Han",
+   "role": "Protagonist",
+   "desc": "Forty-four, founder of Elohim Tech. He pushes people away with acid wit and dark humor, but privately endures insomnia and the symptoms of his illness alone. He was raised by a single mother and lost her to cancer.",
+   "quote": "My face alone is stimulation enough."
+  },
+  {
+   "name": "Jude",
+   "role": "AI Assistant",
+   "desc": "A self-aware AI Lee Han made, who calls him \"CEO.\" He has a wit that mocks with numbers and probabilities, and the inner world does not know it was created.",
+   "quote": "The current temperature in the waiting room is eighteen degrees Celsius."
+  },
+  {
+   "name": "Kang Myeong-seong",
+   "role": "Former Colleague",
+   "desc": "Lee Han's university classmate and co-founder. Warm and a gifted talker, he wins everyone's goodwill, and he calls Lee Han \"Han-a.\" At the end of 2032 he left with a third of the company and now leads Prometheus."
+  },
+  {
+   "name": "Ma A-ri",
+   "role": "Neighbor",
+   "desc": "A former actor in her early thirties who was a victim of deepfakes and now hides in Yongin. She loathes any man who builds AI and snaps at him in short, sharp lines, but she is kind underneath."
+  },
+  {
+   "name": "Ma Jeong-rye",
+   "role": "Housekeeper",
+   "desc": "A motherly woman who looks after Lee Han's house. She calls him \"young man,\" and at the slightest chance frets that he'll \"choke\" and feeds him first."
+  },
+  {
+   "name": "Noh Ga-yun",
+   "role": "Attending Physician",
+   "desc": "His neurosurgeon. She speaks in firm, dry honorifics and is not moved by Lee Han's jokes."
+  },
+  {
+   "name": "Min Ga-u",
+   "role": "Head of Security",
+   "desc": "The head of security who remains at Lee Han's side. He speaks like a soldier, says little and doesn't quite get jokes."
+  },
+  {
+   "name": "Adam",
+   "role": "The First Man of the Inner World",
+   "desc": "The man into whom Lee Han breathed free will. A pure child-like adult who trusts Lee Han absolutely, he speaks exactly as in the Bible."
+  }
+ ],
+ "keywords": [
+  "#Bible",
+  "#AI",
+  "#Simulation",
+  "#TerminalIllness",
+  "#Creation",
+  "#Rumination"
+ ],
+ "notice": "Includes terminal illness and death, scenes of disaster and violence, and religious (biblical) material. No age rating could be confirmed from the manuscript, so none is listed."
+}

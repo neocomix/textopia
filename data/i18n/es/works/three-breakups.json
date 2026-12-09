@@ -1,0 +1,52 @@
+{
+  "title": "En la víspera de la singularidad, rompimos tres veces",
+  "genre": "Romance juvenil · historia de crecimiento en un futuro cercano realista",
+  "tagline": "Mientras el mundo cambiaba, rompimos tres veces",
+  "logline": "Dos compañeros de instituto que hicieron el examen de ingreso a la universidad en 2026 crecen y se enamoran a lo largo de los años de 2026 a 2030, cuando se acerca la singularidad de la IA. Los dos, que empezaron a salir en el invierno posterior al examen, rompen tres veces y vuelven a encontrarse.",
+  "synopsis": [
+    "En el invierno de 2026, tras el examen de ingreso a la universidad, dos personas del mismo instituto empiezan a salir. El protagonista se interesa pronto por el futuro que creará la IA y se lanza a emprender. Crea una aplicación de IA que interpreta con gafas inteligentes lo que su novia piensa de verdad y que evita estafas, pero es de los que se creen todo lo que le dicen. La protagonista ingresa en una carrera de administración y contabilidad y prepara el examen de auditora pública. Los padres de él tienen un restaurante y el padre de ella trabaja en un banco, dos familias corrientes.",
+    "Entre 2026 y 2030, años en que la IA cambia el empleo y la vida cotidiana, los caminos de los dos se desencuentran una y otra vez. No hay grandes villanos; lo que pasa a su lado es gente pequeña y fastidiosa. En esta historia no hay recursos fantásticos. Como sigue una realidad en la que podría prolongarse la tecnología actual, da miedo, pero se pinta con un tono que no suelta la esperanza.",
+    "Los dos rompen tres veces y vuelven a encontrarse, atravesando cada uno la veintena del otro. En 2030, a la empresa del protagonista le llega la oferta de adquisición de una gran compañía, y la protagonista se encamina ese otoño hacia la última prueba del examen de auditora pública. El final queda abierto."
+  ],
+  "world": {
+    "intro": "El escenario es la Corea real de 2026 a 2030. Sin magia ni superpoderes, sigue de forma realista cómo la tecnología de IA de hoy va entrando paso a paso en la vida diaria.",
+    "items": [
+      {
+        "name": "La época de llegada de la singularidad de la IA",
+        "desc": "Período, de 2026 a 2030, en que la IA va cambiando el empleo, la escuela y la vida cotidiana. Crecen juntos un miedo difuso y una pequeña esperanza."
+      },
+      {
+        "name": "La aplicación de IA para gafas inteligentes",
+        "desc": "Servicio que el protagonista crea al emprender. Se presenta con funciones que interpretan lo que piensa de verdad su novia y que evitan estafas."
+      },
+      {
+        "name": "El mundo de la preparación del examen de auditor público",
+        "desc": "El camino que sigue la protagonista. Entra en la rama de administración y contabilidad, prepara el examen y su aprobación final es en septiembre de 2030."
+      },
+      {
+        "name": "El hogar de los dos",
+        "desc": "Los padres del protagonista trabajan en un restaurante y el padre de la protagonista en un banco. El sentido de la vida corriente sostiene las decisiones de los dos."
+      }
+    ]
+  },
+  "characters": [
+    {
+      "name": "El protagonista",
+      "role": "Protagonista",
+      "desc": "Personaje que se interesa pronto por el futuro que traerá la IA y se lanza a emprender. Tiende a creerse todo lo que le dicen, y sus padres llevan un restaurante."
+    },
+    {
+      "name": "La protagonista",
+      "role": "Interés romántico",
+      "desc": "Personaje que prepara el examen de auditora pública en la rama de administración y contabilidad. Su padre es empleado de banco y aprueba definitivamente en septiembre de 2030."
+    }
+  ],
+  "keywords": [
+    "#singularidaddelaIA",
+    "#romancejuvenil",
+    "#tresrupturas",
+    "#reencuentro",
+    "#futurocercano"
+  ],
+  "notice": "Es una obra concebida para una clasificación apta para mayores de 15 años."
+}

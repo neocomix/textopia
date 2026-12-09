@@ -1,0 +1,92 @@
+{
+  "title": "Quinientos años atrás, el hombre al que maté",
+  "genre": "Montañismo × ocultismo del folclore coreano × romance fantástico",
+  "tagline": "Invierno en el Jirisan: despierta al sangun que duerme desde hace quinientos años",
+  "logline": "Yun Seoha, una publicista de treinta y un años a la que le han robado su propuesta y que acaba de ser dejada por su pareja, sube furiosa al Jirisan en pleno invierno y queda atrapada en la montaña. Quien la salva es Beom, el sangun tigre blanco que ha dormido quinientos años. Y la persona que, hace quinientos años, le clavó una espada en el pecho fue la vida pasada de Seoha.",
+  "synopsis": [
+    "El día en que el hombre con el que llevaba tres años le termina por mensaje de texto, a Seoha su jefe le arrebata además la propuesta en la que trabajó noches enteras durante tres meses. Agotada y furiosa, sube al Jirisan en diciembre, la sorprende una nevada que la deja atrapada y su sangre rompe un sello de quinientos años.",
+    "Beom, el sangun tigre blanco que despierta, persigue a Seoha hasta la desconocida Seúl actual. Aprende «prestándosela» la técnica de los humanos con rapidez, pero delante de Seoha es un hombre tierno y torpe. Cuando su estudio es vendido de repente, Seoha se muda a una casa que le cede la gente de Beom, y a su alrededor empiezan a rondar una actriz estrella que oculta su identidad y un heredero chaebol de modales impecables.",
+    "En la empresa es una candidata realista a jefa de equipo; después del trabajo, la extraña pareja de un sangun. En una historia que recorre senderos reales, del Jirisan al Bukhansan y a las montañas del Baekdudaegan, Seoha se enfrenta a lo que le pasó hace quinientos años."
+  ],
+  "world": {
+    "intro": "Con Seúl y los senderos reales del Baekdudaegan como escenario, es un mundo donde los yokai y los seres espirituales de las leyendas, del «Samguk Yusa» y de las creencias chamánicas coreanas viven mezclados con la sociedad actual.",
+    "items": [
+      {
+        "name": "Sangun (山君)",
+        "desc": "El tigre, considerado el mensajero del espíritu de la montaña y señor del monte. En esta obra, ese puesto lo ha ocupado Beom, el tigre blanco del valle de Chilseon, en el Jirisan."
+      },
+      {
+        "name": "Las montañas del Baekdudaegan",
+        "desc": "Los senderos reales del Jirisan, el Sobaeksan, el Taebaeksan, el Odaesan, el Seoraksan y el Bukhansan son los caminos de la historia. En cada montaña fluye una energía espiritual, y reunirla es la clave del relato."
+      },
+      {
+        "name": "Yokai de los cuentos coreanos",
+        "desc": "Seres de las leyendas reales, como Geuseundae, Eodeoksini, Dueoksini, Changgwi y Haetae, aparecen con sus propias reglas y puntos débiles."
+      },
+      {
+        "name": "Baeksanhoe",
+        "desc": "Organización que, surgida de los Chakhogapsa, la tropa de caza de tigres de Joseon, ha protegido al sangun durante quinientos años; hoy tiene la apariencia de una empresa."
+      },
+      {
+        "name": "Chamanas y mansin",
+        "desc": "Una familia de mansin que ha servido al sangun se ocupa en Seúl de su residencia y de su día a día. La vida pasada de Seoha también fue la de una chamana del Jirisan."
+      },
+      {
+        "name": "Energía espiritual y qigong",
+        "desc": "Entrenamiento para recuperar fuerzas recibiendo la energía de la montaña; las reglas sobre cómo se pierde y se recupera el poder tensan la relación entre los dos."
+      }
+    ]
+  },
+  "characters": [
+    {
+      "name": "Yun Seoha",
+      "role": "Protagonista",
+      "desc": "Treinta y un años, subgerente de marketing digital en una agencia de publicidad. Agotada pero siempre dispuesta a decir lo que piensa, es una mujer práctica, con la serenidad de las trabajadoras de treinta y pocos y un tono con un toque de mimo. Cuando sube a la montaña, viste ropa de senderismo al estilo MZ y zapatillas de trail running."
+    },
+    {
+      "name": "Seo Beom (Beom)",
+      "role": "Interés romántico",
+      "desc": "El sangun tigre blanco del valle de Chilseon, en el Jirisan. Mide 190 cm, tiene el pelo negro, los ojos ámbar y va siempre de negro. Delante de Seoha es un hombre tierno y torpe, con la costumbre de disimular con excusas: dice que vino por preocupación, pero que se paró porque tenía que ir a hacer unos recados.",
+      "quote": "¿Cómo has roto el sello...?"
+    },
+    {
+      "name": "La mayordoma Oh (Oh Seonhwa)",
+      "role": "Aliada",
+      "desc": "Señora de una familia de mansin que ha servido al sangun por generaciones. Se ocupa de la residencia y de la casa de Beom en Seúl, lo regaña con cortesía y discute con él por cualquier tontería."
+    },
+    {
+      "name": "Ara (Hong Miju)",
+      "role": "Rival y aliada",
+      "desc": "La mejor actriz de Corea, que oculta su identidad. Llama a Beom «oraboni», lo ha amado en silencio durante mucho tiempo y, tras un tenso duelo de miradas con Seoha, se va acercando a ella poco a poco."
+    },
+    {
+      "name": "Shin Jehyeon",
+      "role": "Rival",
+      "desc": "Heredero del Grupo Sinseong. Con gafas de montura plateada y un Rolls-Royce, es amable y desenvuelto delante de Seoha. Con Beom es enemigo desde siempre."
+    },
+    {
+      "name": "Choi Ihyeon",
+      "role": "Aliado",
+      "desc": "Jefe de gabinete del Grupo Baeksan, que ha protegido al sangun; observa a Seoha en silencio y la lleva en el corazón."
+    },
+    {
+      "name": "Don Hwang · Heugung",
+      "role": "Alivio cómico",
+      "desc": "Un gato espiritual que anota en un libro de cuentas sus deudas de churu y un oso negro asiático espiritual del Jirisan. Son un apoyo firme y se encargan de la risa."
+    },
+    {
+      "name": "Nayeon · La madre",
+      "role": "Familia y amistades",
+      "desc": "Nayeon, compañera de promoción y mejor amiga de Seoha, y su madre, que tiene una tienda de banchan en Namwon. Son quienes mantienen a Seoha con los pies en la realidad."
+    }
+  ],
+  "keywords": [
+    "#romancefantástico",
+    "#cuentoscoreanos",
+    "#sangun",
+    "#senderismo",
+    "#vidapasada",
+    "#romanceenlaoficina"
+  ],
+  "notice": "Hay escenas de combate y de peligro con tigres, yokai y otros seres de las leyendas; las escenas de pareja se tratan sin ser explícitas."
+}
