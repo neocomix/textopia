@@ -1,0 +1,11 @@
+# Cloudflare Pages 헤더 (vercel.json에서 변환)
+/assets/*
+  Cache-Control: public, max-age=86400
+
+/assets/i18n.js
+  ! Cache-Control
+  Cache-Control: no-cache, must-revalidate
+
+/assets/app.js
+  ! Cache-Control
+  Cache-Control: no-cache, must-revalidate
